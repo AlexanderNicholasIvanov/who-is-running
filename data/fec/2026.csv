@@ -13,9 +13,9 @@ AK,2026,,federal,US House,00,,*,"WILLIAMS, JOHN BRENDAN",DEM,,challenger,not_yet
 AK,2026,,federal,US House,00,,*,"WILLIAMS, MATTHEW CHRISTOPHER",IND,,challenger,not_yet_statutory_candidate,fec,H6AK01100
 AK,2026,,federal,US Senate,,,*,"DIENER, ANN",DEM,,challenger,not_yet_statutory_candidate,fec,S6AK00235
 AK,2026,,federal,US Senate,,,*,"HAFNER, CAROL",DEM,,challenger,not_yet_statutory_candidate,fec,S6AK00284
-AK,2026,,federal,US Senate,,,*,"HEIKES, GERALD L. (JERRY)",REP,,,not_yet_statutory_candidate,fec,S8AK00140
+AK,2026,,federal,US Senate,,,*,"HEIKES, GERALD L. (JERRY)",REP,,challenger,not_yet_statutory_candidate,fec,S8AK00140
 AK,2026,,federal,US Senate,,,*,"HOUSE DARDEN, DUSTIN THOMAS",REP,,challenger,not_yet_statutory_candidate,fec,S6AK00268
-AK,2026,,federal,US Senate,,,*,"KOHLHAAS, SCOTT A.",LIB,,,not_yet_statutory_candidate,fec,S8AK00066
+AK,2026,,federal,US Senate,,,*,"KOHLHAAS, SCOTT A.",LIB,,challenger,not_yet_statutory_candidate,fec,S8AK00066
 AK,2026,,federal,US Senate,,,*,"LESLIE, DAVID BRYAN",DEM,,challenger,not_yet_statutory_candidate,fec,S6AK00300
 AK,2026,,federal,US Senate,,,*,"MCELWAIN, HEATHER G",LP,,challenger,not_yet_statutory_candidate,fec,S6AK00292
 AK,2026,,federal,US Senate,,,*,"MIKLOS, CHRISTOPHER",REP,,challenger,not_yet_statutory_candidate,fec,S6AK00243
@@ -112,9 +112,9 @@ AR,2026,,federal,US Senate,,,*,"WHITFIELD, DANIEL ALLEN",DEM,,challenger,not_yet
 AS,2026,,federal,US House Delegate,00,,*,"AMATA, AUMUA",REP,,incumbent,statutory_candidate,fec,H4AS00036
 AS,2026,,federal,US House Delegate,00,,*,"KING YOUNG, SANDRA S",DEM,,challenger,not_yet_statutory_candidate,fec,H6AS01021
 AS,2026,,federal,US House Delegate,00,,*,"LANCASTER, ROSIE TAGO",N,,challenger,not_yet_statutory_candidate,fec,H8AS00052
-AS,2026,,federal,US House Delegate,00,,*,"LEFAOSEU, TUIFAGALOA",N,,,not_yet_statutory_candidate,fec,H6AS00064
+AS,2026,,federal,US House Delegate,00,,*,"LEFAOSEU, TUIFAGALOA",N,,challenger,not_yet_statutory_candidate,fec,H6AS00064
 AS,2026,,federal,US House Delegate,00,,*,"SUITONU-CHAPMAN, MELEAGI",N,,challenger,not_yet_statutory_candidate,fec,H4AS00093
-AS,2026,,federal,US House Delegate,00,,*,"VEAVEA, SEMANA",N,,,not_yet_statutory_candidate,fec,H6AS00056
+AS,2026,,federal,US House Delegate,00,,*,"VEAVEA, SEMANA",N,,challenger,not_yet_statutory_candidate,fec,H6AS00056
 AS,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutory_candidate,fec,S6AS00015
 AZ,2025,,federal,US House,07,,COCHISE;MARICOPA;PIMA;PINAL;SANTA CRUZ;YUMA,"BIES, DAVID",REP,,open_seat,not_yet_statutory_candidate,fec,H2AZ02436
 AZ,2025,,federal,US House,07,,COCHISE;MARICOPA;PIMA;PINAL;SANTA CRUZ;YUMA,"GRAYSON, RICHARD",OTH,,open_seat,not_yet_statutory_candidate,fec,H6AZ07071
@@ -592,7 +592,7 @@ CA,2026,,federal,US House,48,,,"ISSA, DARRELL",REP,,incumbent,statutory_candidat
 CA,2026,,federal,US House,48,,,"MORA, ALBERT JAMES",UN,,open_seat,not_yet_statutory_candidate,fec,H6CA48252
 CA,2026,,federal,US House,48,,,"MORRISON, CURTIS",DEM,,open_seat,statutory_candidate,fec,H6CA48260
 CA,2026,,federal,US House,48,,,"NASH, BRIAN L",DEM,,open_seat,not_yet_statutory_candidate,fec,H6CA48278
-CA,2026,,federal,US House,48,,,"O'NEIL, KEVIN PATRICK",REP,,,not_yet_statutory_candidate,fec,H6CA48435
+CA,2026,,federal,US House,48,,,"O'NEIL, KEVIN PATRICK",REP,,open_seat,not_yet_statutory_candidate,fec,H6CA48435
 CA,2026,,federal,US House,48,,,"PORTER, FERGUSON",DEM,,open_seat,statutory_candidate,fec,H6CA41232
 CA,2026,,federal,US House,48,,,"REYNA, LUIS FERNANDO",NPA,,open_seat,not_yet_statutory_candidate,fec,H6CA48393
 CA,2026,,federal,US House,48,,,"RIKER, BRANDON",DEM,,open_seat,statutory_candidate,fec,H6CA41265
@@ -742,7 +742,7 @@ CO,2026,,federal,US Senate,,,*,"SCANLON, MICHAEL",DEM,,challenger,not_yet_statut
 CO,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutory_candidate,fec,S6CO00572
 CO,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutory_candidate,fec,S6CO00580
 CO,2026,,federal,US Senate,,,*,"WILLIAMS, JESSICA",DEM,,challenger,not_yet_statutory_candidate,fec,S6CO00531
-CO,2026,,federal,US Senate,,,*,"WILLOUGHBY, DONALD",W,,,not_yet_statutory_candidate,fec,S4CO00429
+CO,2026,,federal,US Senate,,,*,"WILLOUGHBY, DONALD",W,,challenger,not_yet_statutory_candidate,fec,S4CO00429
 CO,2026,,federal,US Senate,,,*,"WITHROW, ADAM",UNI,,challenger,not_yet_statutory_candidate,fec,S6CO00564
 CO,2026,,federal,US Senate,,,*,"WOOD, MATTHEW",IND,,challenger,not_yet_statutory_candidate,fec,S6CO00432
 CO,2026,,federal,US Senate,,,*,"ZIMPFER, ANTHONY JACOB",DEM,,challenger,not_yet_statutory_candidate,fec,S6CO00465
@@ -826,9 +826,9 @@ DE,2026,,federal,US Senate,,,*,"APPELHANS, JEFFERY RYAN",DEM,,challenger,statuto
 DE,2026,,federal,US Senate,,,*,"BEARDSLEY, CHRISTOPHER MR.",DEM,,challenger,statutory_candidate,fec,S6DE00156
 DE,2026,,federal,US Senate,,,*,"BLAND, DEXTER",IND,,challenger,not_yet_statutory_candidate,fec,S6DE00164
 DE,2026,,federal,US Senate,,,*,"COONS, CHRISTOPHER A.",DEM,,incumbent,statutory_candidate,fec,S0DE00092
-DE,2026,,federal,US Senate,,,*,"COPPOLA, ALEC",REP,,,not_yet_statutory_candidate,fec,S6DE00214
+DE,2026,,federal,US Senate,,,*,"COPPOLA, ALEC",REP,,challenger,not_yet_statutory_candidate,fec,S6DE00214
 DE,2026,,federal,US Senate,,,*,"HANSEN, E. NO-TRUMP",DEM,,challenger,not_yet_statutory_candidate,fec,S6DE00271
-DE,2026,,federal,US Senate,,,*,"HANSEN, ERIC",DEM,,,not_yet_statutory_candidate,fec,S4DE00094
+DE,2026,,federal,US Senate,,,*,"HANSEN, ERIC",DEM,,challenger,not_yet_statutory_candidate,fec,S4DE00094
 DE,2026,,federal,US Senate,,,*,"KATZ, MICHAEL S DR.",REP,,challenger,statutory_candidate,fec,S6DE00206
 DE,2026,,federal,US Senate,,,*,"LOUVE, MARY",DEM,,challenger,not_yet_statutory_candidate,fec,S6DE00230
 DE,2026,,federal,US Senate,,,*,"SHULLI, JOHN",REP,,challenger,statutory_candidate,fec,S6DE00198
@@ -863,7 +863,6 @@ FL,2025,,federal,US House,06,,FLAGLER;LAKE;MARION;PUTNAM;ST. JOHNS;VOLUSIA,"TERR
 FL,2025,,federal,US House,06,,FLAGLER;LAKE;MARION;PUTNAM;ST. JOHNS;VOLUSIA,"WEIL, JOSHUA JOSEPH",DEM,,challenger,statutory_candidate,fec,H6FL06266
 FL,2025,,federal,US House,08,,BREVARD;INDIAN RIVER;ORANGE,"ACEVEDO-CALVERT, DAPHNEY ROSARIO MRS.",REP,,challenger,not_yet_statutory_candidate,fec,H6FL08262
 FL,2025,,federal,US Senate,,,*,"GREEN, JUSTIN MR",VET,,challenger,not_yet_statutory_candidate,fec,S6FL00681
-FL,2026,,federal,US House,,,*,"BARNES, CHANELLE KRISETTE",,,,not_yet_statutory_candidate,fec,H6FL11258
 FL,2026,,federal,US House,01,,,"CHICO, DOUGLAS CONNOR",REP,,challenger,statutory_candidate,fec,H6FL01515
 FL,2026,,federal,US House,01,,,"DAVIS, C MARCEL",DEM,,challenger,not_yet_statutory_candidate,fec,H6FL01291
 FL,2026,,federal,US House,01,,,"DAVIS, TYLER LEEANA MRS.",NPA,,challenger,not_yet_statutory_candidate,fec,H6FL01549
@@ -975,6 +974,7 @@ FL,2026,,federal,US House,10,,,"MONTAGUE, WILLIE",REP,,challenger,not_yet_statut
 FL,2026,,federal,US House,10,,,"WALLS-WINDHAUSER, ANGELA MARIE",REP,,challenger,not_yet_statutory_candidate,fec,H6FL10193
 FL,2026,,federal,US House,10,,,"WHITE, VIBERT DR",REP,,challenger,not_yet_statutory_candidate,fec,H4FL10123
 FL,2026,,federal,US House,11,,,"BAKER, CAREY",REP,,open_seat,statutory_candidate,fec,H6FL11340
+FL,2026,,federal,US House,11,,,"BARNES, CHANELLE KRISETTE",REP,,open_seat,not_yet_statutory_candidate,fec,H6FL11258
 FL,2026,,federal,US House,11,,,"FARLEY, STEVE",REP,,open_seat,not_yet_statutory_candidate,fec,H6FL11308
 FL,2026,,federal,US House,11,,,"GROVES, RALPH",LIB,,open_seat,not_yet_statutory_candidate,fec,H4FL11089
 FL,2026,,federal,US House,11,,,"HALL, BARBARA BARBIE HARDEN",DEM,,open_seat,statutory_candidate,fec,H4FL11105
@@ -1374,7 +1374,7 @@ GA,2026,,federal,US Senate,,,*,"CARTER, EARL LEROY",REP,,challenger,statutory_ca
 GA,2026,,federal,US Senate,,,*,"CHAPMAN, CHRISTOPH LA'FLARE",REP,,challenger,not_yet_statutory_candidate,fec,S6GA00291
 GA,2026,,federal,US Senate,,,*,"CLEMENT, CHRISTINA LOREN REV DR TRUSTE",REP,,challenger,statutory_candidate,fec,S6GA00366
 GA,2026,,federal,US Senate,,,*,"COLLINS, MICHAEL A JR",REP,,challenger,statutory_candidate,fec,S6GA00390
-GA,2026,,federal,US Senate,,,*,"COYNE, JOHN F III",REP,,,not_yet_statutory_candidate,fec,S4GA11202
+GA,2026,,federal,US Senate,,,*,"COYNE, JOHN F III",REP,,challenger,not_yet_statutory_candidate,fec,S4GA11202
 GA,2026,,federal,US Senate,,,*,"DOOLEY, DEREK",REP,,challenger,statutory_candidate,fec,S6GA00408
 GA,2026,,federal,US Senate,,,*,"JACKSON, DEVELLE LAVAUGHN",IND,,challenger,not_yet_statutory_candidate,fec,S6GA00275
 GA,2026,,federal,US Senate,,,*,"KING, JOHN",REP,,challenger,statutory_candidate,fec,S6GA00382
@@ -1388,7 +1388,7 @@ GA,2026,,federal,US Senate,,,*,"TEMPLE, RICK",REP,,challenger,not_yet_statutory_
 GA,2026,,federal,US Senate,,,*,"WATKINS, VINSON L",REP,,challenger,not_yet_statutory_candidate,fec,S6GA00283
 GU,2026,,federal,US House Delegate,00,,*,"LIMTIACO, ALICIA ANNE GARRIDO",DEM,,challenger,statutory_candidate,fec,H6GU01032
 GU,2026,,federal,US House Delegate,00,,*,"MOYLAN, JAMES C.",REP,,incumbent,statutory_candidate,fec,H2GU01031
-GU,2026,,federal,US House Delegate,00,,*,"TORRES, MARY CAMACHO",REP,,,statutory_candidate,fec,H6GU00059
+GU,2026,,federal,US House Delegate,00,,*,"TORRES, MARY CAMACHO",REP,,challenger,statutory_candidate,fec,H6GU00059
 HI,2026,,federal,US House,01,,HONOLULU,"BELATTI, DELLA AU",DEM,,challenger,statutory_candidate,fec,H6HI01345
 HI,2026,,federal,US House,01,,HONOLULU,"BERNING, NATHAN M.",NON,,challenger,not_yet_statutory_candidate,fec,H6HI01386
 HI,2026,,federal,US House,01,,HONOLULU,"CASE, EDWARD",DEM,,incumbent,statutory_candidate,fec,H2HI02128
@@ -1474,13 +1474,12 @@ ID,2026,,federal,US Senate,,,*,"BONDS, NICKOLAS",DEM,,challenger,not_yet_statuto
 ID,2026,,federal,US Senate,,,*,"EVANS, JOE",REP,,challenger,statutory_candidate,fec,S6ID00120
 ID,2026,,federal,US Senate,,,*,"FLEMING, NATALIE M",UN,,challenger,not_yet_statutory_candidate,fec,S0ID00172
 ID,2026,,federal,US Senate,,,*,"LAVE, DENNY",REP,,challenger,statutory_candidate,fec,S6ID00161
-ID,2026,,federal,US Senate,,,*,"LOESBY, MATT",LIB,,,not_yet_statutory_candidate,fec,S6ID00187
+ID,2026,,federal,US Senate,,,*,"LOESBY, MATT",LIB,,challenger,not_yet_statutory_candidate,fec,S6ID00187
 ID,2026,,federal,US Senate,,,*,"RISCH, JAMES E MR.",UNK,,incumbent,statutory_candidate,fec,S8ID00092
 ID,2026,,federal,US Senate,,,*,"ROTH, DAVID JORDAN",DEM,,challenger,statutory_candidate,fec,S6ID00138
 ID,2026,,federal,US Senate,,,*,"ROY, JOSHUA S",REP,,challenger,statutory_candidate,fec,S6ID00153
 IL,2025,,federal,US House,07,,COOK,"WASHINGTON SOVIEGN, EMELIA ROSIE",NNE,,challenger,not_yet_statutory_candidate,fec,H6IL07321
 IL,2025,,federal,US House,08,,COOK;DUPAGE;KANE,"HILL, TAMIKA LA'SHON MRS.",DEM,,challenger,not_yet_statutory_candidate,fec,H6IL08303
-IL,2026,,federal,US House,,,*,"ROWDER, FRANK",IND,,,not_yet_statutory_candidate,fec,H6IL05226
 IL,2026,,federal,US House,01,,COOK;KANKAKEE;WILL,"BROWN, JERICO J",DEM,,open_seat,not_yet_statutory_candidate,fec,H6IL07313
 IL,2026,,federal,US House,01,,COOK;KANKAKEE;WILL,"HEWITT, ERROL LLOYD MR",DEM,,challenger,not_yet_statutory_candidate,fec,H6IL01217
 IL,2026,,federal,US House,01,,COOK;KANKAKEE;WILL,"JACKSON, JONATHAN",DEM,,incumbent,statutory_candidate,fec,H2IL01349
@@ -1521,6 +1520,7 @@ IL,2026,,federal,US House,05,,COOK;LAKE,"HANSON, TOM",REP,,challenger,not_yet_st
 IL,2026,,federal,US House,05,,COOK;LAKE,"HANSON, TOMMY",REP,,challenger,not_yet_statutory_candidate,fec,H2IL05241
 IL,2026,,federal,US House,05,,COOK;LAKE,"LADIEN, KIMBALL",REP,,challenger,not_yet_statutory_candidate,fec,H4IL05130
 IL,2026,,federal,US House,05,,COOK;LAKE,"QUIGLEY, MIKE",DEM,,incumbent,statutory_candidate,fec,H0IL05096
+IL,2026,,federal,US House,05,,COOK;LAKE,"ROWDER, FRANK",IND,,challenger,not_yet_statutory_candidate,fec,H6IL05226
 IL,2026,,federal,US House,05,,COOK;LAKE,"WICKER, BARRY",REP,,challenger,not_yet_statutory_candidate,fec,H6IL05200
 IL,2026,,federal,US House,06,,COOK;DUPAGE,"CASTEN, SEAN",DEM,,incumbent,statutory_candidate,fec,H8IL06139
 IL,2026,,federal,US House,06,,COOK;DUPAGE,"CONFORTI, NIKI",REP,,challenger,statutory_candidate,fec,H2IL06090
@@ -1643,7 +1643,7 @@ IL,2026,,federal,US House,51,,,"HORGES, BRADLEY MR.",W,,challenger,not_yet_statu
 IL,2026,,federal,US Senate,,,*,"BARTZIS, PANAGIOTI JOHN MR",REP,,open_seat,not_yet_statutory_candidate,fec,S6IL00532
 IL,2026,,federal,US Senate,,,*,"BENNETT, DOUGLAS",REP,,open_seat,statutory_candidate,fec,S6IL00391
 IL,2026,,federal,US Senate,,,*,"BOTSFORD, STEVE",DEM,,open_seat,statutory_candidate,fec,S6IL00656
-IL,2026,,federal,US Senate,,,*,"BROWN, SEAN AMEDEE",DEM,,,statutory_candidate,fec,S6IL00730
+IL,2026,,federal,US Senate,,,*,"BROWN, SEAN AMEDEE",DEM,,open_seat,statutory_candidate,fec,S6IL00730
 IL,2026,,federal,US Senate,,,*,"BUSTOS, AWISI",DEM,,open_seat,statutory_candidate,fec,S6IL00565
 IL,2026,,federal,US Senate,,,*,"CAPPARELLI, R CARY",REP,,open_seat,statutory_candidate,fec,S6IL00490
 IL,2026,,federal,US Senate,,,*,"CHLEBEK, CASIMER MR.",REP,,open_seat,statutory_candidate,fec,S6IL00466
@@ -1779,7 +1779,7 @@ KS,2026,,federal,US House,04,,BARBER;BUTLER;CHAUTAUQUA;COMANCHE;COWLEY;EDWARDS;E
 KS,2026,,federal,US House,04,,BARBER;BUTLER;CHAUTAUQUA;COMANCHE;COWLEY;EDWARDS;ELK;GREENWOOD;HARPER;HARVEY;KINGMAN;KIOWA;PAWNEE;PRATT;SEDGWICK;STAFFORD;SUMNER,"SCHNEIDER, DANIEL",DEM,,challenger,not_yet_statutory_candidate,fec,H6KS04223
 KS,2026,,federal,US House,04,,BARBER;BUTLER;CHAUTAUQUA;COMANCHE;COWLEY;EDWARDS;ELK;GREENWOOD;HARPER;HARVEY;KINGMAN;KIOWA;PAWNEE;PRATT;SEDGWICK;STAFFORD;SUMNER,"TYNDELL, KATY",DEM,,challenger,statutory_candidate,fec,H6KS04272
 KS,2026,,federal,US Senate,,,*,"DAVIS, CHRISTY",DEM,,challenger,statutory_candidate,fec,S6KS00247
-KS,2026,,federal,US Senate,,,*,"GRAHAM, DAVID C.",LIB,,,not_yet_statutory_candidate,fec,S2KS00154
+KS,2026,,federal,US Senate,,,*,"GRAHAM, DAVID C.",LIB,,challenger,not_yet_statutory_candidate,fec,S2KS00154
 KS,2026,,federal,US Senate,,,*,"HAMILTON, ADAM",DEM,,challenger,statutory_candidate,fec,S6KS00312
 KS,2026,,federal,US Senate,,,*,"HART, JASON",DEM,,challenger,statutory_candidate,fec,S6KS00304
 KS,2026,,federal,US Senate,,,*,"LAPORTE, CHASE",REP,,challenger,not_yet_statutory_candidate,fec,S6KS00254
@@ -1865,7 +1865,7 @@ KY,2026,,federal,US Senate,,,*,"SHELLEY, *ANDREW NICHOLAS",REP,,open_seat,not_ye
 KY,2026,,federal,US Senate,,,*,"STEVENSON, PAMELA",DEM,,open_seat,statutory_candidate,fec,S6KY00211
 KY,2026,,federal,US Senate,,,*,"THOMPSON, VINCENT ANTHONY",DEM,,open_seat,not_yet_statutory_candidate,fec,S6KY00310
 KY,2026,,federal,US Senate,,,*,"TRIMBLE, JACOB DANIEL",REP,,open_seat,not_yet_statutory_candidate,fec,S6KY00203
-KY,2026,,federal,US Senate,,,*,"WENZEL, DONALD RAY",REP,,,not_yet_statutory_candidate,fec,S6KY00393
+KY,2026,,federal,US Senate,,,*,"WENZEL, DONALD RAY",REP,,open_seat,not_yet_statutory_candidate,fec,S6KY00393
 KY,2026,,federal,US Senate,,,*,"WILLETT, JOEL",DEM,,open_seat,statutory_candidate,fec,S6KY00336
 LA,2026,,federal,US House,01,,,"ARRINGTON, RANDALL",REP,,challenger,not_yet_statutory_candidate,fec,H4LA01162
 LA,2026,,federal,US House,01,,,"JEWETT, LAUREN",DEM,,challenger,statutory_candidate,fec,H6LA01258
@@ -2001,7 +2001,6 @@ MA,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutor
 MA,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,challenger,not_yet_statutory_candidate,fec,S6MA00353
 MA,2026,,federal,US Senate,,,*,"TACHE, JOSEPH",OTH,,challenger,statutory_candidate,fec,S6MA00288
 MD,2025,,federal,US House,03,,ANNE ARUNDEL;CARROLL;HOWARD,"KENNEDY, PENNY LEATHERWOOD MRS.",REP,,challenger,not_yet_statutory_candidate,fec,H6MD03474
-MD,2026,,federal,US House,,,*,"DYCHES, AUSTIN",DEM,,,statutory_candidate,fec,H6MD03508
 MD,2026,,federal,US House,01,,BALTIMORE;CAROLINE;CECIL;DORCHESTER;HARFORD;KENT;QUEEN ANNE'S;SOMERSET;TALBOT;WICOMICO;WORCESTER,"GUIDICE, VICTOR",DEM,,challenger,not_yet_statutory_candidate,fec,H6MD01353
 MD,2026,,federal,US House,01,,BALTIMORE;CAROLINE;CECIL;DORCHESTER;HARFORD;KENT;QUEEN ANNE'S;SOMERSET;TALBOT;WICOMICO;WORCESTER,"HARRIS, ANDREW P",REP,,incumbent,statutory_candidate,fec,H8MD01094
 MD,2026,,federal,US House,01,,BALTIMORE;CAROLINE;CECIL;DORCHESTER;HARFORD;KENT;QUEEN ANNE'S;SOMERSET;TALBOT;WICOMICO;WORCESTER,"ROGERS, TERRENCE REV.",DEM,,challenger,not_yet_statutory_candidate,fec,H6MD01312
@@ -2017,6 +2016,7 @@ MD,2026,,federal,US House,02,,BALTIMORE;BALTIMORE CITY;CARROLL,"SPELLMAN JR, CLI
 MD,2026,,federal,US House,02,,BALTIMORE;BALTIMORE CITY;CARROLL,"WALLACE, DAVID DRAIN II",REP,,challenger,statutory_candidate,fec,H2MD06138
 MD,2026,,federal,US House,02,,BALTIMORE;BALTIMORE CITY;CARROLL,"WITTSTADT, GERARD WILLIAM JR",REP,,challenger,not_yet_statutory_candidate,fec,H6MD02294
 MD,2026,,federal,US House,03,,ANNE ARUNDEL;CARROLL;HOWARD,"CROSS, JENNIFER",DEM,,open_seat,not_yet_statutory_candidate,fec,H6MD05362
+MD,2026,,federal,US House,03,,ANNE ARUNDEL;CARROLL;HOWARD,"DYCHES, AUSTIN",DEM,,challenger,statutory_candidate,fec,H6MD03508
 MD,2026,,federal,US House,03,,ANNE ARUNDEL;CARROLL;HOWARD,"ELFRETH, SARAH KELLY",DEM,,incumbent,statutory_candidate,fec,H4MD03156
 MD,2026,,federal,US House,03,,ANNE ARUNDEL;CARROLL;HOWARD,"FLOWERS, BERNARD",REP,,challenger,statutory_candidate,fec,H4MD03149
 MD,2026,,federal,US House,03,,ANNE ARUNDEL;CARROLL;HOWARD,"HAMMOND, SEAN",DEM,,challenger,not_yet_statutory_candidate,fec,H6MD03490
@@ -2078,7 +2078,7 @@ MD,2026,,federal,US House,08,,MONTGOMERY;PRINCE GEORGE'S,"RILEY, CHERYL",REP,,ch
 MD,2026,,federal,US House,08,,MONTGOMERY;PRINCE GEORGE'S,"WALLACE, NANCY",GRE,,challenger,not_yet_statutory_candidate,fec,H6MD08598
 MD,2026,,federal,US House,09,,,"JORDAN, DARRYL MR",AIP,,challenger,not_yet_statutory_candidate,fec,H6MD09018
 MD,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutory_candidate,fec,S6MD03706
-MD,2026,,federal,US Senate,,,*,"WARD III, JUSTIN HARVEY RANDOLPH",DEM,,,not_yet_statutory_candidate,fec,S6MD03680
+MD,2026,,federal,US Senate,,,*,"WARD III, JUSTIN HARVEY RANDOLPH",DEM,,challenger,not_yet_statutory_candidate,fec,S6MD03680
 ME,2026,,federal,US House,01,,CUMBERLAND;KENNEBEC;KNOX;LINCOLN;SAGADAHOC;YORK,"DUPREY, JOSHUA JAMES",REP,,challenger,not_yet_statutory_candidate,fec,H6ME01264
 ME,2026,,federal,US House,01,,CUMBERLAND;KENNEBEC;KNOX;LINCOLN;SAGADAHOC;YORK,"PIANTIDOSI, ANDREW",REP,,challenger,not_yet_statutory_candidate,fec,H6ME01256
 ME,2026,,federal,US House,01,,CUMBERLAND;KENNEBEC;KNOX;LINCOLN;SAGADAHOC;YORK,"PIETROWICZ, JOSHUA JAMES",REP,,challenger,statutory_candidate,fec,H6ME01298
@@ -2258,8 +2258,8 @@ MI,2026,,federal,US Senate,,,*,"HOWARD, RACHEL ELIZABETH",DEM,,open_seat,statuto
 MI,2026,,federal,US Senate,,,*,"JOHNSON II, CRAIG HENLEY MR II",IND,,open_seat,not_yet_statutory_candidate,fec,S6MI00475
 MI,2026,,federal,US Senate,,,*,"KAMAL, ANDREW",REP,,open_seat,not_yet_statutory_candidate,fec,S6MI00491
 MI,2026,,federal,US Senate,,,*,"KOVALY, ROBERT",TX,,open_seat,not_yet_statutory_candidate,fec,S6MI00541
-MI,2026,,federal,US Senate,,,*,"KRISTY, WALTER P.",NLP,,,not_yet_statutory_candidate,fec,S6MI00590
-MI,2026,,federal,US Senate,,,*,"LONG, TIMOTHY E",UST,,,not_yet_statutory_candidate,fec,S6MI00566
+MI,2026,,federal,US Senate,,,*,"KRISTY, WALTER P.",NLP,,open_seat,not_yet_statutory_candidate,fec,S6MI00590
+MI,2026,,federal,US Senate,,,*,"LONG, TIMOTHY E",UST,,open_seat,not_yet_statutory_candidate,fec,S6MI00566
 MI,2026,,federal,US Senate,,,*,"MARSH, DOUGLAS PHILIP",GRE,,open_seat,not_yet_statutory_candidate,fec,S4MI00512
 MI,2026,,federal,US Senate,,,*,"MCMORROW, MALLORY",DEM,,open_seat,statutory_candidate,fec,S6MI00392
 MI,2026,,federal,US Senate,,,*,"PETERS, GARY",DEM,,incumbent,statutory_candidate,fec,S4MI00355
@@ -2272,7 +2272,7 @@ MI,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,open_seat,not_yet_statutory
 MI,2026,,federal,US Senate,,,*,"STEPHENS, THOMAS WAYNE",NPA,,open_seat,not_yet_statutory_candidate,fec,S6MI00509
 MI,2026,,federal,US Senate,,,*,"STEVENS, HALEY",DEM,,open_seat,statutory_candidate,fec,S6MI00426
 MI,2026,,federal,US Senate,,,*,"TATE, JOSEPH ALLEN",DEM,,open_seat,statutory_candidate,fec,S6MI00459
-MI,2026,,federal,US Senate,,,*,"WILLIS, VALERIE LEE",IND,,,not_yet_statutory_candidate,fec,S8MI00422
+MI,2026,,federal,US Senate,,,*,"WILLIS, VALERIE LEE",IND,,open_seat,not_yet_statutory_candidate,fec,S8MI00422
 MI,2026,,federal,US Senate,,,*,"ZOLLNER, TRAVIS JOSEPH",DEM,,open_seat,not_yet_statutory_candidate,fec,S6MI00483
 MN,2026,,federal,US House,00,,*,"K, NEZARUS H",COU,,challenger,not_yet_statutory_candidate,fec,H6MN00028
 MN,2026,,federal,US House,01,,BLUE EARTH;BROWN;DODGE;FARIBAULT;FILLMORE;FREEBORN;GOODHUE;HOUSTON;JACKSON;MARTIN;MOWER;NICOLLET;NOBLES;OLMSTED;RICE;ROCK;STEELE;WABASHA;WASECA;WATONWAN;WINONA,"EATON, ALEX",DFL,,challenger,statutory_candidate,fec,H6MN01232
@@ -2347,7 +2347,6 @@ MN,2026,,federal,US Senate,,,*,"WEILER, TOM",REP,,open_seat,statutory_candidate,
 MN,2026,,federal,US Senate,,,*,"WHITE, ROYCE",REP,,open_seat,statutory_candidate,fec,S4MN00502
 MN,2026,,federal,US Senate,,,*,"WHITING, REBECCA",LIB,,open_seat,not_yet_statutory_candidate,fec,S6MN00572
 MN,2026,,federal,US Senate,,,*,"YORK, MARK",REP,,open_seat,statutory_candidate,fec,S6MN00549
-MO,2026,,federal,US House,,,*,"CONNER, MICHAEL PHILLIP",DEM,,,not_yet_statutory_candidate,fec,H6MO03408
 MO,2026,,federal,US House,01,,,"BELL, WESLEY",DEM,,incumbent,statutory_candidate,fec,H4MO01134
 MO,2026,,federal,US House,01,,,"BERRY, PAUL",REP,,challenger,not_yet_statutory_candidate,fec,H2MO02219
 MO,2026,,federal,US House,01,,,"BERRY, PAUL",REP,,challenger,not_yet_statutory_candidate,fec,H6MO01261
@@ -2372,6 +2371,7 @@ MO,2026,,federal,US House,02,,,"WAGNER, ANN L.",REP,,incumbent,statutory_candida
 MO,2026,,federal,US House,02,,,"WELLMAN, FREDERICK PAUL",DEM,,challenger,statutory_candidate,fec,H6MO02343
 MO,2026,,federal,US House,02,,,"WILKINSON, BRANDON",REP,,challenger,not_yet_statutory_candidate,fec,H0MO03237
 MO,2026,,federal,US House,03,,,"BROWN SR, THEODIS",IND,,challenger,not_yet_statutory_candidate,fec,H6MO03424
+MO,2026,,federal,US House,03,,,"CONNER, MICHAEL PHILLIP",DEM,,challenger,not_yet_statutory_candidate,fec,H6MO03408
 MO,2026,,federal,US House,03,,,"FRASER, JOHN G",REP,,challenger,statutory_candidate,fec,H6MO03390
 MO,2026,,federal,US House,03,,,"HIGGINS, JAMES",LIB,,challenger,not_yet_statutory_candidate,fec,H2MO02078
 MO,2026,,federal,US House,03,,,"HOLSTEIN, TOMMY",DEM,,challenger,statutory_candidate,fec,H6MO03416
@@ -2482,7 +2482,7 @@ MT,2026,,federal,US Senate,,,*,"AUSTIN, KYLE",LIB,,open_seat,statutory_candidate
 MT,2026,,federal,US Senate,,,*,"BANKHEAD, ALANI INES",DEM,,open_seat,statutory_candidate,fec,S6MT00253
 MT,2026,,federal,US Senate,,,*,"BLACKWOLF, MICHAEL JAMES MR.",DEM,,open_seat,statutory_candidate,fec,S6MT00246
 MT,2026,,federal,US Senate,,,*,"BODNAR, SETH",IND,,open_seat,statutory_candidate,fec,S6MT00287
-MT,2026,,federal,US Senate,,,*,"CALHOUN, LEE",REP,,,statutory_candidate,fec,S6MT00329
+MT,2026,,federal,US Senate,,,*,"CALHOUN, LEE",REP,,open_seat,statutory_candidate,fec,S6MT00329
 MT,2026,,federal,US Senate,,,*,"COOK, CHARLIE",DEM,,open_seat,not_yet_statutory_candidate,fec,S6MT00337
 MT,2026,,federal,US Senate,,,*,"DAINES, STEVE",REP,,incumbent,statutory_candidate,fec,S2MT00096
 MT,2026,,federal,US Senate,,,*,"HUMMERT, MICHAEL",DEM,,open_seat,statutory_candidate,fec,S4MT00217
@@ -2599,9 +2599,9 @@ NC,2026,,federal,US House,14,,,"KARGBO, AHMID",DEM,,challenger,not_yet_statutory
 NC,2026,,federal,US House,14,,,"MOORE, TIM",REP,,incumbent,statutory_candidate,fec,H4NC14015
 NC,2026,,federal,US House,14,,,"WOMACK, LAKESHA",DEM,,challenger,statutory_candidate,fec,H6NC14069
 NC,2026,,federal,US Senate,,,*,"AGNEW, BROOKS ALEXANDER",REP,,open_seat,not_yet_statutory_candidate,fec,S6NC00365
-NC,2026,,federal,US Senate,,,*,"BRAY, SHANNON",LIB,,,not_yet_statutory_candidate,fec,S0NC00335
+NC,2026,,federal,US Senate,,,*,"BRAY, SHANNON",LIB,,challenger,not_yet_statutory_candidate,fec,S0NC00335
 NC,2026,,federal,US Senate,,,*,"BROWN, DON",REP,,open_seat,statutory_candidate,fec,S6NC00373
-NC,2026,,federal,US Senate,,,*,"COLON, ROBERT",DEM,,,not_yet_statutory_candidate,fec,S2NC00745
+NC,2026,,federal,US Senate,,,*,"COLON, ROBERT",DEM,,challenger,not_yet_statutory_candidate,fec,S2NC00745
 NC,2026,,federal,US Senate,,,*,"COOPER, ROY",DEM,,open_seat,statutory_candidate,fec,S6NC00407
 NC,2026,,federal,US Senate,,,*,"DANSIE, RICHARD",REP,,open_seat,not_yet_statutory_candidate,fec,S6NC00472
 NC,2026,,federal,US Senate,,,*,"DEBERRY, SHAUNESI YVETTE",IND,,open_seat,not_yet_statutory_candidate,fec,S6NC00381
@@ -2609,9 +2609,9 @@ NC,2026,,federal,US Senate,,,*,"DEBERRY, SHAUNESI YVETTE",IND,,open_seat,not_yet
 NC,2026,,federal,US Senate,,,*,"DUBLIN, MICHAEL LOUIS JR.",GRE,,open_seat,not_yet_statutory_candidate,fec,S6NC00563
 NC,2026,,federal,US Senate,,,*,"DUES, JUSTIN",DEM,,open_seat,not_yet_statutory_candidate,fec,S6NC00456
 NC,2026,,federal,US Senate,,,*,"DUPRE, MARGOT",REP,,open_seat,statutory_candidate,fec,S6NC00449
-NC,2026,,federal,US Senate,,,*,"FARROW, DARYL",DEM,,,not_yet_statutory_candidate,fec,S6NC00530
+NC,2026,,federal,US Senate,,,*,"FARROW, DARYL",DEM,,challenger,not_yet_statutory_candidate,fec,S6NC00530
 NC,2026,,federal,US Senate,,,*,"HAMMOND, ALYSSIA ROSE-KATHERINE",DEM,,open_seat,not_yet_statutory_candidate,fec,S6NC00514
-NC,2026,,federal,US Senate,,,*,"JOHNSON, CONSTANCE ""CONNIE""",OTH,,,not_yet_statutory_candidate,fec,S6NC00431
+NC,2026,,federal,US Senate,,,*,"JOHNSON, CONSTANCE ""CONNIE""",OTH,,challenger,not_yet_statutory_candidate,fec,S6NC00431
 NC,2026,,federal,US Senate,,,*,"JOHNSON, THOMAS LEE",REP,,open_seat,statutory_candidate,fec,S6NC00480
 NC,2026,,federal,US Senate,,,*,"KEENER, LOGAN BENJAMIN DR",REP,,open_seat,not_yet_statutory_candidate,fec,S6NC00555
 NC,2026,,federal,US Senate,,,*,"MCGINNIS, BRIAN",GRE,,open_seat,statutory_candidate,fec,S6NC00464
@@ -2626,7 +2626,7 @@ NC,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,open_seat,not_yet_statutory
 NC,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,challenger,not_yet_statutory_candidate,fec,S6NC00605
 NC,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,challenger,not_yet_statutory_candidate,fec,S6NC00613
 NC,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,challenger,not_yet_statutory_candidate,fec,S6NC00621
-NC,2026,,federal,US Senate,,,*,"TEMPLE, ELIZABETH A.",REP,,,not_yet_statutory_candidate,fec,S6NC00548
+NC,2026,,federal,US Senate,,,*,"TEMPLE, ELIZABETH A.",REP,,challenger,not_yet_statutory_candidate,fec,S6NC00548
 NC,2026,,federal,US Senate,,,*,"TILLIS, THOM R SEN",REP,,incumbent,statutory_candidate,fec,S4NC00162
 NC,2026,,federal,US Senate,,,*,"WHATLEY, MICHAEL",REP,,open_seat,statutory_candidate,fec,S6NC00415
 NC,2026,,federal,US Senate,,,*,"WILLIAMS, MARCUS W.",DEM,,open_seat,statutory_candidate,fec,S8NC00270
@@ -2672,7 +2672,7 @@ NE,2026,,federal,US Senate,,,*,"RICHARDS, ROBIN MRS.",OTH,,challenger,not_yet_st
 NE,2026,,federal,US Senate,,,*,"RICKETTS, PETE",REP,,incumbent,statutory_candidate,fec,S6NE00129
 NE,2026,,federal,US Senate,,,*,"SASSE, BENJAMIN E.",REP,,challenger,statutory_candidate,fec,S4NE00090
 NE,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutory_candidate,fec,S6NE00186
-NE,2026,,federal,US Senate,,,*,"STEVENS, MAC",REP,,,not_yet_statutory_candidate,fec,S4NE00264
+NE,2026,,federal,US Senate,,,*,"STEVENS, MAC",REP,,challenger,not_yet_statutory_candidate,fec,S4NE00264
 NH,2026,,federal,US House,01,,BELKNAP;CARROLL;HILLSBOROUGH;MERRIMACK;ROCKINGHAM;STRAFFORD,"ANDERSON, LINDSEY",REP,,open_seat,statutory_candidate,fec,H6NH01438
 NH,2026,,federal,US House,01,,BELKNAP;CARROLL;HILLSBOROUGH;MERRIMACK;ROCKINGHAM;STRAFFORD,"BAILEY, MELISSA",REP,,open_seat,statutory_candidate,fec,H6NH01347
 NH,2026,,federal,US House,01,,BELKNAP;CARROLL;HILLSBOROUGH;MERRIMACK;ROCKINGHAM;STRAFFORD,"BERIONT, CARLEIGH",DEM,,open_seat,statutory_candidate,fec,H6NH01339
@@ -2702,14 +2702,14 @@ NH,2026,,federal,US Senate,,,*,"INNIS, DAN",REP,,open_seat,statutory_candidate,f
 NH,2026,,federal,US Senate,,,*,"LAMARE, DENNIS",REP,,open_seat,not_yet_statutory_candidate,fec,S6NH00216
 NH,2026,,federal,US Senate,,,*,"LAPLANTE, EDMOND",RNC,,open_seat,not_yet_statutory_candidate,fec,S2NH00223
 NH,2026,,federal,US Senate,,,*,"MANZUR, KARISHMA",DEM,,open_seat,statutory_candidate,fec,S6NH00182
-NH,2026,,federal,US Senate,,,*,"MARTIN, ANDY",REP,,,not_yet_statutory_candidate,fec,S4NH00096
+NH,2026,,federal,US Senate,,,*,"MARTIN, ANDY",REP,,open_seat,not_yet_statutory_candidate,fec,S4NH00096
 NH,2026,,federal,US Senate,,,*,"MAXWELL, MARY MS",REP,,open_seat,not_yet_statutory_candidate,fec,S6NH00232
 NH,2026,,federal,US Senate,,,*,"MORSE, CHUCK",REP,,open_seat,not_yet_statutory_candidate,fec,S2NH00249
 NH,2026,,federal,US Senate,,,*,"PAPPAS, CHRIS",DEM,,open_seat,statutory_candidate,fec,S6NH00141
 NH,2026,,federal,US Senate,,,*,"SAAL, MAXWELL LEAVY",DEM,,open_seat,not_yet_statutory_candidate,fec,S6NH00224
 NH,2026,,federal,US Senate,,,*,"SHAHEEN, JEANNE",DEM,,incumbent,statutory_candidate,fec,S0NH00219
 NH,2026,,federal,US Senate,,,*,"SIVALINGAM, TEJASINHA",REP,,open_seat,not_yet_statutory_candidate,fec,S6NH00133
-NH,2026,,federal,US Senate,,,*,"SULLIVAN, JARED",DEM,,,statutory_candidate,fec,S6NH00190
+NH,2026,,federal,US Senate,,,*,"SULLIVAN, JARED",DEM,,open_seat,statutory_candidate,fec,S6NH00190
 NH,2026,,federal,US Senate,,,*,"SUNUNU, JOHN E",REP,,open_seat,statutory_candidate,fec,S6NH00208
 NJ,2025,,federal,US House,04,,MONMOUTH;OCEAN,"SMALL, NICHOLAS",DEM,,challenger,not_yet_statutory_candidate,fec,H6NJ04232
 NJ,2026,,federal,US House,01,,BURLINGTON;CAMDEN;GLOUCESTER,"AFFRIME, LONNIE",DEM,,challenger,not_yet_statutory_candidate,fec,H6NJ01238
@@ -2828,7 +2828,7 @@ NJ,2026,,federal,US Senate,,,*,"CASTILLO NICASIO, EDUARDO JOSE",W,,challenger,no
 NJ,2026,,federal,US Senate,,,*,"ESTRADA, MICHAEL",IND,,challenger,statutory_candidate,fec,S4NJ00524
 NJ,2026,,federal,US Senate,,,*,"FERNANDEZ, VERONICA",IND,,challenger,statutory_candidate,fec,S0NJ00258
 NJ,2026,,federal,US Senate,,,*,"FIELDS, CHRIS",DEM,,challenger,not_yet_statutory_candidate,fec,S6NJ00404
-NJ,2026,,federal,US Senate,,,*,"KUNIANSKY, JOANNE",SWP,,,not_yet_statutory_candidate,fec,S4NJ00144
+NJ,2026,,federal,US Senate,,,*,"KUNIANSKY, JOANNE",SWP,,challenger,not_yet_statutory_candidate,fec,S4NJ00144
 NJ,2026,,federal,US Senate,,,*,"LEBOVICS, ROBERT",REP,,challenger,statutory_candidate,fec,S6NJ00438
 NJ,2026,,federal,US Senate,,,*,"MALDONADO, JUSTIN JUAN",IND,,challenger,not_yet_statutory_candidate,fec,S6NJ00446
 NJ,2026,,federal,US Senate,,,*,"MCCORMICK, LISA",DEM,,challenger,not_yet_statutory_candidate,fec,S6NJ00388
@@ -3328,7 +3328,7 @@ OK,2026,,federal,US Senate,,,*,"SWEARENGIN, TAMMY",REP,,challenger,statutory_can
 OK,2026,,federal,US Senate,,,*,"THOMAS, N'KIYLA JASMINE - ANN",DEM,,challenger,statutory_candidate,fec,S6OK04163
 OK,2026,,federal,US Senate,,,*,"WASHINGTON, WAYNE LONNY DR.",REP,,challenger,not_yet_statutory_candidate,fec,S6OK04221
 OK,2026,,federal,US Senate,,,*,"YEN, ERVIN STONE DR",DEM,,challenger,statutory_candidate,fec,S6OK04270
-OR,2026,,federal,US House,,,*,"QUINCE, PETER L",02,,,statutory_candidate,fec,H6OR02314
+OR,2026,,federal,US House,00,,*,"QUINCE, PETER L",02,,challenger,statutory_candidate,fec,H6OR02314
 OR,2026,,federal,US House,01,,CLATSOP;COLUMBIA;MULTNOMAH;TILLAMOOK;WASHINGTON,"BONAMICI, SUZANNE MS.",DEM,,incumbent,statutory_candidate,fec,H2OR01133
 OR,2026,,federal,US House,01,,CLATSOP;COLUMBIA;MULTNOMAH;TILLAMOOK;WASHINGTON,"CHAUDHRY-AHMAD, JAMIL O",DEM,,challenger,statutory_candidate,fec,H4OR01121
 OR,2026,,federal,US House,01,,CLATSOP;COLUMBIA;MULTNOMAH;TILLAMOOK;WASHINGTON,"KAHL, BARBARA J DR DVM",REP,,challenger,statutory_candidate,fec,H6OR01308
@@ -3364,8 +3364,8 @@ OR,2026,,federal,US House,06,,CLACKAMAS;MARION;POLK;WASHINGTON;YAMHILL,"FALER, J
 OR,2026,,federal,US House,06,,CLACKAMAS;MARION;POLK;WASHINGTON;YAMHILL,"RUSS, DAVID HONORABLE",REP,,challenger,statutory_candidate,fec,H2OR01240
 OR,2026,,federal,US House,06,,CLACKAMAS;MARION;POLK;WASHINGTON;YAMHILL,"SALINAS, ANDREA",DEM,,incumbent,statutory_candidate,fec,H2OR06066
 OR,2026,,federal,US House,06,,CLACKAMAS;MARION;POLK;WASHINGTON;YAMHILL,"SOLOMON, GAVIN",W,,challenger,not_yet_statutory_candidate,fec,H6OR06026
-OR,2026,,federal,US Senate,,,*,"DYE, GARY",LIB,,,not_yet_statutory_candidate,fec,S0OR00378
-OR,2026,,federal,US Senate,,,*,"HENRY, CHRIS",PRO,,,not_yet_statutory_candidate,fec,S2OR00234
+OR,2026,,federal,US Senate,,,*,"DYE, GARY",LIB,,challenger,not_yet_statutory_candidate,fec,S0OR00378
+OR,2026,,federal,US Senate,,,*,"HENRY, CHRIS",PRO,,challenger,not_yet_statutory_candidate,fec,S2OR00234
 OR,2026,,federal,US Senate,,,*,"MCALMOND, RUSSELL",REP,,challenger,not_yet_statutory_candidate,fec,S6OR05200
 OR,2026,,federal,US Senate,,,*,"MERKLEY, JEFFREY ALAN",DEM,,incumbent,statutory_candidate,fec,S8OR00207
 OR,2026,,federal,US Senate,,,*,"PERKINS, JO RAE",REP,,challenger,statutory_candidate,fec,S4OR00156
@@ -3590,8 +3590,8 @@ SC,2026,,federal,US Senate,,,*,"HOLLIMAN, ETHAN CLAY",REP,,challenger,not_yet_st
 SC,2026,,federal,US Senate,,,*,"JOHNSON, LEE",DEM,,challenger,statutory_candidate,fec,S6SC04288
 SC,2026,,federal,US Senate,,,*,"LOUIS, DONAVAN ARTHUR MR",IND,,challenger,not_yet_statutory_candidate,fec,S6SC04353
 SC,2026,,federal,US Senate,,,*,"LYNCH, MARK",REP,,challenger,statutory_candidate,fec,S6SC04213
-SC,2026,,federal,US Senate,,,*,"MCBRIDE, MARK STROTHERS",REP,,,not_yet_statutory_candidate,fec,S4SC00117
-SC,2026,,federal,US Senate,,,*,"MITCHELL, DARIUS L.",REP,,,not_yet_statutory_candidate,fec,S6SC04387
+SC,2026,,federal,US Senate,,,*,"MCBRIDE, MARK STROTHERS",REP,,challenger,not_yet_statutory_candidate,fec,S4SC00117
+SC,2026,,federal,US Senate,,,*,"MITCHELL, DARIUS L.",REP,,challenger,not_yet_statutory_candidate,fec,S6SC04387
 SC,2026,,federal,US Senate,,,*,"NORMAN, RALPH",REP,,challenger,statutory_candidate,fec,S6SC04445
 SC,2026,,federal,US Senate,,,*,"OLIVER, BENTLEY",REP,,challenger,not_yet_statutory_candidate,fec,S6SC04411
 SC,2026,,federal,US Senate,,,*,"PARKER, GLENDA GAIL",REP,,challenger,statutory_candidate,fec,S6SC04460
@@ -3714,12 +3714,12 @@ TN,2026,,federal,US House,09,,,"WARNER, WILLIAM TODD",REP,,challenger,statutory_
 TN,2026,,federal,US House,09,,,"WILLIAMS, M LATROY",DEM,,challenger,not_yet_statutory_candidate,fec,H6TN09415
 TN,2026,,federal,US Senate,,,*,"BRADSHAW, MARQUITA",DEM,,challenger,statutory_candidate,fec,S4TN00542
 TN,2026,,federal,US Senate,,,*,"BREWER, MARIA A",DEM,,challenger,statutory_candidate,fec,S6TN00380
-TN,2026,,federal,US Senate,,,*,"CHANDLER, THARON",IND,,,not_yet_statutory_candidate,fec,S4TN00583
+TN,2026,,federal,US Senate,,,*,"CHANDLER, THARON",IND,,challenger,not_yet_statutory_candidate,fec,S4TN00583
 TN,2026,,federal,US Senate,,,*,"HAGERTY, BILL",REP,,incumbent,statutory_candidate,fec,S0TN00169
 TN,2026,,federal,US Senate,,,*,"JONES, ROBERT THOMAS",IND,,challenger,statutory_candidate,fec,S6TN00372
 TN,2026,,federal,US Senate,,,*,"MATTHEWS, YOSHI D.",IND,,challenger,statutory_candidate,fec,S6TN00364
 TN,2026,,federal,US Senate,,,*,"MCCANTS, KEVIN LEE MR.",DEM,,challenger,not_yet_statutory_candidate,fec,S6TN00406
-TN,2026,,federal,US Senate,,,*,"MILLER-WATKINS, CIVIL",DEM,,,not_yet_statutory_candidate,fec,S4TN00534
+TN,2026,,federal,US Senate,,,*,"MILLER-WATKINS, CIVIL",DEM,,challenger,not_yet_statutory_candidate,fec,S4TN00534
 TN,2026,,federal,US Senate,,,*,"MIXON, ANDREW WOODRUFF MR",FED,,challenger,not_yet_statutory_candidate,fec,S6TN00331
 TN,2026,,federal,US Senate,,,*,"MIXON, ANDREW WOODRUFF MR",IND,,challenger,not_yet_statutory_candidate,fec,S6TN00323
 TN,2026,,federal,US Senate,,,*,"ONYEJIAKA, DIANA",DEM,,challenger,not_yet_statutory_candidate,fec,S0TN00193
@@ -4107,7 +4107,7 @@ TX,2026,,federal,US Senate,,,*,"ADEFOPE, JOHN",REP,,challenger,not_yet_statutory
 TX,2026,,federal,US Senate,,,*,"ALLEN, KEITH",REP,,challenger,not_yet_statutory_candidate,fec,S6TX00305
 TX,2026,,federal,US Senate,,,*,"ALLRED, COLIN",DEM,,challenger,statutory_candidate,fec,S4TX00722
 TX,2026,,federal,US Senate,,,*,"ALVAREZ, ANDREW",REP,,challenger,not_yet_statutory_candidate,fec,S6TX00370
-TX,2026,,federal,US Senate,,,*,"AYERS, AVERY L",W,,,not_yet_statutory_candidate,fec,S4TX00441
+TX,2026,,federal,US Senate,,,*,"AYERS, AVERY L",W,,challenger,not_yet_statutory_candidate,fec,S4TX00441
 TX,2026,,federal,US Senate,,,*,"BENDER, ANNA",REP,,challenger,statutory_candidate,fec,S6TX00560
 TX,2026,,federal,US Senate,,,*,"BIERSCHWALE, VIRGIL",REP,,challenger,statutory_candidate,fec,S0TX00365
 TX,2026,,federal,US Senate,,,*,"BROWN GAINES, JENNIFER TAWANDA",LBL,,challenger,not_yet_statutory_candidate,fec,S6TX00594
@@ -4121,7 +4121,7 @@ TX,2026,,federal,US Senate,,,*,"DUNCAN, ALEXANDER",REP,,challenger,not_yet_statu
 TX,2026,,federal,US Senate,,,*,"EVANS, RONALD JR",IND,,challenger,not_yet_statutory_candidate,fec,S6TX00446
 TX,2026,,federal,US Senate,,,*,"FORD, CAMENCIA",NNE,,challenger,not_yet_statutory_candidate,fec,S6TX00404
 TX,2026,,federal,US Senate,,,*,"HALL, BRADFORD WINSTON",W,,challenger,statutory_candidate,fec,S6TX00636
-TX,2026,,federal,US Senate,,,*,"HASSAN, AHMAD",DEM,,,not_yet_statutory_candidate,fec,S4TX00821
+TX,2026,,federal,US Senate,,,*,"HASSAN, AHMAD",DEM,,challenger,not_yet_statutory_candidate,fec,S4TX00821
 TX,2026,,federal,US Senate,,,*,"HUNT, WESLEY",REP,,challenger,statutory_candidate,fec,S6TX00511
 TX,2026,,federal,US Senate,,,*,"HUSE, RODGER",US,,challenger,not_yet_statutory_candidate,fec,S6TX00602
 TX,2026,,federal,US Senate,,,*,"KHAN, GULREZ",REP,,challenger,statutory_candidate,fec,S6TX00362
@@ -4133,7 +4133,7 @@ TX,2026,,federal,US Senate,,,*,"PAXTON, WARREN KENNETH JR.",REP,,challenger,stat
 TX,2026,,federal,US Senate,,,*,"SCHMOKER, TONY",REP,,challenger,not_yet_statutory_candidate,fec,S6TX00321
 TX,2026,,federal,US Senate,,,*,"SIMMONS, JADE",IND,,challenger,not_yet_statutory_candidate,fec,S6TX00503
 TX,2026,,federal,US Senate,,,*,"SIMMONS, JADE",IND,,challenger,statutory_candidate,fec,S6TX00495
-TX,2026,,federal,US Senate,,,*,"SIMS, DANIEL M",LIB,,,statutory_candidate,fec,S6TX00586
+TX,2026,,federal,US Senate,,,*,"SIMS, DANIEL M",LIB,,challenger,statutory_candidate,fec,S6TX00586
 TX,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutory_candidate,fec,S6TX00644
 TX,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,challenger,not_yet_statutory_candidate,fec,S6TX00693
 TX,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,challenger,not_yet_statutory_candidate,fec,S6TX00701
@@ -4172,7 +4172,7 @@ US,2025,,federal,US President,,,*,"PICKETT, PAIGE SUMMER",UNK,,challenger,not_ye
 US,2025,,federal,US President,,,*,"ROBERTSON, FANTAZIA",LBL,,challenger,not_yet_statutory_candidate,fec,P60024023
 US,2025,,federal,US President,,,*,"SAIDE, AHMAD",GOO,,challenger,not_yet_statutory_candidate,fec,P60024288
 US,2025,,federal,US President,,,*,"SAYRS, SARAH MISS",SUS,,challenger,not_yet_statutory_candidate,fec,P60024650
-US,2025,,federal,US President,,,*,"SCALES, JOSHUA",AMP,,,not_yet_statutory_candidate,fec,P60024098
+US,2025,,federal,US President,,,*,"SCALES, JOSHUA",AMP,,challenger,not_yet_statutory_candidate,fec,P60024098
 US,2025,,federal,US President,,,*,"SCALES, JOSHUA KELBY",AMP,,challenger,not_yet_statutory_candidate,fec,P60024106
 US,2025,,federal,US President,,,*,"SUNDAY, DAVE",GRE,,challenger,not_yet_statutory_candidate,fec,P60024304
 US,2025,,federal,US President,,,*,"THOMAS, CHAD JOSEPH",REP,,challenger,not_yet_statutory_candidate,fec,P60024437
@@ -4183,10 +4183,10 @@ US,2026,,federal,US President,,,*,"BELL, WILLIAM",CIT,,challenger,not_yet_statut
 US,2026,,federal,US President,,,*,"BRISSON, JAMES M MR",DEM,,challenger,not_yet_statutory_candidate,fec,P60023991
 US,2026,,federal,US President,,,*,"CASANOVA, ASHLEY",REP,,challenger,not_yet_statutory_candidate,fec,P60024833
 US,2026,,federal,US President,,,*,"CHAMBLEE, JOHNATHAN TROY MR.",DNC,,challenger,not_yet_statutory_candidate,fec,P60024593
-US,2026,,federal,US President,,,*,"CHESTNUT, KING JAMALL",REP,,,not_yet_statutory_candidate,fec,P40008542
+US,2026,,federal,US President,,,*,"CHESTNUT, KING JAMALL",REP,,challenger,not_yet_statutory_candidate,fec,P40008542
 US,2026,,federal,US President,,,*,"CRENSHAW, JAMILL",REP,,challenger,not_yet_statutory_candidate,fec,P60024825
 US,2026,,federal,US President,,,*,"ELLSWORTH, BARRY MR.",DEM,,challenger,not_yet_statutory_candidate,fec,P60024601
-US,2026,,federal,US President,,,*,"FOX, CHERUNDA LYNN",IND,,,not_yet_statutory_candidate,fec,P60005303
+US,2026,,federal,US President,,,*,"FOX, CHERUNDA LYNN",IND,,challenger,not_yet_statutory_candidate,fec,P60005303
 US,2026,,federal,US President,,,*,"FOX, JIMMY LEE MR.",DEM,,challenger,not_yet_statutory_candidate,fec,P60023751
 US,2026,,federal,US President,,,*,"GEDDES, JEFF ALLEN TANK SR",AIC,,challenger,not_yet_statutory_candidate,fec,P60024817
 US,2026,,federal,US President,,,*,"GENTER, MARTIN ROBERT MR. JR.",IND,,challenger,not_yet_statutory_candidate,fec,P60024627
@@ -4197,7 +4197,7 @@ US,2026,,federal,US President,,,*,"HAWKINS AL MAKTOUM JARRAH ASMA, KEEYAN",CMD,,
 US,2026,,federal,US President,,,*,"JAMES, JOSEPH MR",OTH,,challenger,not_yet_statutory_candidate,fec,P60024841
 US,2026,,federal,US President,,,*,"JAMES, JOSEPH MR",OTH,,challenger,not_yet_statutory_candidate,fec,P60024858
 US,2026,,federal,US President,,,*,"JOHNSON, CHAUNCEY RAY MR JR",UNI,,challenger,not_yet_statutory_candidate,fec,P60024635
-US,2026,,federal,US President,,,*,"JOKINEN, MERCEDES",REP,,,not_yet_statutory_candidate,fec,P60024544
+US,2026,,federal,US President,,,*,"JOKINEN, MERCEDES",REP,,challenger,not_yet_statutory_candidate,fec,P60024544
 US,2026,,federal,US President,,,*,"MAGDALENO, ISAAC J",NNE,,challenger,not_yet_statutory_candidate,fec,P60024577
 US,2026,,federal,US President,,,*,"MCCLANAHAN, LOUIS EARL LLL",DEM,,challenger,not_yet_statutory_candidate,fec,P60023744
 US,2026,,federal,US President,,,*,"NEZARUS, NEZARUS ROBERT J",OTH,,challenger,not_yet_statutory_candidate,fec,P60024312
@@ -4590,12 +4590,12 @@ WV,2026,,federal,US Senate,,,*,"FETTY ANDERSON, RACHEL LEE",DEM,,challenger,stat
 WV,2026,,federal,US Senate,,,*,"GAASERUD, ALEXANDER",REP,,challenger,not_yet_statutory_candidate,fec,S6WV00154
 WV,2026,,federal,US Senate,,,*,"KESSLER, JEFFREY VINCENT",DEM,,challenger,statutory_candidate,fec,S6WV00196
 WV,2026,,federal,US Senate,,,*,"MCKINNEY, BRYAN",REP,,challenger,not_yet_statutory_candidate,fec,S4WV00365
-WV,2026,,federal,US Senate,,,*,"MCNULTY, JANET",REP,,,statutory_candidate,fec,S4WV00407
+WV,2026,,federal,US Senate,,,*,"MCNULTY, JANET",REP,,challenger,statutory_candidate,fec,S4WV00407
 WV,2026,,federal,US Senate,,,*,"PHILLIPS, RIO",IND,,challenger,statutory_candidate,fec,S6WV00170
 WV,2026,,federal,US Senate,,,*,"SHREWSBURY, ZACHARY C",DEM,,challenger,statutory_candidate,fec,S4WV00357
 WV,2026,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,challenger,not_yet_statutory_candidate,fec,S6WV00212
 WV,2026,,federal,US Senate,,,*,"WILLIS, THOMAS EDWARD II",REP,,challenger,statutory_candidate,fec,S6WV00162
-WV,2026,,federal,US Senate,,,*,"WILSON, S. MARSHALL",CON,,,statutory_candidate,fec,S6WV00204
+WV,2026,,federal,US Senate,,,*,"WILSON, S. MARSHALL",CON,,challenger,statutory_candidate,fec,S6WV00204
 WY,2026,,federal,US House,00,,*,"BALOW, JILLIAN",REP,,open_seat,statutory_candidate,fec,H6WY00225
 WY,2026,,federal,US House,00,,*,"BITEMAN, DENNIS BO DEAN II",REP,,open_seat,statutory_candidate,fec,H6WY00241
 WY,2026,,federal,US House,00,,*,"CHAPMAN, FRANK",REP,,open_seat,statutory_candidate,fec,H6WY01157
@@ -4610,10 +4610,10 @@ WY,2026,,federal,US House,00,,*,"HAGGIT, JEFFREY",CON,,open_seat,not_yet_statuto
 WY,2026,,federal,US House,00,,*,"KINNEY, LISA",DEM,,open_seat,statutory_candidate,fec,H6WY01173
 WY,2026,,federal,US House,00,,*,"RASNER, REID",REP,,open_seat,statutory_candidate,fec,H6WY01116
 WY,2026,,federal,US House,00,,*,"WORKMAN, DANIEL VERL",IND,,open_seat,not_yet_statutory_candidate,fec,H6WY01108
-WY,2026,,federal,US Senate,,,*,"BENAVIDEZ, BILLY ARTHUR",DEM,,,not_yet_statutory_candidate,fec,S6WY00258
+WY,2026,,federal,US Senate,,,*,"BENAVIDEZ, BILLY ARTHUR",DEM,,open_seat,not_yet_statutory_candidate,fec,S6WY00258
 WY,2026,,federal,US Senate,,,*,"BYRD, JAMES WILLARD MR.",DEM,,challenger,statutory_candidate,fec,S6WY00217
 WY,2026,,federal,US Senate,,,*,"HAGEMAN, HARRIET",REP,,open_seat,statutory_candidate,fec,S6WY00209
-WY,2026,,federal,US Senate,,,*,"HOLTZ, JOHN",REP,,,not_yet_statutory_candidate,fec,S8WY00213
+WY,2026,,federal,US Senate,,,*,"HOLTZ, JOHN",REP,,open_seat,not_yet_statutory_candidate,fec,S8WY00213
 WY,2026,,federal,US Senate,,,*,"LUMMIS, CYNTHIA MARIE MRS.",REP,,incumbent,statutory_candidate,fec,S0WY00137
 WY,2026,,federal,US Senate,,,*,"MEAD, SAMUEL",REP,,challenger,statutory_candidate,fec,S6WY00225
 WY,2026,,federal,US Senate,,,*,"RASNER, REID",REP,,open_seat,statutory_candidate,fec,S4WY00162
