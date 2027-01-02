@@ -1,0 +1,1328 @@
+state,election_year,election_date,level,office,district,jurisdiction,counties,candidate_name,party,election_type,incumbent_status,candidate_status,source,source_candidate_id
+AK,2028,,federal,US House,00,,*,"BEGICH, NICHOLAS III",REP,,,not_yet_statutory_candidate,fec,H2AK01083
+AK,2028,,federal,US Senate,,,*,"MURKOWSKI, LISA",REP,,incumbent,statutory_candidate,fec,S4AK00099
+AK,2028,,federal,US Senate,,,*,"RYAN, JAMES MICHAEL",REP,,,not_yet_statutory_candidate,fec,S8AK00173
+AL,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8AL00522
+AL,2028,,federal,US House,01,,,"CARL, JERRY LEE, JR",REP,,,not_yet_statutory_candidate,fec,H0AL01055
+AL,2028,,federal,US House,02,,,"FIGURES, SHOMARI C.",DEM,,,not_yet_statutory_candidate,fec,H4AL02170
+AL,2028,,federal,US House,02,,,"RICHARDSON, JAMES",REP,,,not_yet_statutory_candidate,fec,H6AL01128
+AL,2028,,federal,US House,03,,,"ROGERS, MICHAEL",REP,,,not_yet_statutory_candidate,fec,H2AL03032
+AL,2028,,federal,US House,04,,,"ADERHOLT, ROBERT B. REP.",REP,,,not_yet_statutory_candidate,fec,H6AL04098
+AL,2028,,federal,US House,04,,,"COBB, LEE JEH",W,,,not_yet_statutory_candidate,fec,H6AL04171
+AL,2028,,federal,US House,05,,,"SHERMAN, WILLIAM",REP,,,not_yet_statutory_candidate,fec,H8AL05224
+AL,2028,,federal,US House,05,,,"STRONG, DALE W",REP,,,not_yet_statutory_candidate,fec,H2AL05102
+AL,2028,,federal,US House,06,,,"PALMER, GARY",REP,,,not_yet_statutory_candidate,fec,H4AL06098
+AL,2028,,federal,US House,07,,,"MURPHY, MORGAN W. W.",REP,,,not_yet_statutory_candidate,fec,H6AL07190
+AL,2028,,federal,US House,07,,,"SEWELL, TERRI A.",DEM,,,not_yet_statutory_candidate,fec,H0AL07086
+AL,2028,,federal,US Senate,,,*,"BRITT, KATIE BOYD",REP,,incumbent,statutory_candidate,fec,S2AL00145
+AL,2028,,federal,US Senate,,,*,"CASH, DAVID MCCULLOUGH MR.",DEM,,,not_yet_statutory_candidate,fec,S8AL00555
+AL,2028,,federal,US Senate,,,*,"DEAS, DALE SHELTON DR. JR.",REP,,,not_yet_statutory_candidate,fec,S8AL00514
+AL,2028,,federal,US Senate,,,*,"JOHNSON, GARY",DEM,,,not_yet_statutory_candidate,fec,S8AL00563
+AL,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8AL00530
+AL,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8AL00548
+AR,2028,,federal,US House,01,,,"CRAWFORD, ERIC ALAN RICK",REP,,,not_yet_statutory_candidate,fec,H0AR01083
+AR,2028,,federal,US House,02,,,"HILL, JAMES FRENCH",REP,,,not_yet_statutory_candidate,fec,H4AR02141
+AR,2028,,federal,US House,02,,,"JONES, CHRIS",DEM,,,not_yet_statutory_candidate,fec,H6AR02286
+AR,2028,,federal,US House,03,,,"WOMACK, STEPHEN A THE HON",REP,,,not_yet_statutory_candidate,fec,H0AR03055
+AR,2028,,federal,US Senate,,,*,"BOOZMAN, SEN. JOHN",REP,,incumbent,statutory_candidate,fec,S0AR00150
+AR,2028,,federal,US Senate,,,*,"WHITFIELD, DANIEL ALLEN",DEM,,,not_yet_statutory_candidate,fec,S0AR00218
+AZ,2028,,federal,US House,01,,,"SHAH, AMISH DR.",DEM,,,not_yet_statutory_candidate,fec,H4AZ01194
+AZ,2028,,federal,US House,02,,,"DESCHEENIE, ERIC",DEM,,,not_yet_statutory_candidate,fec,H6AZ02221
+AZ,2028,,federal,US House,03,,,"ANSARI, YASSAMIN",DEM,,,not_yet_statutory_candidate,fec,H4AZ03109
+AZ,2028,,federal,US House,03,,,"REDKEY, DAVID WAYNE MR.",DEM,,,not_yet_statutory_candidate,fec,H8AZ03183
+AZ,2028,,federal,US House,04,,,"DAVISON, JERONE",REP,,,not_yet_statutory_candidate,fec,H6AZ04227
+AZ,2028,,federal,US House,04,,,"STANTON, GREG",DEM,,,not_yet_statutory_candidate,fec,H8AZ09040
+AZ,2028,,federal,US House,05,,,"LEE, ELIZABETH",DEM,,,not_yet_statutory_candidate,fec,H6AZ05240
+AZ,2028,,federal,US House,07,,,"GRIJALVA, ADELITA",DEM,,,not_yet_statutory_candidate,fec,H6AZ07121
+AZ,2028,,federal,US House,08,,,"HAMADEH, ABRAHAM",REP,,,not_yet_statutory_candidate,fec,H4AZ08108
+AZ,2028,,federal,US House,09,,,"WINTER, JAMES BRADY YN2",DEM,,,not_yet_statutory_candidate,fec,H8AZ09073
+AZ,2028,,federal,US Senate,,,*,"KELLY, MARK",DEM,,incumbent,statutory_candidate,fec,S0AZ00350
+AZ,2028,,federal,US Senate,,,*,"ROGERS, WENDY",REP,,,not_yet_statutory_candidate,fec,S8AZ00395
+AZ,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8AZ00387
+AZ,2028,,federal,US Senate,,,*,"WILLS, LONNIE MR.",REP,,,not_yet_statutory_candidate,fec,S8AZ00379
+CA,2027,,federal,US House,01,,,"CASSIDY, BRIAN",REP,,,not_yet_statutory_candidate,fec,H8CA01299
+CA,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8CA00697
+CA,2028,,federal,US House,01,,,"MCGUIRE, MIKE",DEM,,,not_yet_statutory_candidate,fec,H6CA01269
+CA,2028,,federal,US House,02,,,"HUFFMAN, JARED",DEM,,,not_yet_statutory_candidate,fec,H2CA06259
+CA,2028,,federal,US House,03,,,"BERA, AMERISH",DEM,,,not_yet_statutory_candidate,fec,H0CA03078
+CA,2028,,federal,US House,03,,,"SHABAZZ, JALEEL RASHID MR.",OTH,,,not_yet_statutory_candidate,fec,H8CA03188
+CA,2028,,federal,US House,04,,,"JONES, ERIC",DEM,,,not_yet_statutory_candidate,fec,H6CA04222
+CA,2028,,federal,US House,05,,,"BARKLEY, MICHAEL JAMES MR.",DEM,,,not_yet_statutory_candidate,fec,H2CA00096
+CA,2028,,federal,US House,06,,,"PAN, RICHARD DR.",DEM,,,not_yet_statutory_candidate,fec,H6CA03158
+CA,2028,,federal,US House,07,,,"MATSUI, DORIS",DEM,,,not_yet_statutory_candidate,fec,H6CA05195
+CA,2028,,federal,US House,07,,,"NAZHAT, ENAYAT MR.",DEM,,,not_yet_statutory_candidate,fec,H6CA07167
+CA,2028,,federal,US House,07,,,"VANG, MAI",DEM,,,not_yet_statutory_candidate,fec,H6CA07175
+CA,2028,,federal,US House,08,,,"GARAMENDI, JOHN",DEM,,,not_yet_statutory_candidate,fec,H0CA10149
+CA,2028,,federal,US House,08,,,"MACKENZIE, LAURIE JOHN",REP,,,not_yet_statutory_candidate,fec,H6CA04198
+CA,2028,,federal,US House,09,,,"HARDER, JOSH",DEM,,,not_yet_statutory_candidate,fec,H8CA10126
+CA,2028,,federal,US House,10,,,"DESAULNIER, MARK",DEM,,,not_yet_statutory_candidate,fec,H0CA10073
+CA,2028,,federal,US House,11,,,"HURABIELL, MARIE",DEM,,,not_yet_statutory_candidate,fec,H6CA11318
+CA,2028,,federal,US House,11,,,"SHARMA, NISHA",REP,,,not_yet_statutory_candidate,fec,H0CA15262
+CA,2028,,federal,US House,11,,,"WIENER, SCOTT",DEM,,,not_yet_statutory_candidate,fec,H8CA11116
+CA,2028,,federal,US House,12,,,"SIMON, LATEEFAH",DEM,,,not_yet_statutory_candidate,fec,H4CA12154
+CA,2028,,federal,US House,13,,,"GRAY, ADAM C.",DEM,,,not_yet_statutory_candidate,fec,H2CA13115
+CA,2028,,federal,US House,13,,,"SIGALA, ANGELINA",DEM,,,not_yet_statutory_candidate,fec,H6CA13173
+CA,2028,,federal,US House,14,,,"WAHAB, DR. AISHA",DEM,,,not_yet_statutory_candidate,fec,H0CA15213
+CA,2028,,federal,US House,15,,,"KUMAR, MANTOSH",DEM,,,not_yet_statutory_candidate,fec,H6CA15186
+CA,2028,,federal,US House,15,,,"MULLIN, KEVIN",DEM,,,not_yet_statutory_candidate,fec,H2CA14162
+CA,2028,,federal,US House,16,,,"LICCARDO, SAM T.",DEM,,,not_yet_statutory_candidate,fec,H4CA16197
+CA,2028,,federal,US House,17,,,"KHANNA, ROHIT",DEM,,,not_yet_statutory_candidate,fec,H4CA12055
+CA,2028,,federal,US House,17,,,"TANDON, RITESH",REP,,,not_yet_statutory_candidate,fec,H0CA17193
+CA,2028,,federal,US House,18,,,"LOFGREN, ZOE",DEM,,,not_yet_statutory_candidate,fec,H4CA16049
+CA,2028,,federal,US House,19,,,"PANETTA, JIMMY",DEM,,,not_yet_statutory_candidate,fec,H6CA20152
+CA,2028,,federal,US House,20,,,"FONG, VINCE",REP,,,not_yet_statutory_candidate,fec,H4CA20181
+CA,2028,,federal,US House,20,,,"VAN SCOTTER, SANDRA",DEM,,,not_yet_statutory_candidate,fec,H6CA20228
+CA,2028,,federal,US House,21,,,"ARBALLO, PHIL",DEM,,,not_yet_statutory_candidate,fec,H0CA22102
+CA,2028,,federal,US House,21,,,"COSTA, JIM",DEM,,,not_yet_statutory_candidate,fec,H4CA20082
+CA,2028,,federal,US House,22,,,"VILLEGAS, RANDY",DEM,,,not_yet_statutory_candidate,fec,H6CA22190
+CA,2028,,federal,US House,23,,,"HODGE, TESSA LYNN",DEM,,,not_yet_statutory_candidate,fec,H6CA23230
+CA,2028,,federal,US House,23,,,"LACEY, SCOTT",REP,,,not_yet_statutory_candidate,fec,H8CA23145
+CA,2028,,federal,US House,23,,,"OBERNOLTE, JAY",REP,,,not_yet_statutory_candidate,fec,H0CA08135
+CA,2028,,federal,US House,24,,,"CARBAJAL, SALUD O.",DEM,,,not_yet_statutory_candidate,fec,H6CA24303
+CA,2028,,federal,US House,24,,,"SMITH, LEO VERDUN PASTOR JR.",ASP,,,not_yet_statutory_candidate,fec,H8CA24168
+CA,2028,,federal,US House,25,,,"RUIZ, RAUL DR.",DEM,,,not_yet_statutory_candidate,fec,H2CA36439
+CA,2028,,federal,US House,26,,,"IRWIN, JACQUI V",DEM,,,not_yet_statutory_candidate,fec,H6CA26266
+CA,2028,,federal,US House,26,,,"MORENO- PEREZ, KATRINA MARIELLE",REP,,,not_yet_statutory_candidate,fec,H8CA26155
+CA,2028,,federal,US House,27,,,"WHITESIDES, GEORGE",DEM,,,not_yet_statutory_candidate,fec,H4CA27111
+CA,2028,,federal,US House,28,,,"CHU, JUDY",DEM,,,not_yet_statutory_candidate,fec,H0CA32101
+CA,2028,,federal,US House,28,,,"TUCKER, MICHAEL WYATT II",DEM,,,not_yet_statutory_candidate,fec,H6CA28197
+CA,2028,,federal,US House,29,,,"RIVAS, LUZ",DEM,,,not_yet_statutory_candidate,fec,H4CA29141
+CA,2028,,federal,US House,30,,,"FRIEDMAN, LAURA",DEM,,,not_yet_statutory_candidate,fec,H4CA30149
+CA,2028,,federal,US House,30,,,"MELVOIN, NICK",DEM,,,not_yet_statutory_candidate,fec,H4CA30131
+CA,2028,,federal,US House,31,,,"CISNEROS, GILBERT",DEM,,,not_yet_statutory_candidate,fec,H8CA39174
+CA,2028,,federal,US House,32,,,"SHERMAN, BRAD",DEM,,,not_yet_statutory_candidate,fec,H6CA24113
+CA,2028,,federal,US House,33,,,"AGUILAR, PETE",DEM,,,not_yet_statutory_candidate,fec,H2CA31125
+CA,2028,,federal,US House,34,,,"GONZALES-TORRES, ANGELA",DEM,,,not_yet_statutory_candidate,fec,H6CA34286
+CA,2028,,federal,US House,34,,,"LUCERO, ROBERT",DEM,,,not_yet_statutory_candidate,fec,H6CA34294
+CA,2028,,federal,US House,35,,,"CARGILE, MIKE",REP,,,not_yet_statutory_candidate,fec,H0CA35146
+CA,2028,,federal,US House,35,,,"TORRES, NORMA",DEM,,,not_yet_statutory_candidate,fec,H4CA35031
+CA,2028,,federal,US House,36,,,"IBRAHIM, MOHAMMED SALMAN IBRAHIM",REP,,,not_yet_statutory_candidate,fec,H8CA36212
+CA,2028,,federal,US House,36,,,"LIEU, TED",DEM,,,not_yet_statutory_candidate,fec,H4CA33119
+CA,2028,,federal,US House,36,,,"TOOMIM, LEAH MELISSA",REP,,,not_yet_statutory_candidate,fec,H2CA00146
+CA,2028,,federal,US House,37,,,"KAMLAGER-DOVE, SYDNEY",DEM,,,not_yet_statutory_candidate,fec,H2CA37304
+CA,2028,,federal,US House,38,,,"SOLIS, HILDA",DEM,,,not_yet_statutory_candidate,fec,H6CA38139
+CA,2028,,federal,US House,39,,,"TAKANO, MARK",DEM,,,not_yet_statutory_candidate,fec,H2CA43245
+CA,2028,,federal,US House,40,,,"CALVERT, KEN",REP,,,not_yet_statutory_candidate,fec,H2CA37023
+CA,2028,,federal,US House,41,,,"SANCHEZ, LINDA",DEM,,,not_yet_statutory_candidate,fec,H2CA39078
+CA,2028,,federal,US House,42,,,"BURLEY, BRIAN J MR.",REP,,,not_yet_statutory_candidate,fec,H0CA48172
+CA,2028,,federal,US House,42,,,"GARCIA, ROBERT",DEM,,,not_yet_statutory_candidate,fec,H2CA47188
+CA,2028,,federal,US House,43,,,"WATERS, MAXINE MS",DEM,,,not_yet_statutory_candidate,fec,H4CA23011
+CA,2028,,federal,US House,44,,,"BARRAGAN, NANETTE",DEM,,,not_yet_statutory_candidate,fec,H6CA44103
+CA,2028,,federal,US House,45,,,"TRAN, DEREK",DEM,,,not_yet_statutory_candidate,fec,H4CA45170
+CA,2028,,federal,US House,46,,,"CORREA, LOU",DEM,,,not_yet_statutory_candidate,fec,H6CA46116
+CA,2028,,federal,US House,47,,,"MIN, DAVE",DEM,,,not_yet_statutory_candidate,fec,H4CA47085
+CA,2028,,federal,US House,48,,,"VON WILPERT, MARNI",DEM,,,not_yet_statutory_candidate,fec,H6CA48310
+CA,2028,,federal,US House,49,,,"LEVIN, MIKE",DEM,,,not_yet_statutory_candidate,fec,H8CA49058
+CA,2028,,federal,US House,50,,,"PEREZ, ERNESTO NOEL MR",DEM,,,not_yet_statutory_candidate,fec,H6CA50282
+CA,2028,,federal,US House,50,,,"PETERS, SCOTT",DEM,,,not_yet_statutory_candidate,fec,H2CA52089
+CA,2028,,federal,US House,50,,,"RYANS, JERLILIA MS.",DEM,,,not_yet_statutory_candidate,fec,H0CA52091
+CA,2028,,federal,US House,51,,,"JACOBS, SARA",DEM,,,not_yet_statutory_candidate,fec,H8CA49074
+CA,2028,,federal,US House,52,,,"VARGAS, JUAN C.",DEM,,,not_yet_statutory_candidate,fec,H2CA50026
+CA,2028,,federal,US Senate,,,*,"AGBEDE, AKINYEMI",DEM,,,not_yet_statutory_candidate,fec,S6CA00634
+CA,2028,,federal,US Senate,,,*,"BRADLEY, JAMES",REP,,challenger,statutory_candidate,fec,S8CA00515
+CA,2028,,federal,US Senate,,,*,"DOROTHY, DOMINICK J",DEM,,challenger,not_yet_statutory_candidate,fec,S8CA00671
+CA,2028,,federal,US Senate,,,*,"JUAREZ, GABRIEL",DEM,,,not_yet_statutory_candidate,fec,S8CA00689
+CA,2028,,federal,US Senate,,,*,"LIEW, SARAH SUN DR.",REP,,,not_yet_statutory_candidate,fec,S2CA00872
+CA,2028,,federal,US Senate,,,*,"PADILLA, ALEX",DEM,,incumbent,statutory_candidate,fec,S2CA00955
+CA,2028,,federal,US Senate,,,*,"WILLIAMS, SHONIQUE",DEM,,,not_yet_statutory_candidate,fec,S8CA00747
+CO,2027,,federal,US Senate,,,*,"BIAS, JASON AARON",REP,,challenger,not_yet_statutory_candidate,fec,S8CO00255
+CO,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8CO00263
+CO,2028,,federal,US House,01,,,"KIROS, MELAT",DEM,,,not_yet_statutory_candidate,fec,H6CO01273
+CO,2028,,federal,US House,02,,,"NEGUSE, JOSEPH",DEM,,,not_yet_statutory_candidate,fec,H8CO02160
+CO,2028,,federal,US House,03,,,"HURD, JEFFREY",REP,,,not_yet_statutory_candidate,fec,H4CO03357
+CO,2028,,federal,US House,04,,,"EVANS, TIMOTHY GABRIEL JOSEPH",REP,,,not_yet_statutory_candidate,fec,H4CO08034
+CO,2028,,federal,US House,04,,,"LAUBACHER, EILEEN",DEM,,,not_yet_statutory_candidate,fec,H6CO04202
+CO,2028,,federal,US House,04,,,"PETERSEN, JEREMY JAMES",REP,,,not_yet_statutory_candidate,fec,H8CO04158
+CO,2028,,federal,US House,04,,,"TREIBERT, JAMES K",OTH,,,not_yet_statutory_candidate,fec,H8CO04141
+CO,2028,,federal,US House,05,,,"KILLIN, JESSICA WILLOW",DEM,,,not_yet_statutory_candidate,fec,H6CO05324
+CO,2028,,federal,US House,06,,,"CROW, JASON",DEM,,,not_yet_statutory_candidate,fec,H8CO06229
+CO,2028,,federal,US House,06,,,"FALCO, ANDE",REP,,,not_yet_statutory_candidate,fec,H8CO06328
+CO,2028,,federal,US House,07,,,"PETTERSEN, BRITTANY LOUISE",DEM,,,not_yet_statutory_candidate,fec,H8CO07045
+CO,2028,,federal,US House,08,,,"RUTINEL, MANNY",DEM,,,not_yet_statutory_candidate,fec,H6CO08013
+CO,2028,,federal,US Senate,,,*,"BENNET, MICHAEL F.",DEM,,incumbent,statutory_candidate,fec,S0CO00211
+CO,2028,,federal,US Senate,,,*,"HOWARD, JACQUELINE DENISE DR",DEM,,,not_yet_statutory_candidate,fec,S8CO00271
+CT,2028,,federal,US House,01,,,"BRONIN, LUKE",DEM,,,not_yet_statutory_candidate,fec,H6CT01206
+CT,2028,,federal,US House,02,,,"COURTNEY, JOSEPH",DEM,,,not_yet_statutory_candidate,fec,H2CT02112
+CT,2028,,federal,US House,03,,,"DELAURO, ROSA L",DEM,,,not_yet_statutory_candidate,fec,H0CT03072
+CT,2028,,federal,US House,04,,,"HIMES, JIM",DEM,,,not_yet_statutory_candidate,fec,H8CT04172
+CT,2028,,federal,US House,05,,,"HAYES, JAHANA",DEM,,,not_yet_statutory_candidate,fec,H8CT05245
+CT,2028,,federal,US House,05,,,"NUNZIATA, ANTONIO",REP,,,not_yet_statutory_candidate,fec,H8CT05161
+CT,2028,,federal,US Senate,,,*,"BLUMENTHAL, RICHARD",DEM,,incumbent,statutory_candidate,fec,S0CT00177
+CT,2028,,federal,US Senate,,,*,"HYDUCHAK, ANDREW",IND,,,not_yet_statutory_candidate,fec,S8CT00162
+CT,2028,,federal,US Senate,,,*,"WILCOX, TIMOTHY",REP,,,not_yet_statutory_candidate,fec,S8CT00170
+DC,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8DC00036
+DE,2028,,federal,US House,00,,*,"GARVIN, CHRISTOPHER",DEM,,,not_yet_statutory_candidate,fec,H8DE01069
+DE,2028,,federal,US House,00,,*,"MCBRIDE, SARAH ELIZABETH",DEM,,,not_yet_statutory_candidate,fec,H4DE00045
+DE,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8DE00194
+FL,2027,,federal,US House,02,,,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,H8FL02121
+FL,2027,,federal,US House,13,,,"LEFF, SUSAN ROCHELLE",DEM,,,not_yet_statutory_candidate,fec,H8FL13151
+FL,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8FL00349
+FL,2028,,federal,US House,01,,,"DIMMOCK, AARON",REP,,,not_yet_statutory_candidate,fec,H4FL01213
+FL,2028,,federal,US House,01,,,"PATRONIS, JIMMY JR.",REP,,,not_yet_statutory_candidate,fec,H6FL01390
+FL,2028,,federal,US House,02,,,"COOK, PATRICIA PAIGE MS",REP,,,not_yet_statutory_candidate,fec,H8FL02113
+FL,2028,,federal,US House,02,,,"ROGERS, AUSTIN",REP,,,not_yet_statutory_candidate,fec,H6FL02331
+FL,2028,,federal,US House,02,,,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,H8FL02139
+FL,2028,,federal,US House,03,,,"CAMMACK, KAT",REP,,,not_yet_statutory_candidate,fec,H0FL03175
+FL,2028,,federal,US House,03,,,"KENT, RYAN THOMAS",REP,,,not_yet_statutory_candidate,fec,H8FL03079
+FL,2028,,federal,US House,03,,,"STEBBINS, ANTHONY",LIB,,,not_yet_statutory_candidate,fec,H4FL03128
+FL,2028,,federal,US House,04,,,"BEAN, AARON P.",REP,,,not_yet_statutory_candidate,fec,H2FL04211
+FL,2028,,federal,US House,04,,,"WASHINGTON, EUGENE DAFFAH SIR III",IND,,,not_yet_statutory_candidate,fec,H6FL04253
+FL,2028,,federal,US House,05,,,"JOHNSON, ELI",DEM,,,not_yet_statutory_candidate,fec,H6FL05219
+FL,2028,,federal,US House,05,,,"RUTHERFORD, JOHN",REP,,,not_yet_statutory_candidate,fec,H6FL04105
+FL,2028,,federal,US House,06,,,"YONCE, ERIC",DEM,,,not_yet_statutory_candidate,fec,H6FL06340
+FL,2028,,federal,US House,08,,,"HARIDOPOLOS, MIKE",REP,,,not_yet_statutory_candidate,fec,H4FL08168
+FL,2028,,federal,US House,09,,,"SOTO, DARREN",DEM,,,not_yet_statutory_candidate,fec,H6FL09179
+FL,2028,,federal,US House,10,,,"FROST, MAXWELL ALEJANDRO",DEM,,,not_yet_statutory_candidate,fec,H2FL10259
+FL,2028,,federal,US House,12,,,"BILIRAKIS, GUS M",REP,,,not_yet_statutory_candidate,fec,H6FL09070
+FL,2028,,federal,US House,14,,,"CASTOR, KATHY",DEM,,,not_yet_statutory_candidate,fec,H6FL11126
+FL,2028,,federal,US House,15,,,"LEE, LAUREL",REP,,,not_yet_statutory_candidate,fec,H2FL15241
+FL,2028,,federal,US House,15,,,"PEOPLE, ROBERT",DEM,,,not_yet_statutory_candidate,fec,H8FL15305
+FL,2028,,federal,US House,16,,,"DAVIS, MARK",DEM,,,not_yet_statutory_candidate,fec,H6FL06365
+FL,2028,,federal,US House,16,,,"GRUTERS, SYDNEY",REP,,,not_yet_statutory_candidate,fec,H6FL16141
+FL,2028,,federal,US House,18,,,"CAMPBELL, WALTER L. DR. IV",REP,,,not_yet_statutory_candidate,fec,H0FL18256
+FL,2028,,federal,US House,18,,,"FRANKLIN, SCOTT",REP,,,not_yet_statutory_candidate,fec,H0FL15104
+FL,2028,,federal,US House,18,,,"GIBSON, CURTIS",DEM,,,not_yet_statutory_candidate,fec,H6FL18212
+FL,2028,,federal,US House,19,,,"SCHWARTZEL, JIM",REP,,,not_yet_statutory_candidate,fec,H6FL19137
+FL,2028,,federal,US House,20,,,"HOLNESS, DALE V.C. MR.",DEM,,,not_yet_statutory_candidate,fec,H2FL20159
+FL,2028,,federal,US House,20,,,"JOSEPH, RODENAY MR.",REP,,,not_yet_statutory_candidate,fec,H6FL20069
+FL,2028,,federal,US House,20,,,"WASSERMAN SCHULTZ, DEBBIE",DEM,,,not_yet_statutory_candidate,fec,H4FL20023
+FL,2028,,federal,US House,21,,,"MAST, BRIAN",REP,,,not_yet_statutory_candidate,fec,H6FL18097
+FL,2028,,federal,US House,21,,,"TAYLOR, BERNARD",DEM,,,not_yet_statutory_candidate,fec,H6FL21034
+FL,2028,,federal,US House,22,,,"DANDIYA, PIA",DEM,,,not_yet_statutory_candidate,fec,H6FL21059
+FL,2028,,federal,US House,22,,,"GALASSO, WAYNE HENRY",REP,,,not_yet_statutory_candidate,fec,H8FL22103
+FL,2028,,federal,US House,25,,,"MOSKOWITZ, JARED",DEM,,,not_yet_statutory_candidate,fec,H2FL22171
+FL,2028,,federal,US House,26,,,"DIAZ-BALART, MARIO",REP,,,not_yet_statutory_candidate,fec,H2FL25018
+FL,2028,,federal,US House,26,,,"SANON-JULES, CHRISTINE ALEXANDRIA",DEM,,,not_yet_statutory_candidate,fec,H2FL24037
+FL,2028,,federal,US House,27,,,"ROSEN GONZALEZ, KRISTEN",DEM,,,not_yet_statutory_candidate,fec,H8FL27029
+FL,2028,,federal,US House,27,,,"SALAZAR, MARIA ELVIRA",REP,,,not_yet_statutory_candidate,fec,H8FL27185
+FL,2028,,federal,US House,28,,,"GIMENEZ, CARLOS",REP,,,not_yet_statutory_candidate,fec,H0FL26036
+FL,2028,,federal,US House,28,,,"ROJAS, EDDY",REP,,,not_yet_statutory_candidate,fec,H6FL28021
+FL,2028,,federal,US House,74,,,"WILSON, JARED MICHAEL",REP,,,not_yet_statutory_candidate,fec,H8FL74013
+FL,2028,,federal,US Senate,,,*,"BAPTISTE, ASHLEY JEAN",REP,,,not_yet_statutory_candidate,fec,S8FL00323
+FL,2028,,federal,US Senate,,,*,"BROWN, TYRONE DAWAYNE BISHOP",REP,,challenger,not_yet_statutory_candidate,fec,S8FL00307
+FL,2028,,federal,US Senate,,,*,"GILLESPIE, NEIL JOSEPH",NPA,,,not_yet_statutory_candidate,fec,S6FL00863
+FL,2028,,federal,US Senate,,,*,"KORN, BERNARD",DEM,,challenger,not_yet_statutory_candidate,fec,S0FL00635
+FL,2028,,federal,US Senate,,,*,"LELLE, TRAVIS MATTHEW",NPA,,,not_yet_statutory_candidate,fec,S8FL00331
+FL,2028,,federal,US Senate,,,*,"MOODY, ASHLEY SEN",REP,,,not_yet_statutory_candidate,fec,S6FL00640
+FL,2028,,federal,US Senate,,,*,"RUBIO, MARCO",REP,,incumbent,statutory_candidate,fec,S0FL00338
+GA,2027,,federal,US House,00,,*,"MABRY, STARR",DEM,,,not_yet_statutory_candidate,fec,H8GA00016
+GA,2027,,federal,US Senate,,,*,"DAVENPORT, DANIEL",REP,,challenger,not_yet_statutory_candidate,fec,S8GA00198
+GA,2027,,federal,US Senate,,,*,"DAVENPORT, DANIEL",REP,,challenger,not_yet_statutory_candidate,fec,S8GA00206
+GA,2027,,federal,US Senate,,,*,"DAVENPORT, DANIEL",REP,,challenger,not_yet_statutory_candidate,fec,S8GA00214
+GA,2027,,federal,US Senate,,,*,"DAVENPORT, DANIEL",REP,,challenger,not_yet_statutory_candidate,fec,S8GA00222
+GA,2027,,federal,US Senate,,,*,"MABRY, STARR",DEM,,,not_yet_statutory_candidate,fec,S8GA00297
+GA,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8GA00305
+GA,2028,,federal,US House,01,,,"KINGSTON, JAMES MORRIS",REP,,,not_yet_statutory_candidate,fec,H6GA01109
+GA,2028,,federal,US House,02,,,"BISHOP, SANFORD",DEM,,,not_yet_statutory_candidate,fec,H2GA02031
+GA,2028,,federal,US House,02,,,"PATTERSON, FREDERICK TAYLOR",IDP,,,not_yet_statutory_candidate,fec,H8GA02095
+GA,2028,,federal,US House,02,,,"PATTERSON, FREDERICK TAYLOR",IDP,,,not_yet_statutory_candidate,fec,H8GA02103
+GA,2028,,federal,US House,03,,,"JACK, BRIAN",REP,,,not_yet_statutory_candidate,fec,H4GA03126
+GA,2028,,federal,US House,05,,,"WILLIAMS, NIKEMA NATASSHA",DEM,,,not_yet_statutory_candidate,fec,H0GA05301
+GA,2028,,federal,US House,06,,,"MCBATH, LUCIA KAY MS.",DEM,,,not_yet_statutory_candidate,fec,H8GA06393
+GA,2028,,federal,US House,07,,,"MCCORMICK, RICHARD DEAN DR.",REP,,,not_yet_statutory_candidate,fec,H0GA07273
+GA,2028,,federal,US House,08,,,"SCOTT, JAMES AUSTIN",REP,,,not_yet_statutory_candidate,fec,H0GA08099
+GA,2028,,federal,US House,10,,,"GAINES, HOUSTON",REP,,,not_yet_statutory_candidate,fec,H6GA10175
+GA,2028,,federal,US House,11,,,"COWAN, JOHN DR.",REP,,,not_yet_statutory_candidate,fec,H0GA14048
+GA,2028,,federal,US House,11,,,"HARDEN, CHRISTOPHER MATTHEW",DEM,,,not_yet_statutory_candidate,fec,H6GA11116
+GA,2028,,federal,US House,12,,,"ALLEN, RICHARD W",REP,,,not_yet_statutory_candidate,fec,H2GA12121
+GA,2028,,federal,US House,12,,,"DIXON, ROBERT",DEM,,,not_yet_statutory_candidate,fec,H6GA12106
+GA,2028,,federal,US House,13,,,"CLARK, JASMINE",DEM,,,not_yet_statutory_candidate,fec,H6GA13070
+GA,2028,,federal,US House,13,,,"PARK, FAYTH",REP,,,not_yet_statutory_candidate,fec,H6GA13146
+GA,2028,,federal,US Senate,,,*,"CAPPARELL, CHRISTOPHER",IND,,,not_yet_statutory_candidate,fec,S8GA00289
+GA,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8GA00313
+GA,2028,,federal,US Senate,,,*,"WARNOCK, RAPHAEL",DEM,,incumbent,statutory_candidate,fec,S0GA00559
+GA,2028,,federal,US Senate,,,*,"WATKINS, DANTWAN MR",DEM,,challenger,not_yet_statutory_candidate,fec,S8GA00230
+HI,2028,,federal,US House,01,,,"CASE, EDWARD",DEM,,,not_yet_statutory_candidate,fec,H2HI02128
+HI,2028,,federal,US House,02,,,"TOKUDA, JILL NAOMI",DEM,,,not_yet_statutory_candidate,fec,H2HI02581
+HI,2028,,federal,US Senate,,,*,"SCHATZ, BRIAN",DEM,,incumbent,statutory_candidate,fec,S4HI00136
+IA,2027,,federal,US House,04,,AUDUBON;BOONE;BUENA VISTA;CALHOUN;CARROLL;CHEROKEE;CLAY;CRAWFORD;DICKINSON;EMMET;FRANKLIN;FREMONT;HAMILTON;HANCOCK;HARRISON;HUMBOLDT;IDA;KOSSUTH;LYON;MARSHALL;MILLS;MONONA;O'BRIEN;OSCEOLA;PALO ALTO;PLYMOUTH;POCAHONTAS;POTTAWATTAMIE;SAC;SHELBY;SIOUX;STORY;WEBSTER;WINNEBAGO;WOODBURY;WRIGHT,"ARNESON, DIRK",REP,,,not_yet_statutory_candidate,fec,H8IA04171
+IA,2028,,federal,US House,01,,,"BOHANNAN, CHRISTINA",DEM,,,not_yet_statutory_candidate,fec,H2IA02111
+IA,2028,,federal,US House,02,,,"JAMES, LINDSAY",DEM,,,not_yet_statutory_candidate,fec,H6IA02211
+IA,2028,,federal,US House,02,,,"MITCHELL, JOE",REP,,,not_yet_statutory_candidate,fec,H6IA02237
+IA,2028,,federal,US House,03,,,"NUNN, ZACH",REP,,,not_yet_statutory_candidate,fec,H2IA03119
+IA,2028,,federal,US House,03,,,"TRONE GARRIOTT, SARAH",DEM,,,not_yet_statutory_candidate,fec,H6IA03268
+IA,2028,,federal,US House,04,,,"MCGOWAN, CHRIS",REP,,,not_yet_statutory_candidate,fec,H6IA04167
+IA,2028,,federal,US Senate,,,*,"GRASSLEY, CHARLES E",REP,,incumbent,statutory_candidate,fec,S0IA00028
+ID,2028,,federal,US House,01,,,"FULCHER, RUSSELL",REP,,,not_yet_statutory_candidate,fec,H8ID01124
+ID,2028,,federal,US Senate,,,*,"CRAPO, MICHAEL D",REP,,incumbent,statutory_candidate,fec,S8ID00027
+ID,2028,,federal,US Senate,,,*,"ROY, JOSHUA S",REP,,,not_yet_statutory_candidate,fec,S6ID00153
+IL,2027,,federal,US House,13,,CHAMPAIGN;MACON;MACOUPIN;MADISON;PIATT;SANGAMON;ST. CLAIR,"HORGES, BRADLEY MR.",W,,,not_yet_statutory_candidate,fec,H8IL13200
+IL,2027,,federal,US House,13,,CHAMPAIGN;MACON;MACOUPIN;MADISON;PIATT;SANGAMON;ST. CLAIR,"HORGES, BRADLEY MR.",W,,,not_yet_statutory_candidate,fec,H8IL13218
+IL,2027,,federal,US House,13,,CHAMPAIGN;MACON;MACOUPIN;MADISON;PIATT;SANGAMON;ST. CLAIR,"HORGES, BRADLEY MR.",W,,,not_yet_statutory_candidate,fec,H8IL13226
+IL,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8IL00231
+IL,2028,,federal,US House,01,,,"JACKSON, JONATHAN",DEM,,,not_yet_statutory_candidate,fec,H2IL01349
+IL,2028,,federal,US House,01,,,"PINKETT, TA KAYLA",DEM,,,not_yet_statutory_candidate,fec,H8IL01130
+IL,2028,,federal,US House,01,,,"PINKETT, TA KAYLA",DEM,,,not_yet_statutory_candidate,fec,H8IL01148
+IL,2028,,federal,US House,01,,,"PINKETT, TA KAYLA",DEM,,,not_yet_statutory_candidate,fec,H8IL01155
+IL,2028,,federal,US House,02,,,"MILLER, DONNA",DEM,,,not_yet_statutory_candidate,fec,H6IL02355
+IL,2028,,federal,US House,03,,,"RAMIREZ, DELIA",DEM,,,not_yet_statutory_candidate,fec,H2IL03162
+IL,2028,,federal,US House,04,,,"GARCIA, PATTY",DEM,,,not_yet_statutory_candidate,fec,H6IL04153
+IL,2028,,federal,US House,05,,,"QUIGLEY, MIKE",DEM,,,not_yet_statutory_candidate,fec,H0IL05096
+IL,2028,,federal,US House,05,,,"ROTHCHILD, DAVID A ROTHCHILD",DEM,,,not_yet_statutory_candidate,fec,H8IL05149
+IL,2028,,federal,US House,06,,,"CASTEN, SEAN",DEM,,,not_yet_statutory_candidate,fec,H8IL06139
+IL,2028,,federal,US House,07,,,"FORD, LA SHAWN K",DEM,,,not_yet_statutory_candidate,fec,H6IL07354
+IL,2028,,federal,US House,08,,,"BEAN, MELISSA LUBURICH",DEM,,,not_yet_statutory_candidate,fec,H6IL08329
+IL,2028,,federal,US House,09,,,"BISS, DANIEL",DEM,,,not_yet_statutory_candidate,fec,H6IL09228
+IL,2028,,federal,US House,09,,,"HILL, TAMIKA LA'SHON MRS.",REP,,,not_yet_statutory_candidate,fec,H8IL09232
+IL,2028,,federal,US House,09,,,"HILL, TAMIKA LA'SHON MRS.",REP,,,not_yet_statutory_candidate,fec,H8IL09240
+IL,2028,,federal,US House,10,,,"MINK, AUSTIN JAMES",DEM,,,not_yet_statutory_candidate,fec,H4IL10080
+IL,2028,,federal,US House,10,,,"SCHNEIDER, BRADLEY S.",DEM,,,not_yet_statutory_candidate,fec,H2IL10068
+IL,2028,,federal,US House,11,,,"FOSTER, G. WILLIAM (BILL)",DEM,,,not_yet_statutory_candidate,fec,H8IL14067
+IL,2028,,federal,US House,11,,,"WALTER, JEFFREY D",REP,,,not_yet_statutory_candidate,fec,H6IL11166
+IL,2028,,federal,US House,12,,,"BOST, MICHAEL",REP,,,not_yet_statutory_candidate,fec,H4IL12060
+IL,2028,,federal,US House,13,,,"BLAHA, DYLAN THOMAS",DEM,,,not_yet_statutory_candidate,fec,H6IL13162
+IL,2028,,federal,US House,13,,,"BUDZINSKI, NIKKI",DEM,,,not_yet_statutory_candidate,fec,H2IL13153
+IL,2028,,federal,US House,13,,,"HORGES, BRADLEY MR JR",W,,,not_yet_statutory_candidate,fec,H8IL13192
+IL,2028,,federal,US House,13,,,"KOPROWSKI, EUGENE J PHD",REP,,,not_yet_statutory_candidate,fec,H8IL13234
+IL,2028,,federal,US House,14,,,"UNDERWOOD, LAUREN",DEM,,,not_yet_statutory_candidate,fec,H8IL14174
+IL,2028,,federal,US House,15,,,"MILLER, MARY",REP,,,not_yet_statutory_candidate,fec,H0IL15129
+IL,2028,,federal,US House,15,,,"TODD, JENNIFER ANN",DEM,,,not_yet_statutory_candidate,fec,H6IL15092
+IL,2028,,federal,US House,17,,,"SORENSEN, ERIC",DEM,,,not_yet_statutory_candidate,fec,H2IL17147
+IL,2028,,federal,US Senate,,,*,"DUCKWORTH, L. TAMMY",DEM,,incumbent,statutory_candidate,fec,S6IL00292
+IL,2028,,federal,US Senate,,,*,"MCCLANAHAN, ZACHARY",REP,,,not_yet_statutory_candidate,fec,S8IL00223
+IL,2028,,federal,US Senate,,,*,"MINK, AUSTIN JAMES",IND,,challenger,not_yet_statutory_candidate,fec,S8IL00215
+IL,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8IL00249
+IN,2027,,federal,US Senate,,,*,"MEYER, JOHN MICHAEL",DEM,,,not_yet_statutory_candidate,fec,S8IN00262
+IN,2027,,federal,US Senate,,,*,"WANCZYK, ROBERT D",REP,,,not_yet_statutory_candidate,fec,S8IN00254
+IN,2027,,federal,US Senate,,,*,"ZEIGLER, TABITHA",DEM,,,not_yet_statutory_candidate,fec,S8IN00270
+IN,2028,,federal,US House,01,,,"MRVAN, FRANK J.",DEM,,,not_yet_statutory_candidate,fec,H0IN01150
+IN,2028,,federal,US House,01,,,"UNDERWOOD, MICHAEL",REP,,,not_yet_statutory_candidate,fec,H8IN01195
+IN,2028,,federal,US House,03,,,"STUTZMAN, MARLIN",REP,,,not_yet_statutory_candidate,fec,H0IN03198
+IN,2028,,federal,US House,04,,,"HAGGARD, CRAIG",REP,,,not_yet_statutory_candidate,fec,H4IN04248
+IN,2028,,federal,US House,05,,,"FORD, JAMES (J.D.) DAVID",DEM,,,not_yet_statutory_candidate,fec,H6IN05307
+IN,2028,,federal,US House,06,,,"SHREVE, JEFFERSON",REP,,,not_yet_statutory_candidate,fec,H4IN06185
+IN,2028,,federal,US House,06,,,"WIRTH, CYNTHIA (CINDE)",DEM,,,not_yet_statutory_candidate,fec,H6IN06230
+IN,2028,,federal,US House,07,,,"CARSON, ANDRE",DEM,,,not_yet_statutory_candidate,fec,H8IN07184
+IN,2028,,federal,US House,07,,,"STEWART, TRAPPER GAVIN ALEXANDER",DEM,,,not_yet_statutory_candidate,fec,H8IN07341
+IN,2028,,federal,US House,08,,,"MESSMER, MARK MR.",REP,,,not_yet_statutory_candidate,fec,H4IN08249
+IN,2028,,federal,US House,09,,,"HOUCHIN, ERIN",REP,,,not_yet_statutory_candidate,fec,H6IN09143
+IN,2028,,federal,US Senate,,,*,"GONZALEZ, DIEGO ANTONIO JR",DEM,,challenger,not_yet_statutory_candidate,fec,S8IN00239
+IN,2028,,federal,US Senate,,,*,"GONZALEZ, DIEGO ANTONIO MR JR",DEM,,challenger,not_yet_statutory_candidate,fec,S8IN00247
+IN,2028,,federal,US Senate,,,*,"YOUNG, TODD CHRISTOPHER",REP,,incumbent,statutory_candidate,fec,S6IN00191
+KS,2028,,federal,US House,01,,,"GAYNOR, MICHAEL GREGORY WILLIAM MR SR.",REP,,,not_yet_statutory_candidate,fec,H8KS01050
+KS,2028,,federal,US House,01,,,"MANN, TRACEY ROBERT",REP,,,not_yet_statutory_candidate,fec,H0KS01123
+KS,2028,,federal,US House,02,,,"DEDRICK, JASON C MR",UN,,,not_yet_statutory_candidate,fec,H8KS02256
+KS,2028,,federal,US House,02,,,"SCHMIDT, DEREK",REP,,,not_yet_statutory_candidate,fec,H4KS02164
+KS,2028,,federal,US House,03,,,"DAVIDS, SHARICE",DEM,,,not_yet_statutory_candidate,fec,H8KS03155
+KS,2028,,federal,US House,03,,,"LAPORTE, CHASE",LIB,,,not_yet_statutory_candidate,fec,H8KS03197
+KS,2028,,federal,US House,04,,,"GAYNOR, MICHAEL GREGORY WILLIAM MR. SR.",REP,,,not_yet_statutory_candidate,fec,H8KS04195
+KS,2028,,federal,US Senate,,,*,"GAYNOR, MICHAEL GREGORY WILLIAM MR. SR",REP,,challenger,not_yet_statutory_candidate,fec,S8KS00268
+KS,2028,,federal,US Senate,,,*,"MORAN, JERRY",REP,,incumbent,statutory_candidate,fec,S0KS00091
+KS,2028,,federal,US Senate,,,*,"SOETAERT, MICHAEL",DEM,,,not_yet_statutory_candidate,fec,S2KS00097
+KY,2028,,federal,US House,02,,,"FARRIS, AMELIA LEWIS MAYE",DEM,,,not_yet_statutory_candidate,fec,H8KY02114
+KY,2028,,federal,US House,02,,,"GUTHRIE, S. BRETT BRETT HON.",REP,,,not_yet_statutory_candidate,fec,H8KY02031
+KY,2028,,federal,US House,03,,,"MCGARVEY, MORGAN",DEM,,,not_yet_statutory_candidate,fec,H2KY03206
+KY,2028,,federal,US House,04,,,"GALLREIN, ED",REP,,,not_yet_statutory_candidate,fec,H6KY04171
+KY,2028,,federal,US House,04,,,"MASSIE, THOMAS H.",REP,,,not_yet_statutory_candidate,fec,H2KY04121
+KY,2028,,federal,US House,05,,,"ROGERS, HAROLD DALLAS",REP,,,not_yet_statutory_candidate,fec,H0KY05015
+KY,2028,,federal,US House,06,,,"DEMBO, ZACH",DEM,,,not_yet_statutory_candidate,fec,H6KY06184
+KY,2028,,federal,US Senate,,,*,"BIERY, DAVID DR.",IND,,,not_yet_statutory_candidate,fec,S8KY00282
+KY,2028,,federal,US Senate,,,*,"PAUL, RAND",REP,,incumbent,statutory_candidate,fec,S0KY00156
+LA,2028,,federal,US House,01,,,"SCALISE, STEVE MR",REP,,,not_yet_statutory_candidate,fec,H0LA01087
+LA,2028,,federal,US House,04,,,"JOHNSON, JAMES MICHAEL",REP,,,not_yet_statutory_candidate,fec,H6LA04138
+LA,2028,,federal,US Senate,,,*,"BURKE, TRACIE",DEM,,,not_yet_statutory_candidate,fec,S6LA00607
+LA,2028,,federal,US Senate,,,*,"KENNEDY, JOHN NEELY",REP,,incumbent,statutory_candidate,fec,S4LA00065
+MA,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8MA00367
+MA,2028,,federal,US House,02,,,"MCGOVERN, JAMES P",DEM,,,not_yet_statutory_candidate,fec,H4MA03022
+MA,2028,,federal,US House,04,,,"AUCHINCLOSS, JAKE",DEM,,,not_yet_statutory_candidate,fec,H0MA04192
+MA,2028,,federal,US House,05,,,"CLARK, KATHERINE",DEM,,,not_yet_statutory_candidate,fec,H4MA05084
+MA,2028,,federal,US House,06,,,"KOH, DANIEL ARRIGG",DEM,,,not_yet_statutory_candidate,fec,H8MA03072
+MA,2028,,federal,US House,07,,,"PRESSLEY, AYANNA",DEM,,,not_yet_statutory_candidate,fec,H8MA07032
+MA,2028,,federal,US House,08,,,"LYNCH, STEPHEN",DEM,,,not_yet_statutory_candidate,fec,H2MA09072
+MA,2028,,federal,US House,08,,,"ROATH, PATRICK THOMAS",DEM,,,not_yet_statutory_candidate,fec,H6MA08307
+MA,2028,,federal,US House,09,,,"KEATING, WILLIAM R",DEM,,,not_yet_statutory_candidate,fec,H0MA10082
+MA,2028,,federal,US Senate,,,*,"MILLER, JAMES ADAM",DEM,,,not_yet_statutory_candidate,fec,S8MA00359
+MA,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8MA00375
+MD,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",CST,,,not_yet_statutory_candidate,fec,S8MD00419
+MD,2028,,federal,US House,01,,,"HARRIS, ANDREW P",REP,,,not_yet_statutory_candidate,fec,H8MD01094
+MD,2028,,federal,US House,02,,,"OLSZEWSKI, JOHN ANTHONY JR.",DEM,,,not_yet_statutory_candidate,fec,H4MD02232
+MD,2028,,federal,US House,03,,,"ELFRETH, SARAH KELLY",DEM,,,not_yet_statutory_candidate,fec,H4MD03156
+MD,2028,,federal,US House,03,,,"HAMMOND, SEAN",DEM,,,not_yet_statutory_candidate,fec,H6MD03490
+MD,2028,,federal,US House,04,,,"IVEY, GLENN FREDERICK",DEM,,,not_yet_statutory_candidate,fec,H2MD04232
+MD,2028,,federal,US House,05,,,"BOAFO, ADRIAN",DEM,,,not_yet_statutory_candidate,fec,H6MD05321
+MD,2028,,federal,US House,06,,,"DELANEY, APRIL MCCLAIN",DEM,,,not_yet_statutory_candidate,fec,H4MD06340
+MD,2028,,federal,US House,06,,,"WECHTALUK, ETHAN P",DEM,,,not_yet_statutory_candidate,fec,H6MD06295
+MD,2028,,federal,US House,07,,,"MFUME, KWEISI",DEM,,,not_yet_statutory_candidate,fec,H6MD07020
+MD,2028,,federal,US House,08,,,"RASKIN, JAMIE",DEM,,,not_yet_statutory_candidate,fec,H6MD08457
+MD,2028,,federal,US Senate,,,*,"CAMARA, ASSETOU",NNE,,,not_yet_statutory_candidate,fec,S8MD00401
+MD,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",NNE,,,not_yet_statutory_candidate,fec,S8MD00427
+MD,2028,,federal,US Senate,,,*,"VAN HOLLEN, CHRIS",DEM,,incumbent,statutory_candidate,fec,S6MD03441
+ME,2028,,federal,US House,01,,,"PINGREE, CHELLIE M",DEM,,,not_yet_statutory_candidate,fec,H8ME01120
+ME,2028,,federal,US House,02,,,"LEPAGE, PAUL",REP,,,not_yet_statutory_candidate,fec,H6ME02148
+MI,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8MI00463
+MI,2028,,federal,US House,01,,,"BERGMAN, JOHN",REP,,,not_yet_statutory_candidate,fec,H6MI01226
+MI,2028,,federal,US House,02,,,"MOOLENAAR, JOHN MR.",REP,,,not_yet_statutory_candidate,fec,H4MI04126
+MI,2028,,federal,US House,03,,,"DIAZ, IVAN",DEM,,,not_yet_statutory_candidate,fec,H8MI03095
+MI,2028,,federal,US House,03,,,"SCHOLTEN, HILLARY",DEM,,,not_yet_statutory_candidate,fec,H0MI03316
+MI,2028,,federal,US House,03,,,"WEISS, LUCAS",IND,,,not_yet_statutory_candidate,fec,H8MI03103
+MI,2028,,federal,US House,04,,,"MCCANN, SEAN",DEM,,,not_yet_statutory_candidate,fec,H6MI04204
+MI,2028,,federal,US House,07,,,"LAWRENCE, WILLIAM",DEM,,,not_yet_statutory_candidate,fec,H6MI07298
+MI,2028,,federal,US House,07,,,"RAIS, MUHAMMAD SALMAN",DEM,,,not_yet_statutory_candidate,fec,H6MI07231
+MI,2028,,federal,US House,08,,,"MCDONALD RIVET, KRISTEN",DEM,,,not_yet_statutory_candidate,fec,H4MI08218
+MI,2028,,federal,US House,09,,,"MCCLAIN, LISA",REP,,,not_yet_statutory_candidate,fec,H0MI10287
+MI,2028,,federal,US House,10,,,"HINES, CHRISTINA",DEM,,,not_yet_statutory_candidate,fec,H6MI10276
+MI,2028,,federal,US House,11,,,"MOSS, JEREMY",DEM,,,not_yet_statutory_candidate,fec,H6MI11191
+MI,2028,,federal,US House,12,,,"TLAIB, RASHIDA",DEM,,,not_yet_statutory_candidate,fec,H8MI13250
+MI,2028,,federal,US House,13,,,"MCKINNEY, DONAVAN",DEM,,,not_yet_statutory_candidate,fec,H6MI13254
+MN,2027,,federal,US House,03,,ANOKA;HENNEPIN,"EDELSON, HEATHER MAY",DFL,,,not_yet_statutory_candidate,fec,H8MN03176
+MN,2027,,federal,US House,03,,ANOKA;HENNEPIN,"LOPEZ FRANZEN, MELISA",DFL,,,not_yet_statutory_candidate,fec,H8MN03192
+MN,2027,,federal,US House,03,,ANOKA;HENNEPIN,"LOVELAND, GLEN",DEM,,,not_yet_statutory_candidate,fec,H8MN03184
+MN,2027,,federal,US Senate,,,*,"DOTSON, HOWARD",DEM,,,not_yet_statutory_candidate,fec,S8MN00743
+MN,2027,,federal,US Senate,,,*,"EATON, ALEX",DFL,,,not_yet_statutory_candidate,fec,S8MN00784
+MN,2027,,federal,US Senate,,,*,"MORRISON, KELLY LOUISE",DFL,,,not_yet_statutory_candidate,fec,S8MN00776
+MN,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8MN00750
+MN,2028,,federal,US House,01,,,"JOHNSON, JACOB",DFL,,,not_yet_statutory_candidate,fec,H6MN01190
+MN,2028,,federal,US House,02,,,"LITTLE, MATT",DFL,,,not_yet_statutory_candidate,fec,H6MN02230
+MN,2028,,federal,US House,03,,,"MORRISON, KELLY LOUISE",DFL,,,not_yet_statutory_candidate,fec,H4MN03118
+MN,2028,,federal,US House,04,,,"MCCOLLUM, BETTY",DEM,,,not_yet_statutory_candidate,fec,H0MN04049
+MN,2028,,federal,US House,05,,,"OMAR, ILHAN",DFL,,,not_yet_statutory_candidate,fec,H8MN05239
+MN,2028,,federal,US House,06,,,"CHAPIN, DOUG",DFL,,,not_yet_statutory_candidate,fec,H6MN06215
+MN,2028,,federal,US House,06,,,"EMMER, THOMAS EARL JR.",REP,,,not_yet_statutory_candidate,fec,H4MN06087
+MN,2028,,federal,US House,08,,,"STAUBER, PETER ALLEN",REP,,,not_yet_statutory_candidate,fec,H8MN08043
+MN,2028,,federal,US House,08,,,"SWANSON, TRINA",DFL,,,not_yet_statutory_candidate,fec,H6MN08179
+MN,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8MN00768
+MO,2028,,federal,US House,01,,,"BELL, WESLEY",DEM,,,not_yet_statutory_candidate,fec,H4MO01134
+MO,2028,,federal,US House,02,,,"KIEHNE, JOHN",IND,,,not_yet_statutory_candidate,fec,H4MO02074
+MO,2028,,federal,US House,02,,,"WAGNER, ANN L.",REP,,,not_yet_statutory_candidate,fec,H2MO02102
+MO,2028,,federal,US House,02,,,"WELLMAN, FREDERICK PAUL",DEM,,,not_yet_statutory_candidate,fec,H6MO02343
+MO,2028,,federal,US House,03,,,"HOLSTEIN, TOMMY",DEM,,,not_yet_statutory_candidate,fec,H6MO03416
+MO,2028,,federal,US House,03,,,"MIKHLIN, ARTUR ANTON",REP,,,not_yet_statutory_candidate,fec,H8MO03222
+MO,2028,,federal,US House,03,,,"ONDER, ROBERT FOR JR.",REP,,,not_yet_statutory_candidate,fec,H4MO03221
+MO,2028,,federal,US House,04,,,"ALFORD, MARK",REP,,,not_yet_statutory_candidate,fec,H2MO04207
+MO,2028,,federal,US House,06,,,"PONDELICK, SCOT",DEM,,,not_yet_statutory_candidate,fec,H6MO06344
+MO,2028,,federal,US House,07,,,"BURLISON, ERIC",REP,,,not_yet_statutory_candidate,fec,H2MO07143
+MO,2028,,federal,US House,07,,,"HESKETH, MISSI MS.",DEM,,,not_yet_statutory_candidate,fec,H4MO07156
+MO,2028,,federal,US House,08,,,"SMITH, JASON T",REP,,,not_yet_statutory_candidate,fec,H4MO08162
+MO,2028,,federal,US Senate,,,*,"BEANE, KATINA",DEM,,,not_yet_statutory_candidate,fec,S8MO00343
+MO,2028,,federal,US Senate,,,*,"DIXON, DEVANTE DESHUN",NPA,,,not_yet_statutory_candidate,fec,S8MO00335
+MO,2028,,federal,US Senate,,,*,"SCHMITT, ERIC",REP,,incumbent,statutory_candidate,fec,S2MO00544
+MS,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8MS00345
+MS,2028,,federal,US House,04,,,"EZELL, WALTER MICHAEL",REP,,,not_yet_statutory_candidate,fec,H2MS04258
+MS,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8MS00352
+MT,2028,,federal,US House,01,,,"FORSTAG, SAMUEL KELLEY",DEM,,,not_yet_statutory_candidate,fec,H6MT01137
+NC,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8NC00346
+NC,2028,,federal,US House,01,,,"DAVIS, DON",DEM,,,not_yet_statutory_candidate,fec,H2NC02287
+NC,2028,,federal,US House,02,,,"ROSS, DEBORAH",DEM,,,not_yet_statutory_candidate,fec,H0NC02125
+NC,2028,,federal,US House,03,,,"MURPHY, GREGORY FRANCIS DR.",REP,,,not_yet_statutory_candidate,fec,H0NC03172
+NC,2028,,federal,US House,04,,,"FOUSHEE, VALERIE",DEM,,,not_yet_statutory_candidate,fec,H2NC06114
+NC,2028,,federal,US House,05,,,"FOXX, VIRGINIA ANN",REP,,,not_yet_statutory_candidate,fec,H4NC05146
+NC,2028,,federal,US House,05,,,"HUBBARD, CHUCK",DEM,,,not_yet_statutory_candidate,fec,H4NC05294
+NC,2028,,federal,US House,06,,,"MCDOWELL, ADDISON",REP,,,not_yet_statutory_candidate,fec,H4NC06177
+NC,2028,,federal,US House,07,,,"HARDY, KIMBERLY DR.",DEM,,,not_yet_statutory_candidate,fec,H6NC07196
+NC,2028,,federal,US House,07,,,"ROUZER, DAVID",REP,,,not_yet_statutory_candidate,fec,H2NC07096
+NC,2028,,federal,US House,09,,,"MOUTOUX, BRIAN MOUTOUX IAN MR",DEM,,,not_yet_statutory_candidate,fec,H8NC09164
+NC,2028,,federal,US House,10,,,"BELL, ASHLEY",DEM,,,not_yet_statutory_candidate,fec,H6NC10174
+NC,2028,,federal,US House,10,,,"CAUDLE, WEST",DEM,,,not_yet_statutory_candidate,fec,H6NC10182
+NC,2028,,federal,US House,10,,,"PEARSON, MARCUS DANIEL",DEM,,,not_yet_statutory_candidate,fec,H6NC10190
+NC,2028,,federal,US House,11,,,"AGER, JAMIE",DEM,,,not_yet_statutory_candidate,fec,H6NC11248
+NC,2028,,federal,US House,12,,,"ADAMS, ALMA SHEALEY",DEM,,,not_yet_statutory_candidate,fec,H4NC12100
+NC,2028,,federal,US House,12,,,"CAMILLE, NORISE JOSEPH DR",DEM,,,not_yet_statutory_candidate,fec,H8NC12168
+NC,2028,,federal,US House,12,,,"ENGLISH, TREAVOR",DEM,,,not_yet_statutory_candidate,fec,H8NC12150
+NC,2028,,federal,US House,13,,,"BARRINGER, PAUL",DEM,,,not_yet_statutory_candidate,fec,H6NC13228
+NC,2028,,federal,US House,13,,,"SHARMA, SIDDHANTH",REP,,,not_yet_statutory_candidate,fec,H4NC13108
+NC,2028,,federal,US House,13,,,"SINGLETON, JOHN LAWRENCE",REP,,,not_yet_statutory_candidate,fec,H8NC13091
+NC,2028,,federal,US House,14,,,"MOORE, TIM",REP,,,not_yet_statutory_candidate,fec,H4NC14015
+NC,2028,,federal,US Senate,,,*,"BEASLEY, SHARESE N MS.",DEM,,challenger,not_yet_statutory_candidate,fec,S8NC00320
+NC,2028,,federal,US Senate,,,*,"BROWN, ZACHARY JORDAN",REP,,challenger,not_yet_statutory_candidate,fec,S8NC00338
+NC,2028,,federal,US Senate,,,*,"BUDD, THEODORE P",REP,,incumbent,statutory_candidate,fec,S2NC00505
+NC,2028,,federal,US Senate,,,*,"DEBERRY, SHAUNESI YVETTE",IND,,,not_yet_statutory_candidate,fec,S6NC00381
+NC,2028,,federal,US Senate,,,*,"WALKER, BRADLEY MARK MR.",REP,,challenger,not_yet_statutory_candidate,fec,S2NC00307
+ND,2028,,federal,US House,00,,*,"FEDORCHAK, JULIE",REP,,,not_yet_statutory_candidate,fec,H4ND00061
+ND,2028,,federal,US Senate,,,*,"HOEVEN, JOHN",REP,,incumbent,statutory_candidate,fec,S0ND00093
+ND,2028,,federal,US Senate,,,*,"STEELE, MICHAEL JAMES",REP,,challenger,not_yet_statutory_candidate,fec,S2ND00107
+NE,2028,,federal,US House,01,,,"FLOOD, MIKE",REP,,,not_yet_statutory_candidate,fec,H2NE01118
+NE,2028,,federal,US House,02,,,"POWELL, DENISE",DEM,,,not_yet_statutory_candidate,fec,H6NE02174
+NE,2028,,federal,US House,03,,,"SMITH, ADRIAN",REP,,,not_yet_statutory_candidate,fec,H6NE03115
+NH,2028,,federal,US House,01,,,"SHAHEEN, STEFANY",DEM,,,not_yet_statutory_candidate,fec,H6NH01321
+NH,2028,,federal,US House,02,,,"GOODLANDER, MAGGIE",DEM,,,not_yet_statutory_candidate,fec,H4NH02399
+NH,2028,,federal,US House,02,,,"NICHOLSON, DANIEL STEPHEN MR",REP,,,not_yet_statutory_candidate,fec,H6NH02295
+NH,2028,,federal,US Senate,,,*,"HASSAN, MARGARET WOOD",DEM,,incumbent,statutory_candidate,fec,S6NH00091
+NH,2028,,federal,US Senate,,,*,"MANSHARAMANI, VIKRAM",REP,,,not_yet_statutory_candidate,fec,S2NH00272
+NJ,2027,,federal,US Senate,,,*,"SELBY, QUADIR",DEM,,,not_yet_statutory_candidate,fec,S8NJ00608
+NJ,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8NJ00574
+NJ,2028,,federal,US House,01,,,"NORCROSS, DONALD W",DEM,,,not_yet_statutory_candidate,fec,H4NJ01084
+NJ,2028,,federal,US House,02,,,"VAN DREW, JEFF MR",REP,,,not_yet_statutory_candidate,fec,H8NJ02166
+NJ,2028,,federal,US House,03,,,"CONAWAY, HERB MD",DEM,,,not_yet_statutory_candidate,fec,H4NJ03080
+NJ,2028,,federal,US House,04,,,"SMITH, CHRISTOPHER H",REP,,,not_yet_statutory_candidate,fec,H8NJ04014
+NJ,2028,,federal,US House,05,,,"GOTTHEIMER, JOSH",DEM,,,not_yet_statutory_candidate,fec,H6NJ05171
+NJ,2028,,federal,US House,06,,,"PALLONE, FRANK JR",DEM,,,not_yet_statutory_candidate,fec,H8NJ03073
+NJ,2028,,federal,US House,07,,,"BENNETT, REBECCA",DEM,,,not_yet_statutory_candidate,fec,H6NJ07201
+NJ,2028,,federal,US House,07,,,"DIRISIO, DANA",REP,,,not_yet_statutory_candidate,fec,H0NJ05216
+NJ,2028,,federal,US House,08,,,"MENENDEZ, ROBERT J.",DEM,,,not_yet_statutory_candidate,fec,H2NJ08232
+NJ,2028,,federal,US House,09,,,"POU, NELIDA",DEM,,,not_yet_statutory_candidate,fec,H4NJ09194
+NJ,2028,,federal,US House,10,,,"MCIVER, LAMONICA",DEM,,,not_yet_statutory_candidate,fec,H4NJ10176
+NM,2028,,federal,US House,01,,,"STANSBURY, MELANIE",DEM,,,not_yet_statutory_candidate,fec,H2NM01144
+NM,2028,,federal,US House,02,,,"VASQUEZ, GABRIEL",DEM,,,not_yet_statutory_candidate,fec,H2NM02191
+NM,2028,,federal,US House,03,,,"DODSON, MATT",DEM,,,not_yet_statutory_candidate,fec,H8NM03253
+NV,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8NV00248
+NV,2028,,federal,US House,01,,,"TITUS, DINA",DEM,,,not_yet_statutory_candidate,fec,H8NV03036
+NV,2028,,federal,US House,02,,,"BENITEZ-THOMPSON, TERESA",DEM,,,not_yet_statutory_candidate,fec,H6NV02362
+NV,2028,,federal,US House,02,,,"FLIPPO, DAVID",REP,,,not_yet_statutory_candidate,fec,H4NV04108
+NV,2028,,federal,US House,02,,,"PATTERSON, AARON MR. II",DEM,,,not_yet_statutory_candidate,fec,H8NV02186
+NV,2028,,federal,US House,02,,,"SPALDING, MONIQUE LAURETTE",DEM,,,not_yet_statutory_candidate,fec,H8NV02178
+NV,2028,,federal,US House,04,,,"HORSFORD, STEVEN ALEXZANDER",DEM,,,not_yet_statutory_candidate,fec,H2NV04011
+NV,2028,,federal,US House,04,,,"WHIPPLE, CODY K",REP,,,not_yet_statutory_candidate,fec,H6NV04111
+NV,2028,,federal,US Senate,,,*,"CORTEZ MASTO, CATHERINE",DEM,,incumbent,statutory_candidate,fec,S6NV00200
+NV,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8NV00255
+NV,2028,,federal,US Senate,,,*,"SPALDING, MONIQUE LAURETTE",DEM,,,not_yet_statutory_candidate,fec,S8NV00263
+NY,2027,,federal,US House,01,,SUFFOLK,"RICE, TYNESHA MARIE",DEM,,,not_yet_statutory_candidate,fec,H8NY01247
+NY,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8NY00348
+NY,2028,,federal,US House,01,,,"ILLA, ADVIN",DEM,,,not_yet_statutory_candidate,fec,H8NY01239
+NY,2028,,federal,US House,01,,,"NICK, LALOTA",REP,,,not_yet_statutory_candidate,fec,H2NY01190
+NY,2028,,federal,US House,01,,,"VENTOURAS, LUKAS",DEM,,,not_yet_statutory_candidate,fec,H6NY01134
+NY,2028,,federal,US House,03,,,"SUOZZI, THOMAS",DEM,,,not_yet_statutory_candidate,fec,H6NY03247
+NY,2028,,federal,US House,04,,,"GILLEN, LAURA",DEM,,,not_yet_statutory_candidate,fec,H2NY04244
+NY,2028,,federal,US House,05,,,"MEEKS, GREGORY W.",DEM,,,not_yet_statutory_candidate,fec,H8NY06048
+NY,2028,,federal,US House,06,,,"MA, HONGBAO",IND,,,not_yet_statutory_candidate,fec,H8NY06121
+NY,2028,,federal,US House,06,,,"MENG, GRACE",DEM,,,not_yet_statutory_candidate,fec,H2NY06116
+NY,2028,,federal,US House,07,,,"VALDEZ, CLAIRE",DEM,,,not_yet_statutory_candidate,fec,H6NY07214
+NY,2028,,federal,US House,08,,,"JEFFRIES, HAKEEM",DEM,,,not_yet_statutory_candidate,fec,H2NY10092
+NY,2028,,federal,US House,09,,,"AZUMAH, JOEL",REP,,,not_yet_statutory_candidate,fec,H4NY09090
+NY,2028,,federal,US House,09,,,"BRISTOL, JOSHUA AARON",DEM,,,not_yet_statutory_candidate,fec,H6NY10168
+NY,2028,,federal,US House,09,,,"CLARKE, YVETTE D",DEM,,,not_yet_statutory_candidate,fec,H4NY11138
+NY,2028,,federal,US House,10,,,"LANDER, BRAD MR.",DEM,,,not_yet_statutory_candidate,fec,H6NY10176
+NY,2028,,federal,US House,11,,,"MALLIOTAKIS, NICOLE",REP,,,not_yet_statutory_candidate,fec,H0NY11078
+NY,2028,,federal,US House,13,,,"AVILA CHEVALIER, DARIALIZA",DEM,,,not_yet_statutory_candidate,fec,H6NY13279
+NY,2028,,federal,US House,14,,,"COYNE, PARKER MACKENZIE",DEM,,,not_yet_statutory_candidate,fec,H8NY14141
+NY,2028,,federal,US House,14,,,"OCASIO-CORTEZ, ALEXANDRIA",DEM,,,not_yet_statutory_candidate,fec,H8NY15148
+NY,2028,,federal,US House,15,,,"SCARPULLA, PETER SALVATORE JR.",IND,,,not_yet_statutory_candidate,fec,H8NY15163
+NY,2028,,federal,US House,15,,,"VEGA, JOSE DAVID",DEM,,,not_yet_statutory_candidate,fec,H4NY15147
+NY,2028,,federal,US House,16,,,"BROWN, TYRONE",DEM,,,not_yet_statutory_candidate,fec,H8NY16112
+NY,2028,,federal,US House,18,,,"RYAN, PATRICK",DEM,,,not_yet_statutory_candidate,fec,H8NY19223
+NY,2028,,federal,US House,19,,,"RILEY, JOSH",DEM,,,not_yet_statutory_candidate,fec,H8NY22177
+NY,2028,,federal,US House,22,,,"MANNION, JOHN W",DEM,,,not_yet_statutory_candidate,fec,H4NY22085
+NY,2028,,federal,US House,23,,,"LANGWORTHY, NICK",REP,,,not_yet_statutory_candidate,fec,H2NY23228
+NY,2028,,federal,US House,24,,,"TENNEY, CLAUDIA",REP,,,not_yet_statutory_candidate,fec,H4NY22051
+NY,2028,,federal,US House,25,,,"MORELLE, JOSEPH D",DEM,,,not_yet_statutory_candidate,fec,H8NY25105
+NY,2028,,federal,US House,26,,,"KENNEDY, TIMOTHY",DEM,,,not_yet_statutory_candidate,fec,H4NY26078
+NY,2028,,federal,US Senate,,,*,"ALMA, CARMEN",DEM,,,not_yet_statutory_candidate,fec,S8NY00454
+NY,2028,,federal,US Senate,,,*,"ANDERSON, JOSEPH",DEM,,,not_yet_statutory_candidate,fec,S8NY00355
+NY,2028,,federal,US Senate,,,*,"COCHRAN, HEIDI",DEM,,,statutory_candidate,fec,S8NY00330
+NY,2028,,federal,US Senate,,,*,"ENDELEY, JERMAINE IV",W,,,not_yet_statutory_candidate,fec,S8NY00447
+NY,2028,,federal,US Senate,,,*,"FU, JACK",DEM,,,not_yet_statutory_candidate,fec,S8NY00397
+NY,2028,,federal,US Senate,,,*,"HAHN, PATRICK",REP,,,not_yet_statutory_candidate,fec,S8NY00421
+NY,2028,,federal,US Senate,,,*,"JOHNSON, AKENDO ALIM MR. CMI",DEM,,,not_yet_statutory_candidate,fec,S8NY00439
+NY,2028,,federal,US Senate,,,*,"MADSON, JOSHUA",IND,,challenger,not_yet_statutory_candidate,fec,S8NY00256
+NY,2028,,federal,US Senate,,,*,"MILLER, TERRELL",REP,,challenger,not_yet_statutory_candidate,fec,S8NY00272
+NY,2028,,federal,US Senate,,,*,"OCASIO-CORTEZ, ALEXANDRIA",DEM,,,statutory_candidate,fec,S8NY00413
+NY,2028,,federal,US Senate,,,*,"RIVEN, JONATHAN BRUCE",DEM,,,not_yet_statutory_candidate,fec,S8NY00322
+NY,2028,,federal,US Senate,,,*,"SCHUMER, CHARLES E.",DEM,,incumbent,statutory_candidate,fec,S8NY00082
+NY,2028,,federal,US Senate,,,*,"SCHWEITZER, WILLIAM",DEM,,,not_yet_statutory_candidate,fec,S8NY00405
+NY,2028,,federal,US Senate,,,*,"TEMURI, PRINCE MUHAMMAD ALI",UPP,,challenger,not_yet_statutory_candidate,fec,S8NY00306
+NY,2028,,federal,US Senate,,,*,"TODIE, EUGENE ANDREW SIR",FED,,,not_yet_statutory_candidate,fec,S8NY00314
+OH,2028,,federal,US House,01,,,"LANDSMAN, GREG",DEM,,,not_yet_statutory_candidate,fec,H2OH01194
+OH,2028,,federal,US House,03,,,"FISTICK, JASON",IND,,,not_yet_statutory_candidate,fec,H8OH03130
+OH,2028,,federal,US House,04,,,"JORDAN, JAMES D.",REP,,,not_yet_statutory_candidate,fec,H6OH04082
+OH,2028,,federal,US House,05,,,"LATTA, ROBERT EDWARD",REP,,,not_yet_statutory_candidate,fec,H8OH05036
+OH,2028,,federal,US House,06,,,"FARMS, WILLIAM",REP,,,not_yet_statutory_candidate,fec,H8OH06158
+OH,2028,,federal,US House,06,,,"KIRTLEY, ELIZABETH ANN MRS.",DEM,,,not_yet_statutory_candidate,fec,H6OH06244
+OH,2028,,federal,US House,06,,,"RULLI, MICHAEL",REP,,,not_yet_statutory_candidate,fec,H4OH06165
+OH,2028,,federal,US House,07,,,"POINDEXTER, BRIAN",DEM,,,not_yet_statutory_candidate,fec,H6OH07168
+OH,2028,,federal,US House,08,,,"DAVIDSON, WARREN",REP,,,not_yet_statutory_candidate,fec,H6OH08315
+OH,2028,,federal,US House,09,,,"KAPTUR, MARCY HON. M.C.",DEM,,,not_yet_statutory_candidate,fec,H2OH09031
+OH,2028,,federal,US House,10,,,"KNICKERBOCKER, KRISTINA",DEM,,,not_yet_statutory_candidate,fec,H6OH10121
+OH,2028,,federal,US House,10,,,"TURNER, MICHAEL R REP.",REP,,,not_yet_statutory_candidate,fec,H2OH03067
+OH,2028,,federal,US House,11,,,"BROWN, M SHONTEL",DEM,,,not_yet_statutory_candidate,fec,H2OH11169
+OH,2028,,federal,US House,12,,,"BALDERSON, WILLIAM TROY",REP,,,not_yet_statutory_candidate,fec,H8OH12180
+OH,2028,,federal,US House,13,,,"SYKES, EMILIA",DEM,,,not_yet_statutory_candidate,fec,H2OH13264
+OH,2028,,federal,US House,14,,,"HOWELL, JIMMY MR.",DEM,,,not_yet_statutory_candidate,fec,H8OH14160
+OH,2028,,federal,US House,15,,,"LEONARD, DON RALPH",DEM,,,not_yet_statutory_candidate,fec,H6OH15112
+OH,2028,,federal,US House,15,,,"MILLER, ADAM CLAY",DEM,,,not_yet_statutory_candidate,fec,H4OH15083
+OH,2028,,federal,US Senate,,,*,"BROWN, SHERROD",DEM,,,not_yet_statutory_candidate,fec,S6OH00163
+OH,2028,,federal,US Senate,,,*,"DIALS, SANTANA",W,,,not_yet_statutory_candidate,fec,S8OH00169
+OH,2028,,federal,US Senate,,,*,"FARMS, WILLIAM",DEM,,,not_yet_statutory_candidate,fec,S8OH00151
+OH,2028,,federal,US Senate,,,*,"HUSTED, JON",REP,,,not_yet_statutory_candidate,fec,S6OH00304
+OH,2028,,federal,US Senate,,,*,"LONGO, CHRISTOPHER ALAN",REP,,,not_yet_statutory_candidate,fec,S8OH00177
+OH,2028,,federal,US Senate,,,*,"VANCE, J D",REP,,incumbent,statutory_candidate,fec,S2OH00436
+OK,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8OK00282
+OK,2028,,federal,US House,02,,,"BRECHEEN, JOSH",REP,,,not_yet_statutory_candidate,fec,H2OK02315
+OK,2028,,federal,US House,05,,,"BICE, STEPHANIE",REP,,,not_yet_statutory_candidate,fec,H0OK05205
+OK,2028,,federal,US House,05,,,"CASTRO, DANIEL O",REP,,,not_yet_statutory_candidate,fec,H8OK05208
+OK,2028,,federal,US Senate,,,*,"BRISCOE, DEIRDRE",DEM,,,not_yet_statutory_candidate,fec,S8OK00308
+OK,2028,,federal,US Senate,,,*,"BRISCOE, DEIRDRE",DEM,,,not_yet_statutory_candidate,fec,S8OK00316
+OK,2028,,federal,US Senate,,,*,"LANKFORD, JAMES PAUL",REP,,incumbent,statutory_candidate,fec,S4OK00232
+OK,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8OK00290
+OK,2028,,federal,US Senate,,,*,"TUCKER, CHRISTOPHER A",REP,,,not_yet_statutory_candidate,fec,S8OK00274
+OR,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8OR00264
+OR,2028,,federal,US House,03,,,"DEXTER, MAXINE",DEM,,,not_yet_statutory_candidate,fec,H4OR03192
+OR,2028,,federal,US House,03,,,"SALAS, JESSICA LYNN",UN,,,not_yet_statutory_candidate,fec,H6OR03189
+OR,2028,,federal,US House,04,,,"HOYLE, VALERIE",DEM,,,not_yet_statutory_candidate,fec,H2OR04095
+OR,2028,,federal,US House,05,,,"BYNUM, JANELLE",DEM,,,not_yet_statutory_candidate,fec,H4OR05304
+OR,2028,,federal,US House,06,,,"SALINAS, ANDREA",DEM,,,not_yet_statutory_candidate,fec,H2OR06066
+OR,2028,,federal,US Senate,,,*,"BARLOW, WILLIAM EDWARD MR. III",DEM,,challenger,not_yet_statutory_candidate,fec,S2OR00127
+OR,2028,,federal,US Senate,,,*,"RYAN, JACOB",DEM,,,not_yet_statutory_candidate,fec,S6OR05192
+OR,2028,,federal,US Senate,,,*,"WYDEN, RONALD L.",DEM,,incumbent,statutory_candidate,fec,S6OR00110
+PA,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8PA00361
+PA,2028,,federal,US House,01,,,"HARVIE, ROBERT J",DEM,,,not_yet_statutory_candidate,fec,H6PA01181
+PA,2028,,federal,US House,02,,,"BOYLE, BRENDAN F",DEM,,,not_yet_statutory_candidate,fec,H4PA13199
+PA,2028,,federal,US House,03,,,"RABB, CHRISTOPHER M",DEM,,,not_yet_statutory_candidate,fec,H6PA03203
+PA,2028,,federal,US House,03,,,"STREET, SHARIF",DEM,,,not_yet_statutory_candidate,fec,H6PA03195
+PA,2028,,federal,US House,05,,,"SCANLON, MARY GAY",DEM,,,not_yet_statutory_candidate,fec,H8PA07200
+PA,2028,,federal,US House,06,,,"HOULAHAN, CHRISSY",DEM,,,not_yet_statutory_candidate,fec,H8PA06087
+PA,2028,,federal,US House,07,,,"BROOKS, BOB",DEM,,,not_yet_statutory_candidate,fec,H6PA07188
+PA,2028,,federal,US House,08,,,"COGNETTI, PAIGE",DEM,,,not_yet_statutory_candidate,fec,H6PA08293
+PA,2028,,federal,US House,09,,,"MEUSER, DANIEL",REP,,,not_yet_statutory_candidate,fec,H8PA10147
+PA,2028,,federal,US House,10,,,"PERRY, SCOTT",REP,,,not_yet_statutory_candidate,fec,H2PA04135
+PA,2028,,federal,US House,10,,,"STELSON, JANELLE",DEM,,,not_yet_statutory_candidate,fec,H4PA10104
+PA,2028,,federal,US House,11,,,"SMUCKER, LLOYD K.",REP,,,not_yet_statutory_candidate,fec,H6PA16320
+PA,2028,,federal,US House,12,,,"LEE, SUMMER",DEM,,,not_yet_statutory_candidate,fec,H2PA18200
+PA,2028,,federal,US House,13,,,"JOYCE, JOHN",REP,,,not_yet_statutory_candidate,fec,H8PA13125
+PA,2028,,federal,US House,14,,,"RESCHENTHALER, GUY MR.",REP,,,not_yet_statutory_candidate,fec,H8PA18199
+PA,2028,,federal,US House,15,,,"THOMPSON, GLENN MR.",REP,,,not_yet_statutory_candidate,fec,H8PA05071
+PA,2028,,federal,US House,17,,,"DELUZIO, CHRISTOPHER",DEM,,,not_yet_statutory_candidate,fec,H2PA17103
+PA,2028,,federal,US House,18,,,"BROOKS, JANIS C REV DR",DEM,,,not_yet_statutory_candidate,fec,H8PA18272
+PA,2028,,federal,US Senate,,,*,"CHANDLER, RAYMOND EUGENE MR. III",DEM,,,not_yet_statutory_candidate,fec,S8PA00353
+PA,2028,,federal,US Senate,,,*,"FETTERMAN, JOHN KARL",DEM,,incumbent,statutory_candidate,fec,S6PA00274
+PA,2028,,federal,US Senate,,,*,"GORDON, BRIAN ANTHONY",DEM,,,not_yet_statutory_candidate,fec,S8PA00411
+PA,2028,,federal,US Senate,,,*,"KELLER, CHARLES RUSSELL",IND,,,not_yet_statutory_candidate,fec,S8PA00403
+PA,2028,,federal,US Senate,,,*,"LUCIA, ALLEN JOSEPH",REP,,,not_yet_statutory_candidate,fec,S8PA00429
+PA,2028,,federal,US Senate,,,*,"MCAULEY, JOHN ALLANTE",REP,,,not_yet_statutory_candidate,fec,S8PA00395
+PA,2028,,federal,US Senate,,,*,"MOOR, AHMED",DEM,,,not_yet_statutory_candidate,fec,S8PA00387
+PA,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8PA00379
+PA,2028,,federal,US Senate,,,*,"WILDER, JEFFREY",REP,,,not_yet_statutory_candidate,fec,S8PA00437
+PR,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8PR00013
+PR,2028,,federal,US House Resident Commissioner,00,,*,"HERNANDEZ RIVERA, PABLO JOSE",DEM,,incumbent,not_yet_statutory_candidate,fec,H4PR01010
+RI,2028,,federal,US House,01,,,"AMO, GABRIEL F",DEM,,,not_yet_statutory_candidate,fec,H4RI01265
+RI,2028,,federal,US House,02,,,"MAGAZINER, SETH",DEM,,,not_yet_statutory_candidate,fec,H2RI02184
+SC,2027,,federal,US House,07,,CHESTERFIELD;DARLINGTON;DILLON;FLORENCE;GEORGETOWN;HORRY;MARION;MARLBORO,"WILLOUGHBY, LAWRENCE WAYNE",REP,,,not_yet_statutory_candidate,fec,H8SC07097
+SC,2027,,federal,US Senate,,,*,"STEPHENSON, CHRIS",REP,,,not_yet_statutory_candidate,fec,S8SC00142
+SC,2028,,federal,US House,01,,,"LACORE, NANCY",DEM,,,not_yet_statutory_candidate,fec,H6SC01359
+SC,2028,,federal,US House,02,,,"ROBINSON, ROGER DAVID JR",DEM,,,not_yet_statutory_candidate,fec,H4SC02089
+SC,2028,,federal,US House,03,,,"BIGGS, SHERI",REP,,,not_yet_statutory_candidate,fec,H4SC01313
+SC,2028,,federal,US House,03,,,"JOHNSON, RUSTY NEWTON",REP,,,not_yet_statutory_candidate,fec,H8SC03096
+SC,2028,,federal,US House,04,,,"ATCHLEY, DAVID MICHAEL",REP,,,not_yet_statutory_candidate,fec,H6SC04189
+SC,2028,,federal,US House,06,,,"CLYBURN, JAMES E",DEM,,,not_yet_statutory_candidate,fec,H2SC02042
+SC,2028,,federal,US House,06,,,"HAIGLER, KYLE ANTHONY",DEM,,,not_yet_statutory_candidate,fec,H8SC06123
+SC,2028,,federal,US House,07,,,"BROWN, BRANDEN PAUL",REP,,,not_yet_statutory_candidate,fec,H8SC07089
+SC,2028,,federal,US House,07,,,"FRY, RUSSELL",REP,,,not_yet_statutory_candidate,fec,H2SC07280
+SC,2028,,federal,US Senate,,,*,"HOLLIMAN, ETHAN CLAY",REP,,,statutory_candidate,fec,S6SC04189
+SC,2028,,federal,US Senate,,,*,"SCOTT, TIMOTHY E.",REP,,incumbent,statutory_candidate,fec,S4SC00240
+SD,2028,,federal,US House,00,,*,"JACKLEY, MARTY",REP,,,not_yet_statutory_candidate,fec,H6SD01109
+SD,2028,,federal,US Senate,,,*,"THUNE, JOHN R.",REP,,incumbent,statutory_candidate,fec,S2SD00068
+TN,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8TN00485
+TN,2028,,federal,US House,01,,,"HARSHBARGER, DIANA",REP,,,not_yet_statutory_candidate,fec,H0TN01118
+TN,2028,,federal,US House,02,,,"BARNETT, MICHAELA",DEM,,,not_yet_statutory_candidate,fec,H6TN02170
+TN,2028,,federal,US House,02,,,"SAMS, STEVEN L MR. II",REP,,,not_yet_statutory_candidate,fec,H8TN02283
+TN,2028,,federal,US House,03,,,"FLEISCHMANN, CHARLES J",REP,,,not_yet_statutory_candidate,fec,H0TN03254
+TN,2028,,federal,US House,05,,,"HATCHER, CHARLIE",REP,,,not_yet_statutory_candidate,fec,H6TN05405
+TN,2028,,federal,US House,06,,,"CROLEY, MIKE",DEM,,,not_yet_statutory_candidate,fec,H6TN06171
+TN,2028,,federal,US House,06,,,"GARRETT, JOHNNY",REP,,,not_yet_statutory_candidate,fec,H6TN06213
+TN,2028,,federal,US House,07,,,"LAWES, DREUX ANTOINE MR",DEM,,,not_yet_statutory_candidate,fec,H8TN07126
+TN,2028,,federal,US House,07,,,"LAWES, DREUX ANTOINE MR",DEM,,,not_yet_statutory_candidate,fec,H8TN07134
+TN,2028,,federal,US House,07,,,"VAN EPPS, MATTHEW ROBERT",REP,,,not_yet_statutory_candidate,fec,H6TN07161
+TN,2028,,federal,US House,08,,,"KUSTOFF, DAVID",REP,,,not_yet_statutory_candidate,fec,H2TN07103
+TN,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8TN00493
+TX,2027,,federal,US House,12,,,"MORGAN-AGUILERA, KENNETH",DEM,,,not_yet_statutory_candidate,fec,H8TX12108
+TX,2027,,federal,US Senate,,,*,"KELLEY, MATTHEW ELLIOT",REP,,,not_yet_statutory_candidate,fec,S8TX00467
+TX,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8TX00483
+TX,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8TX00509
+TX,2028,,federal,US House,01,,,"MORAN, NATHANIEL QUENTIN",REP,,,not_yet_statutory_candidate,fec,H2TX01112
+TX,2028,,federal,US House,03,,,"HUNT, EVAN",DEM,,,not_yet_statutory_candidate,fec,H6TX03234
+TX,2028,,federal,US House,04,,,"FALLON, PATRICK",REP,,,not_yet_statutory_candidate,fec,H0TX04219
+TX,2028,,federal,US House,05,,,"GOODEN, LANCE",REP,,,not_yet_statutory_candidate,fec,H8TX05144
+TX,2028,,federal,US House,06,,,"ELLZEY, JOHN KEVIN SR.",REP,,,not_yet_statutory_candidate,fec,H8TX06266
+TX,2028,,federal,US House,07,,,"FLETCHER, ELIZABETH",DEM,,,not_yet_statutory_candidate,fec,H8TX07140
+TX,2028,,federal,US House,07,,,"LAWES, DREUX A MR",DEM,,,not_yet_statutory_candidate,fec,H8TX07181
+TX,2028,,federal,US House,08,,,"STEINMANN, JESSICA HART",REP,,,not_yet_statutory_candidate,fec,H6TX08209
+TX,2028,,federal,US House,09,,,"GUTIERREZ, LETICIA",DEM,,,not_yet_statutory_candidate,fec,H6TX09231
+TX,2028,,federal,US House,10,,,"GOBER, CHRIS",REP,,,not_yet_statutory_candidate,fec,H6TX10221
+TX,2028,,federal,US House,11,,,"PFLUGER, AUGUST LEE II",REP,,,not_yet_statutory_candidate,fec,H0TX11230
+TX,2028,,federal,US House,14,,,"WEBER, RANDY",REP,,,not_yet_statutory_candidate,fec,H2TX14149
+TX,2028,,federal,US House,15,,,"DE LA CRUZ, MONICA",REP,,,not_yet_statutory_candidate,fec,H0TX15124
+TX,2028,,federal,US House,15,,,"PULIDO, BOBBY",DEM,,,not_yet_statutory_candidate,fec,H6TX15246
+TX,2028,,federal,US House,16,,,"ESCOBAR, VERONICA",DEM,,,not_yet_statutory_candidate,fec,H8TX16109
+TX,2028,,federal,US House,16,,,"FREEMAN, CADE QUINTEN",DEM,,,not_yet_statutory_candidate,fec,H8TX16174
+TX,2028,,federal,US House,16,,,"MONTANEZ BERRIOS (DMB), DELIRIS",NPA,,,not_yet_statutory_candidate,fec,H2TX16250
+TX,2028,,federal,US House,17,,,"DAY, JESSE",DEM,,,not_yet_statutory_candidate,fec,H8TX17172
+TX,2028,,federal,US House,17,,,"SESSIONS, PETE",REP,,,not_yet_statutory_candidate,fec,H2TX03126
+TX,2028,,federal,US House,17,,,"STAHL, BRIAN",REP,,,not_yet_statutory_candidate,fec,H6TX06229
+TX,2028,,federal,US House,18,,,"MENEFEE, CHRISTIAN D.",DEM,,,not_yet_statutory_candidate,fec,H6TX18232
+TX,2028,,federal,US House,20,,,"CASTRO, JOAQUIN",DEM,,,not_yet_statutory_candidate,fec,H2TX35011
+TX,2028,,federal,US House,21,,,"BETTS, DANIEL",REP,,,not_yet_statutory_candidate,fec,H6TX21285
+TX,2028,,federal,US House,21,,,"TEIXEIRA, MARK CHARLES",REP,,,not_yet_statutory_candidate,fec,H6TX21301
+TX,2028,,federal,US House,22,,,"NEHLS, TREVER",REP,,,not_yet_statutory_candidate,fec,H6TX22283
+TX,2028,,federal,US House,23,,,"BARTON, KEITH GEORGE KEITH",REP,,,not_yet_statutory_candidate,fec,H6TX23281
+TX,2028,,federal,US House,23,,,"FOSTER, ASHLEY CAROLYN MRS.",REP,,,not_yet_statutory_candidate,fec,H8TX23188
+TX,2028,,federal,US House,23,,,"PENA, LIZA",REP,,,not_yet_statutory_candidate,fec,H8TX23196
+TX,2028,,federal,US House,23,,,"STOUT, KATY PADILLA",DEM,,,not_yet_statutory_candidate,fec,H6TX23273
+TX,2028,,federal,US House,24,,,"BURGE, KEVIN BERYL",DEM,,,not_yet_statutory_candidate,fec,H6TX24172
+TX,2028,,federal,US House,24,,,"VAN DUYNE, ELIZABETH ANN",REP,,,not_yet_statutory_candidate,fec,H0TX24209
+TX,2028,,federal,US House,25,,,"WILLIAMS, ROGER",REP,,,not_yet_statutory_candidate,fec,H2TX33040
+TX,2028,,federal,US House,26,,,"GILL, BRANDON",REP,,,not_yet_statutory_candidate,fec,H4TX26149
+TX,2028,,federal,US House,27,,,"CLOUD, MICHAEL",REP,,,not_yet_statutory_candidate,fec,H8TX27049
+TX,2028,,federal,US House,27,,,"LLOYD, TANYA W",DEM,,,not_yet_statutory_candidate,fec,H4TX27089
+TX,2028,,federal,US House,28,,,"CUELLAR, HENRY R.",DEM,,,not_yet_statutory_candidate,fec,H2TX23082
+TX,2028,,federal,US House,29,,,"CLAYTON, EARNEST",DEM,,,not_yet_statutory_candidate,fec,H6TX18273
+TX,2028,,federal,US House,29,,,"GARCIA, SYLVIA R",DEM,,,not_yet_statutory_candidate,fec,H8TX29052
+TX,2028,,federal,US House,30,,,"HAYNES, FREDERICK III",DEM,,,not_yet_statutory_candidate,fec,H6TX30245
+TX,2028,,federal,US House,31,,,"EARLY, JUSTIN",DEM,,,not_yet_statutory_candidate,fec,H6TX31094
+TX,2028,,federal,US House,32,,,"YARBROUGH, JACE",REP,,,not_yet_statutory_candidate,fec,H6TX32225
+TX,2028,,federal,US House,33,,,"ALLRED, COLIN",DEM,,,not_yet_statutory_candidate,fec,H8TX32098
+TX,2028,,federal,US House,34,,,"FLORES, ERIC",REP,,,not_yet_statutory_candidate,fec,H6TX34080
+TX,2028,,federal,US House,34,,,"GONZALEZ, VICENTE",DEM,,,not_yet_statutory_candidate,fec,H6TX15162
+TX,2028,,federal,US House,35,,,"DE LA CRUZ, CARLOS JR.",REP,,,not_yet_statutory_candidate,fec,H6TX35087
+TX,2028,,federal,US House,35,,,"GARCIA, JOHNNY",DEM,,,not_yet_statutory_candidate,fec,H6TX35095
+TX,2028,,federal,US House,35,,,"LUJAN, JOHN",REP,,,not_yet_statutory_candidate,fec,H6TX35053
+TX,2028,,federal,US House,38,,,"BONCK, JON",REP,,,not_yet_statutory_candidate,fec,H6TX02244
+TX,2028,,federal,US House,38,,,"HOSAIN, ANNA",DEM,,,not_yet_statutory_candidate,fec,H8TX38012
+TX,2028,,federal,US Senate,,,*,"HYBARGER, SAMUEL",JCN,,,not_yet_statutory_candidate,fec,S8TX00491
+TX,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8TX00517
+US,2027,,federal,US President,,,*,"AHMED, BRIAN",REP,,,not_yet_statutory_candidate,fec,P80011661
+US,2027,,federal,US President,,,*,"ALLEN, LOIS WILLOW MS.",REP,,,not_yet_statutory_candidate,fec,P80011018
+US,2027,,federal,US President,,,*,"ANCHETA, STEVE MARK MR 708 JACOB",IDP,,,not_yet_statutory_candidate,fec,P80009871
+US,2027,,federal,US President,,,*,"BOLDEN, RASHAD ARMON MR.",REP,,,not_yet_statutory_candidate,fec,P80006521
+US,2027,,federal,US President,,,*,"BROWN, DAMON A",IND,,,not_yet_statutory_candidate,fec,P80009160
+US,2027,,federal,US President,,,*,"FLOYD JR, PHILLIP MR",IDP,,,not_yet_statutory_candidate,fec,P80011109
+US,2027,,federal,US President,,,*,"GALINDO, DONALD ANTONIO",REP,,,not_yet_statutory_candidate,fec,P80009376
+US,2027,,federal,US President,,,*,"GALLEGO, PATRICK PAUL MISTER II",DEM,,,not_yet_statutory_candidate,fec,P80008261
+US,2027,,federal,US President,,,*,"JOHNSON, CORTAY",REP,,,not_yet_statutory_candidate,fec,P80010812
+US,2027,,federal,US President,,,*,"PATINO, TABITHA MS",UC,,,not_yet_statutory_candidate,fec,P80009269
+US,2027,,federal,US President,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,P80010101
+US,2028,,federal,US President,,,*,"ADAMS EDWARDS, RACHEL",OTH,,,not_yet_statutory_candidate,fec,P40013443
+US,2028,,federal,US President,,,*,"AGORKLE, ROLAND KWADWO DELA PROF",DEM,,,not_yet_statutory_candidate,fec,P80006968
+US,2028,,federal,US President,,,*,"AHN, SHINAE MS",NNE,,,not_yet_statutory_candidate,fec,P00008193
+US,2028,,federal,US President,,,*,"ALAMEDA, JENNIFER NICOLE",REP,,,not_yet_statutory_candidate,fec,P80007966
+US,2028,,federal,US President,,,*,"ALFARO, JONATHAN ALFONSO SIR",POP,,,not_yet_statutory_candidate,fec,P80006604
+US,2028,,federal,US President,,,*,"ALLEN, BOBBY LEE",UN,,,not_yet_statutory_candidate,fec,P80008915
+US,2028,,federal,US President,,,*,"ALLEN, KEARON",IND,,,not_yet_statutory_candidate,fec,P80007370
+US,2028,,federal,US President,,,*,"ALLFREE, INDIRA RACHEL MS",NNE,,,not_yet_statutory_candidate,fec,P80007438
+US,2028,,federal,US President,,,*,"ALVAREZ, MAISON",REP,,,not_yet_statutory_candidate,fec,P80009012
+US,2028,,federal,US President,,,*,"ALWALEED, ADAM BIN HIS HIGHNE",LKP,,,not_yet_statutory_candidate,fec,P80007628
+US,2028,,federal,US President,,,*,"ANDERS, JACOB KRISTOPHER",DEM,,,not_yet_statutory_candidate,fec,P80009277
+US,2028,,federal,US President,,,*,"ANDERSON, LOGAN DICKERSON",UN,,,not_yet_statutory_candidate,fec,P80010341
+US,2028,,federal,US President,,,*,"ANGELUCCI, STEVEN MR",IND,,,not_yet_statutory_candidate,fec,P80008170
+US,2028,,federal,US President,,,*,"ANTONIK, JAMES ROBERT MR.",W,,,not_yet_statutory_candidate,fec,P80008899
+US,2028,,federal,US President,,,*,"ARAGON, RACHAEL ANNE",REP,,,not_yet_statutory_candidate,fec,P80011414
+US,2028,,federal,US President,,,*,"ARECHIGA, JACQUELINE RENEE",IND,,,statutory_candidate,fec,P80009947
+US,2028,,federal,US President,,,*,"ARNOLD, MARIE ENCAR ARANA",REP,,,not_yet_statutory_candidate,fec,P80009103
+US,2028,,federal,US President,,,*,"ARRINGTON, BRYAN LAMONT SGT.",IND,,,not_yet_statutory_candidate,fec,P80007917
+US,2028,,federal,US President,,,*,"ASAGBA, JOEL ETIETSOLA MR",IND,,,not_yet_statutory_candidate,fec,P80006307
+US,2028,,federal,US President,,,*,"ASBERRY, SHAWN DEVIN MR SR",REP,,,not_yet_statutory_candidate,fec,P80008113
+US,2028,,federal,US President,,,*,"ASSI, JOSEPH",DEM,,,not_yet_statutory_candidate,fec,P80011026
+US,2028,,federal,US President,,,*,"ASTRONAUT, DOCTOR FN PO2 (RET.)",REP,,,not_yet_statutory_candidate,fec,P80008683
+US,2028,,federal,US President,,,*,"ATWOOD, BRENT ALLEN",DEM,,,not_yet_statutory_candidate,fec,P80009616
+US,2028,,federal,US President,,,*,"AUFDERHEIDE-WRIGHT, CHRISTINA",REP,,,not_yet_statutory_candidate,fec,P80010416
+US,2028,,federal,US President,,,*,"AUGUSTUS, AUDWIN MR.",W,,,not_yet_statutory_candidate,fec,P80011125
+US,2028,,federal,US President,,,*,"AVOURIS, AARON PATRICK",IND,,,not_yet_statutory_candidate,fec,P00015297
+US,2028,,federal,US President,,,*,"AYALA, ROBERT CARLOS",DEM,,,not_yet_statutory_candidate,fec,P40013955
+US,2028,,federal,US President,,,*,"AYYADURAI, SHIVA DR.",IND,,,statutory_candidate,fec,P40012015
+US,2028,,federal,US President,,,*,"BADGER, JOHN ROBERT",DEM,,,not_yet_statutory_candidate,fec,P80007297
+US,2028,,federal,US President,,,*,"BAILEY, JONATHAN THOMAS",APP,,,not_yet_statutory_candidate,fec,P80007461
+US,2028,,federal,US President,,,*,"BAKANAS, DAVID",REP,,,not_yet_statutory_candidate,fec,P80010663
+US,2028,,federal,US President,,,*,"BALDWIN, MARK EDWARD",REP,,,not_yet_statutory_candidate,fec,P40021297
+US,2028,,federal,US President,,,*,"BANKS, WILLIAM H MR. III",IND,,,not_yet_statutory_candidate,fec,P80011653
+US,2028,,federal,US President,,,*,"BARAYON, NOKHA",OTH,,,not_yet_statutory_candidate,fec,P80008469
+US,2028,,federal,US President,,,*,"BARRETT, JOSEPH HAMILTON",UN,,,not_yet_statutory_candidate,fec,P80011059
+US,2028,,federal,US President,,,*,"BARRETT, KARISMA DETON",NPA,,,not_yet_statutory_candidate,fec,P80011422
+US,2028,,federal,US President,,,*,"BARTELL, ELBERT (AL) ARTHUR",IND,,,not_yet_statutory_candidate,fec,P80011307
+US,2028,,federal,US President,,,*,"BARVE, GARY",REP,,,not_yet_statutory_candidate,fec,P80006711
+US,2028,,federal,US President,,,*,"BEATY, CONNOR",COM,,,not_yet_statutory_candidate,fec,P80011851
+US,2028,,federal,US President,,,*,"BEAUMONT, BENJAMIN CHARLES WAFFLE",IND,,,not_yet_statutory_candidate,fec,P80006026
+US,2028,,federal,US President,,,*,"BEKERIS, RAYMOND JOHN",IND,,,not_yet_statutory_candidate,fec,P80009939
+US,2028,,federal,US President,,,*,"BELL, SUSAN KELLY",IND,,,not_yet_statutory_candidate,fec,P80010051
+US,2028,,federal,US President,,,*,"BENSON, JEFFREY ALAN I",DEM,,,not_yet_statutory_candidate,fec,P80011885
+US,2028,,federal,US President,,,*,"BERNARD, DANIEL",DEM,,,not_yet_statutory_candidate,fec,P80010259
+US,2028,,federal,US President,,,*,"BERNARD, DANIEL MICAH",DEM,,,not_yet_statutory_candidate,fec,P80011406
+US,2028,,federal,US President,,,*,"BERNHEISEL, JEREMY SHANE",IND,,,not_yet_statutory_candidate,fec,P00007278
+US,2028,,federal,US President,,,*,"BICKELMEYER, MICHAEL",REP,,,not_yet_statutory_candidate,fec,P00004861
+US,2028,,federal,US President,,,*,"BIERSCHWALE, VIRGIL JOHN",IND,,,not_yet_statutory_candidate,fec,P80011208
+US,2028,,federal,US President,,,*,"BIGGS, BENJAMIN R MR.",DEM,,,not_yet_statutory_candidate,fec,P80009145
+US,2028,,federal,US President,,,*,"BILLER, NICHOLAS ASHTON",IND,,,not_yet_statutory_candidate,fec,P00014035
+US,2028,,federal,US President,,,*,"BILO, EDWARD CARROLL",IND,,,not_yet_statutory_candidate,fec,P80011240
+US,2028,,federal,US President,,,*,"BIRKELAND, DEREK JON",DEM,,,not_yet_statutory_candidate,fec,P80008279
+US,2028,,federal,US President,,,*,"BISWA, ROMEO",REP,,,not_yet_statutory_candidate,fec,P80006802
+US,2028,,federal,US President,,,*,"BJORKMAN, JASON DONALD",IND,,,not_yet_statutory_candidate,fec,P80011604
+US,2028,,federal,US President,,,*,"BLANCHAT, DANE",REP,,,not_yet_statutory_candidate,fec,P80011455
+US,2028,,federal,US President,,,*,"BLEA, LES",IND,,,not_yet_statutory_candidate,fec,P80010382
+US,2028,,federal,US President,,,*,"BOLYARD, JASON TIMOTHY",IND,,,not_yet_statutory_candidate,fec,P80006794
+US,2028,,federal,US President,,,*,"BONNEY, GAVIN LEE MR.",IND,,,not_yet_statutory_candidate,fec,P40006710
+US,2028,,federal,US President,,,*,"BORING, PAIJ (PAGE)",REP,,,not_yet_statutory_candidate,fec,P60016888
+US,2028,,federal,US President,,,*,"BORK, NATHAN NORMAN",IND,,,not_yet_statutory_candidate,fec,P80008154
+US,2028,,federal,US President,,,*,"BOSTICK, RODRICK LENARD",DEM,,,not_yet_statutory_candidate,fec,P80011489
+US,2028,,federal,US President,,,*,"BREWER VOSS, ALEXANDER ROBERTS GENERAL",REP,,,not_yet_statutory_candidate,fec,P80011844
+US,2028,,federal,US President,,,*,"BRISCOE, DEIRDRE ANN",DEM,,,not_yet_statutory_candidate,fec,P80010515
+US,2028,,federal,US President,,,*,"BROCK, FELICIA LYNN",UNK,,,not_yet_statutory_candidate,fec,P80011067
+US,2028,,federal,US President,,,*,"BROCKUS, VINCENT STORM",DEM,,,not_yet_statutory_candidate,fec,P80008022
+US,2028,,federal,US President,,,*,"BROWN, CHARLEY MICHAEL REVEREND",FED,,,not_yet_statutory_candidate,fec,P80008352
+US,2028,,federal,US President,,,*,"BROWN, SAMUEL ALBERT",IND,,,not_yet_statutory_candidate,fec,P80011521
+US,2028,,federal,US President,,,*,"BROWN, SAMUEL ALBERT",IND,,,not_yet_statutory_candidate,fec,P80011539
+US,2028,,federal,US President,,,*,"BROWN, TYRONE DAWAYNE BISHOP ARMY RETIR",REP,,,not_yet_statutory_candidate,fec,P80006646
+US,2028,,federal,US President,,,*,"BUFORD, JOHNNY DUANE",IND,,,not_yet_statutory_candidate,fec,P40020901
+US,2028,,federal,US President,,,*,"BUSBY, BRADY MICHAEL",REP,,,not_yet_statutory_candidate,fec,P80010846
+US,2028,,federal,US President,,,*,"BYRD, JAMES JUNIUS MR III",IND,,,not_yet_statutory_candidate,fec,P80009350
+US,2028,,federal,US President,,,*,"CAMERON, MACK JAMES MATTHEW",REP,,,not_yet_statutory_candidate,fec,P80011448
+US,2028,,federal,US President,,,*,"CAMPBELL, CHRISTOPHER TODD MR",NNE,,,not_yet_statutory_candidate,fec,P80011265
+US,2028,,federal,US President,,,*,"CAMPOS, RENE",NPA,,,not_yet_statutory_candidate,fec,P80007941
+US,2028,,federal,US President,,,*,"CAPPARELL, CHRISTOPHER",DEM,,,not_yet_statutory_candidate,fec,P80007313
+US,2028,,federal,US President,,,*,"CAPPARELL, CHRISTOPHER",DEM,,,not_yet_statutory_candidate,fec,P80008998
+US,2028,,federal,US President,,,*,"CAPPARELL, CHRISTOPHER",REP,,,not_yet_statutory_candidate,fec,P80007529
+US,2028,,federal,US President,,,*,"CARLSON, OWEN NICHOLAS",REP,,,not_yet_statutory_candidate,fec,P80008550
+US,2028,,federal,US President,,,*,"CARR, CHRISTOPHER",DEM,,,not_yet_statutory_candidate,fec,P80011232
+US,2028,,federal,US President,,,*,"CARTER, WILLIE FELIX",DEM,,,statutory_candidate,fec,P80000268
+US,2028,,federal,US President,,,*,"CASANOVA, ASHLEY",REP,,,not_yet_statutory_candidate,fec,P60024833
+US,2028,,federal,US President,,,*,"CASSIDY, BRIAN",REP,,,not_yet_statutory_candidate,fec,P80007750
+US,2028,,federal,US President,,,*,"CASTELLUCCI, FRANCIS III",NPA,,,not_yet_statutory_candidate,fec,P80009046
+US,2028,,federal,US President,,,*,"CATALANO, JOSEPH SAMUEL MR. III",IND,,,not_yet_statutory_candidate,fec,P80008089
+US,2028,,federal,US President,,,*,"CENTUNZI, JANILLE",IND,,,not_yet_statutory_candidate,fec,P80005895
+US,2028,,federal,US President,,,*,"CHAO, ANTHONY",DEM,,,not_yet_statutory_candidate,fec,P80009368
+US,2028,,federal,US President,,,*,"CHARYTON, CHRISTINE",,,,not_yet_statutory_candidate,fec,P40013005
+US,2028,,federal,US President,,,*,"CHAVEZ JR, MARVIN",IND,,,not_yet_statutory_candidate,fec,P80009392
+US,2028,,federal,US President,,,*,"CHEADER, ROBERT",REP,,,not_yet_statutory_candidate,fec,P80006497
+US,2028,,federal,US President,,,*,"CHO, DR.JUN",DEM,,,not_yet_statutory_candidate,fec,P80008923
+US,2028,,federal,US President,,,*,"CHRIST, JESUS",DEM,,,not_yet_statutory_candidate,fec,P40011744
+US,2028,,federal,US President,,,*,"CHUNG, ANDREW HEARTDOC",IND,,,not_yet_statutory_candidate,fec,P60012697
+US,2028,,federal,US President,,,*,"CLAYMAN, DAVID MORRIS",IND,,,not_yet_statutory_candidate,fec,P80007511
+US,2028,,federal,US President,,,*,"CLIFTON, TODD NEAL",IND,,,statutory_candidate,fec,P80010226
+US,2028,,federal,US President,,,*,"CLOUD, KIMBERLY MICHELLE",REP,,,not_yet_statutory_candidate,fec,P80008857
+US,2028,,federal,US President,,,*,"COBB, BENJAMIN ALLEN",IND,,,not_yet_statutory_candidate,fec,P80008055
+US,2028,,federal,US President,,,*,"COLEMAN, RODSHAWN",NNE,,,not_yet_statutory_candidate,fec,P80008618
+US,2028,,federal,US President,,,*,"CONGDON, JESSICA",UN,,,not_yet_statutory_candidate,fec,P80010069
+US,2028,,federal,US President,,,*,"CONNOR, LUCAS QUENTIN",IND,,,not_yet_statutory_candidate,fec,P80006786
+US,2028,,federal,US President,,,*,"COOK, PATRICIA PAIGE MS.",REP,,,not_yet_statutory_candidate,fec,P80010275
+US,2028,,federal,US President,,,*,"COOK, STEPHEN MICHAEL MR.",IND,,,not_yet_statutory_candidate,fec,P80010127
+US,2028,,federal,US President,,,*,"COOPER, JIMMY",DEM,,,not_yet_statutory_candidate,fec,P40014797
+US,2028,,federal,US President,,,*,"CORDOVA, VINCENT DEAN MR. JR",NON,,,not_yet_statutory_candidate,fec,P80006737
+US,2028,,federal,US President,,,*,"COTTER, TIMOTHY SCOTT",W,,,not_yet_statutory_candidate,fec,P80008063
+US,2028,,federal,US President,,,*,"COVINI, ANTHONY",REP,,,not_yet_statutory_candidate,fec,P80011463
+US,2028,,federal,US President,,,*,"COWANS, ALEX D",DEM,,,not_yet_statutory_candidate,fec,P80006265
+US,2028,,federal,US President,,,*,"CRAIGHEAD, JAMIE",DEM,,,not_yet_statutory_candidate,fec,P80011752
+US,2028,,federal,US President,,,*,"CRIDER, ETHAN MATTHEW",NPA,,,not_yet_statutory_candidate,fec,P80007073
+US,2028,,federal,US President,,,*,"CROMBIE, MELODY",REP,,,not_yet_statutory_candidate,fec,P80009665
+US,2028,,federal,US President,,,*,"CRUNKLETON, ELIZABETH",IND,,,not_yet_statutory_candidate,fec,P80008378
+US,2028,,federal,US President,,,*,"CRUZ, PAUL RON",DEM,,,not_yet_statutory_candidate,fec,P80011729
+US,2028,,federal,US President,,,*,"DAMMS, JOHN",REP,,,not_yet_statutory_candidate,fec,P40013534
+US,2028,,federal,US President,,,*,"DANIEL, SHURRUN BRUNNER MR.",DEM,,,not_yet_statutory_candidate,fec,P80010630
+US,2028,,federal,US President,,,*,"DANIELS, LORITA DR.",DEM,,,not_yet_statutory_candidate,fec,P80011349
+US,2028,,federal,US President,,,*,"DAVENPORT, DANIEL",DEM,,,not_yet_statutory_candidate,fec,P80008576
+US,2028,,federal,US President,,,*,"DAVENPORT, DANIEL",LIB,,,not_yet_statutory_candidate,fec,P80007388
+US,2028,,federal,US President,,,*,"DAVENPORT, DANIEL",REP,,,not_yet_statutory_candidate,fec,P80008436
+US,2028,,federal,US President,,,*,"DAVIS, BERKLEY MR.",IND,,,not_yet_statutory_candidate,fec,P80009566
+US,2028,,federal,US President,,,*,"DAVIS, EARL WILLIAM II",REP,,,not_yet_statutory_candidate,fec,P40009797
+US,2028,,federal,US President,,,*,"DAVIS, PAUL",NNE,,,not_yet_statutory_candidate,fec,P80010796
+US,2028,,federal,US President,,,*,"DAVIS, ROBERT DANIEL",DEM,,,not_yet_statutory_candidate,fec,P80009137
+US,2028,,federal,US President,,,*,"DAY, WILLIAM",IND,,,not_yet_statutory_candidate,fec,P80010697
+US,2028,,federal,US President,,,*,"DEJESUS, DONALD",DEM,,,not_yet_statutory_candidate,fec,P80010374
+US,2028,,federal,US President,,,*,"DENNIS, ANDREW",NPA,,,not_yet_statutory_candidate,fec,P80007412
+US,2028,,federal,US President,,,*,"DEROUIN, DERRON RONALD",IND,,,not_yet_statutory_candidate,fec,P80010507
+US,2028,,federal,US President,,,*,"DITTY, MAE LI",UN,,,not_yet_statutory_candidate,fec,P80008329
+US,2028,,federal,US President,,,*,"DIXON, MICHE'AL JOSEPH",VET,,,not_yet_statutory_candidate,fec,P80009053
+US,2028,,federal,US President,,,*,"DOCKER, CORIL",REP,,,not_yet_statutory_candidate,fec,P80007578
+US,2028,,federal,US President,,,*,"DOMBROWSKI, MICHAEL BERNARD MR III",IND,,,not_yet_statutory_candidate,fec,P80007990
+US,2028,,federal,US President,,,*,"DONAGHY, ESTHER JEAN",AIP,,,not_yet_statutory_candidate,fec,P80007743
+US,2028,,federal,US President,,,*,"DONATO, RICARDO",NNE,,,not_yet_statutory_candidate,fec,P80009731
+US,2028,,federal,US President,,,*,"DOSHIER, STUART JOSEPH",REP,,,not_yet_statutory_candidate,fec,P80010911
+US,2028,,federal,US President,,,*,"DOWNS, JEFFREY JOHN",REP,,,not_yet_statutory_candidate,fec,P80007669
+US,2028,,federal,US President,,,*,"DOXSEE, JEFFREY",NNE,,,not_yet_statutory_candidate,fec,P40021529
+US,2028,,federal,US President,,,*,"DUBE, DAVE",W,,,not_yet_statutory_candidate,fec,P80008394
+US,2028,,federal,US President,,,*,"DUFFY, BRANDEN MICHAEL MR",NNE,,,not_yet_statutory_candidate,fec,P80009491
+US,2028,,federal,US President,,,*,"DUNBAR, DUSTIN",IND,,,not_yet_statutory_candidate,fec,P80009186
+US,2028,,federal,US President,,,*,"DUNN, ADAM",REP,,,not_yet_statutory_candidate,fec,P40007155
+US,2028,,federal,US President,,,*,"DURAZO, JOSEPH ANTHONY",ACE,,,not_yet_statutory_candidate,fec,P80006505
+US,2028,,federal,US President,,,*,"DURAZO, JOSEPH ANTHONY",ACE,,,not_yet_statutory_candidate,fec,P80006513
+US,2028,,federal,US President,,,*,"DURHAM, DERRICK SHAWN LEE",OTH,,,not_yet_statutory_candidate,fec,P80011372
+US,2028,,federal,US President,,,*,"DWYER, ANGELA JOYCE",W,,,not_yet_statutory_candidate,fec,P40008724
+US,2028,,federal,US President,,,*,"EANFAR, FERRIS",DEM,,,not_yet_statutory_candidate,fec,P80011893
+US,2028,,federal,US President,,,*,"EDWARDS, ROBERT SCOTT MR.",REP,,,not_yet_statutory_candidate,fec,P80011547
+US,2028,,federal,US President,,,*,"EILERS, NICHOLAS",REP,,,not_yet_statutory_candidate,fec,P80011588
+US,2028,,federal,US President,,,*,"ELLSWORTH, BARRY",DEM,,,not_yet_statutory_candidate,fec,P60024601
+US,2028,,federal,US President,,,*,"ELMORE, ROBERT WILLIAM JR",IND,,,not_yet_statutory_candidate,fec,P80011224
+US,2028,,federal,US President,,,*,"ENGEL, NOEL JOHN PAUL MR.",DEM,,,not_yet_statutory_candidate,fec,P80007180
+US,2028,,federal,US President,,,*,"ENGLE, KARI ANNE",IAP,,,not_yet_statutory_candidate,fec,P80010705
+US,2028,,federal,US President,,,*,"ESKELSON, AMANDA CATHERINE",DEM,,,not_yet_statutory_candidate,fec,P40014029
+US,2028,,federal,US President,,,*,"ESPY, KERRY B.",IND,,,not_yet_statutory_candidate,fec,P80009780
+US,2028,,federal,US President,,,*,"EUGENE, EARVIN PHILLIP",REP,,,not_yet_statutory_candidate,fec,P80009889
+US,2028,,federal,US President,,,*,"EUZARRAGA, PIERRE",UNK,,,statutory_candidate,fec,P40021222
+US,2028,,federal,US President,,,*,"EVANS, JEFFERY TODD",DEM,,,not_yet_statutory_candidate,fec,P80011679
+US,2028,,federal,US President,,,*,"EVANS, PERSONNA ANN MRS",REP,,,not_yet_statutory_candidate,fec,P80008717
+US,2028,,federal,US President,,,*,"FACCIO, DANIEL MR SR",IND,,,not_yet_statutory_candidate,fec,P80008535
+US,2028,,federal,US President,,,*,"FANNING, ERIN NICOLE MRS",NON,,,not_yet_statutory_candidate,fec,P80010804
+US,2028,,federal,US President,,,*,"FARMS, WILLIAM",DEM,,,not_yet_statutory_candidate,fec,P80006612
+US,2028,,federal,US President,,,*,"FARMS, WILLIAM",DEM,,,not_yet_statutory_candidate,fec,P80006885
+US,2028,,federal,US President,,,*,"FARMS, WILLIAM",DEM,,,not_yet_statutory_candidate,fec,P80007024
+US,2028,,federal,US President,,,*,"FARMS, WILLIAM BRENDAN",DEM,,,not_yet_statutory_candidate,fec,P80007693
+US,2028,,federal,US President,,,*,"FARMS, WILLIAM BRENDAN",DEM,,,not_yet_statutory_candidate,fec,P80007701
+US,2028,,federal,US President,,,*,"FAROOQ, FARZEEN BINTE",DEM,,,not_yet_statutory_candidate,fec,P80011257
+US,2028,,federal,US President,,,*,"FERRY, CHARLES GRIFFITH JR",LIB,,,not_yet_statutory_candidate,fec,P80009798
+US,2028,,federal,US President,,,*,"FETAYA, ALAIN",IND,,,not_yet_statutory_candidate,fec,P80011091
+US,2028,,federal,US President,,,*,"FIAL, JOHN DAVID",IND,,,not_yet_statutory_candidate,fec,P80007503
+US,2028,,federal,US President,,,*,"FIORENZA, CHRIS MR.",UN,,,not_yet_statutory_candidate,fec,P80007271
+US,2028,,federal,US President,,,*,"FISHER, LATRONICA TARSUNET DR.",IDP,,,not_yet_statutory_candidate,fec,P80007800
+US,2028,,federal,US President,,,*,"FITZSIMMONS, COLEMAN JAMES",DEM,,,not_yet_statutory_candidate,fec,P80007594
+US,2028,,federal,US President,,,*,"FLOYD, MICHAEL",OTH,,,not_yet_statutory_candidate,fec,P40005993
+US,2028,,federal,US President,,,*,"FOGG, RAYMOND KENO JR.",REP,,,not_yet_statutory_candidate,fec,P80011216
+US,2028,,federal,US President,,,*,"FOSTER, DAVID J.",REP,,,not_yet_statutory_candidate,fec,P80009590
+US,2028,,federal,US President,,,*,"FOX, CHERUNDA LYNN",REP,,,statutory_candidate,fec,P60005303
+US,2028,,federal,US President,,,*,"FRANCIS, FRED HAGIN",DEM,,,not_yet_statutory_candidate,fec,P80009970
+US,2028,,federal,US President,,,*,"FRANCIS, TINA MARIE",DEM,,,not_yet_statutory_candidate,fec,P80011471
+US,2028,,federal,US President,,,*,"FULKERSON, HEATH VINCENT",REP,,,not_yet_statutory_candidate,fec,P80007149
+US,2028,,federal,US President,,,*,"FUNK, JARED REID",W,,,not_yet_statutory_candidate,fec,P80009624
+US,2028,,federal,US President,,,*,"GALINSKY, PHILLIP",NON,,,not_yet_statutory_candidate,fec,P40021412
+US,2028,,federal,US President,,,*,"GAMACHE, GREGORY TROVER",REP,,,not_yet_statutory_candidate,fec,P40021750
+US,2028,,federal,US President,,,*,"GAMMEL, CHAD",DEM,,,not_yet_statutory_candidate,fec,P80009517
+US,2028,,federal,US President,,,*,"GAUDET, BRIAN",DEM,,,not_yet_statutory_candidate,fec,P80008311
+US,2028,,federal,US President,,,*,"GEYE, SHIRAZZI AERIS JAMIE",AIP,,,not_yet_statutory_candidate,fec,P80008105
+US,2028,,federal,US President,,,*,"GIBB, JOHN ROBERT MR JR",REP,,,not_yet_statutory_candidate,fec,P80007958
+US,2028,,federal,US President,,,*,"GIBBINS, BRANDON SYPHERD",UNK,,,not_yet_statutory_candidate,fec,P80011364
+US,2028,,federal,US President,,,*,"GIBBONS, GREGORY CHADWICK",UN,,,not_yet_statutory_candidate,fec,P80008907
+US,2028,,federal,US President,,,*,"GIBBONS, MATTHEW MICHAEL",OTH,,,not_yet_statutory_candidate,fec,P40010696
+US,2028,,federal,US President,,,*,"GIBSON, DERRICK",REP,,,not_yet_statutory_candidate,fec,P80011174
+US,2028,,federal,US President,,,*,"GILBERT, MICHAEL LOREN",REP,,,not_yet_statutory_candidate,fec,P80010440
+US,2028,,federal,US President,,,*,"GILLESPIE, NEIL J.",UN,,,not_yet_statutory_candidate,fec,P60022993
+US,2028,,federal,US President,,,*,"GIULIANI, ALAINE ELIZABETH MS.",NPA,,,not_yet_statutory_candidate,fec,P80009475
+US,2028,,federal,US President,,,*,"GIUSTO, ANDREW MICHEAL MR",UNI,,,not_yet_statutory_candidate,fec,P80007065
+US,2028,,federal,US President,,,*,"GLASS, ANGELA",IND,,,not_yet_statutory_candidate,fec,P40008963
+US,2028,,federal,US President,,,*,"GLEASON, CHRISTOPHER C",REP,,,not_yet_statutory_candidate,fec,P80010028
+US,2028,,federal,US President,,,*,"GLEASON, TERRY PHILLIP",DEM,,,not_yet_statutory_candidate,fec,P80009897
+US,2028,,federal,US President,,,*,"GOLDEN, DEJA MARIA",AIP,,,not_yet_statutory_candidate,fec,P80010044
+US,2028,,federal,US President,,,*,"GOLDMAN, MOXIE KENNETH PRESTON ST. HRE",OTH,,,not_yet_statutory_candidate,fec,P80008865
+US,2028,,federal,US President,,,*,"GOMEZ, MARCELLO ESTANISLAO MR.",IND,,,not_yet_statutory_candidate,fec,P80008238
+US,2028,,federal,US President,,,*,"GOSLAR, DARIN",IND,,,not_yet_statutory_candidate,fec,P80010408
+US,2028,,federal,US President,,,*,"GRAHAM, TERESA ANN",REP,,,not_yet_statutory_candidate,fec,P80011380
+US,2028,,federal,US President,,,*,"GRAY, JOSHUA",IND,,,not_yet_statutory_candidate,fec,P80008931
+US,2028,,federal,US President,,,*,"GRAYS, JOHN KENNETH",IND,,,not_yet_statutory_candidate,fec,P80007545
+US,2028,,federal,US President,,,*,"GREANEY, DANIEL JOHN",REP,,,statutory_candidate,fec,P80009384
+US,2028,,federal,US President,,,*,"GREENBERG, JOEL MICAH",NPA,,,not_yet_statutory_candidate,fec,P80011786
+US,2028,,federal,US President,,,*,"GREENWALD, ZACHARY DAVID MR",DEM,,,not_yet_statutory_candidate,fec,P80007289
+US,2028,,federal,US President,,,*,"GREY, ROBERT FRANCIS MR",IND,,,not_yet_statutory_candidate,fec,P80007248
+US,2028,,federal,US President,,,*,"GRIFFIS, CHRISTOPHER",NNE,,,not_yet_statutory_candidate,fec,P80011976
+US,2028,,federal,US President,,,*,"GROSS, MORGAN HUNTER",W,,,not_yet_statutory_candidate,fec,P80008204
+US,2028,,federal,US President,,,*,"GROSS, MORGAN HUNTER",W,,,not_yet_statutory_candidate,fec,P80008212
+US,2028,,federal,US President,,,*,"GROSSENBACHER, NICKOLAOS",IDP,,,not_yet_statutory_candidate,fec,P80008675
+US,2028,,federal,US President,,,*,"HAHN, TINA JAYNE MS.",IND,,,not_yet_statutory_candidate,fec,P60005949
+US,2028,,federal,US President,,,*,"HAKEEM, JAWAD HASHEM",W,,,not_yet_statutory_candidate,fec,P60015278
+US,2028,,federal,US President,,,*,"HAMILTON, BIANCA LEIGH",IND,,,not_yet_statutory_candidate,fec,P80009558
+US,2028,,federal,US President,,,*,"HAMILTON, SANDRINA SHANIECE",DEM,,,not_yet_statutory_candidate,fec,P80007495
+US,2028,,federal,US President,,,*,"HAMILTON, STEPHEN T MR",CON,,,not_yet_statutory_candidate,fec,P80010465
+US,2028,,federal,US President,,,*,"HANNON, THE DEVONE",IND,,,not_yet_statutory_candidate,fec,P80009574
+US,2028,,federal,US President,,,*,"HARBOUR, MICHAEL",NPA,,,not_yet_statutory_candidate,fec,P00016154
+US,2028,,federal,US President,,,*,"HARDER, EDWARD DONALD MR.",IND,,,not_yet_statutory_candidate,fec,P80009152
+US,2028,,federal,US President,,,*,"HARRELL, MARQUITA NICHOLE MS.",DEM,,,not_yet_statutory_candidate,fec,P40021677
+US,2028,,federal,US President,,,*,"HARRID, LACOREY REMONE MR",DEM,,,not_yet_statutory_candidate,fec,P80007826
+US,2028,,federal,US President,,,*,"HARRIS, CARL STACEY",IND,,,not_yet_statutory_candidate,fec,P80011919
+US,2028,,federal,US President,,,*,"HARRIS, DANIEL",UN,,,not_yet_statutory_candidate,fec,P80009848
+US,2028,,federal,US President,,,*,"HARRIS, DANIEL",UN,,,not_yet_statutory_candidate,fec,P80009913
+US,2028,,federal,US President,,,*,"HARRIS, THOMAS CASSIDY",IND,,,not_yet_statutory_candidate,fec,P80010291
+US,2028,,federal,US President,,,*,"HARTLOPER, JOSHUA ALLEN",IND,,,not_yet_statutory_candidate,fec,P80006539
+US,2028,,federal,US President,,,*,"HEIDENREICH, ALEXANDER JOSEPH SEAN",IND,,,not_yet_statutory_candidate,fec,P40007346
+US,2028,,federal,US President,,,*,"HELLRIGEL, ROBERT MICHAEL",UN,,,statutory_candidate,fec,P80009822
+US,2028,,federal,US President,,,*,"HELMS, RON CHAD",IND,,,not_yet_statutory_candidate,fec,P80009202
+US,2028,,federal,US President,,,*,"HERMANN, SARAH",DEM,,,not_yet_statutory_candidate,fec,P80010366
+US,2028,,federal,US President,,,*,"HERNANDEZ, SAUL REMI",REP,,,not_yet_statutory_candidate,fec,P40010407
+US,2028,,federal,US President,,,*,"HILL, BILL",IND,,,not_yet_statutory_candidate,fec,P80009293
+US,2028,,federal,US President,,,*,"HILL, BILL",IND,,,not_yet_statutory_candidate,fec,P80009319
+US,2028,,federal,US President,,,*,"HILL, KAITLIN",DEM,,,not_yet_statutory_candidate,fec,P80011984
+US,2028,,federal,US President,,,*,"HOFF, SAMUEL B DR",IND,,,not_yet_statutory_candidate,fec,P80000672
+US,2028,,federal,US President,,,*,"HOFFMAN, RALPH ROBBIE",DEM,,,not_yet_statutory_candidate,fec,P80007768
+US,2028,,federal,US President,,,*,"HOFFMAN, RALPH ROBBIE MR",DEM,,,not_yet_statutory_candidate,fec,P40014573
+US,2028,,federal,US President,,,*,"HOLLIMAN, ANTHONY",DEM,,,not_yet_statutory_candidate,fec,P80011836
+US,2028,,federal,US President,,,*,"HOLMAN, JONATHAN DAVID JD",IND,,,not_yet_statutory_candidate,fec,P80011562
+US,2028,,federal,US President,,,*,"HOMAN, DOMINIC",UN,,,not_yet_statutory_candidate,fec,P80010531
+US,2028,,federal,US President,,,*,"HORGES, BRADLEY LAMAR MR JR",W,,,not_yet_statutory_candidate,fec,P80006232
+US,2028,,federal,US President,,,*,"HORGES, BRADLEY LAMAR MR. JR.",W,,,not_yet_statutory_candidate,fec,P80006208
+US,2028,,federal,US President,,,*,"HORGES, BRADLEY MR JR",W,,,not_yet_statutory_candidate,fec,P80006240
+US,2028,,federal,US President,,,*,"HORGES, BRADLEY MR.",W,,,not_yet_statutory_candidate,fec,P80010143
+US,2028,,federal,US President,,,*,"HORGES, BRADLEY MR. JR.",W,,,not_yet_statutory_candidate,fec,P80010093
+US,2028,,federal,US President,,,*,"HORNBUCKLE, WADE AARON",REP,,,not_yet_statutory_candidate,fec,P80006547
+US,2028,,federal,US President,,,*,"HOUSER, BRIAN LUCIUS MR.",IND,,,not_yet_statutory_candidate,fec,P80009459
+US,2028,,federal,US President,,,*,"HULL, JASMINE",REP,,,not_yet_statutory_candidate,fec,P80010309
+US,2028,,federal,US President,,,*,"HUNT, WILLIAM LEE",NNE,,,not_yet_statutory_candidate,fec,P80007560
+US,2028,,federal,US President,,,*,"IOLANI, JUSTIN",W,,,not_yet_statutory_candidate,fec,P80009434
+US,2028,,federal,US President,,,*,"IOLANI, JUSTIN",W,,,not_yet_statutory_candidate,fec,P80009442
+US,2028,,federal,US President,,,*,"IRWIN, JUSTIN R",IND,,,not_yet_statutory_candidate,fec,P80011315
+US,2028,,federal,US President,,,*,"ISLES, ORIEL SYLVESTER MR JR",DEM,,,not_yet_statutory_candidate,fec,P80008972
+US,2028,,federal,US President,,,*,"IVEY, BYRON D.A.",DEM,,,not_yet_statutory_candidate,fec,P00017822
+US,2028,,federal,US President,,,*,"JACKSON, DAWN ANGELA",REP,,,not_yet_statutory_candidate,fec,P80010077
+US,2028,,federal,US President,,,*,"JACKSON, MICHAEL GEORGE WASHINGTON",DEM,,,not_yet_statutory_candidate,fec,P80011687
+US,2028,,federal,US President,,,*,"JACKSON, ROLAND",REP,,,not_yet_statutory_candidate,fec,P80009707
+US,2028,,federal,US President,,,*,"JACKSON, TRENITA HILLARY MS POTUS",DEM,,,not_yet_statutory_candidate,fec,P80008782
+US,2028,,federal,US President,,,*,"JACOB-FAMBRO, PRINCESS KHADIJAH M",DEM,,,not_yet_statutory_candidate,fec,P20004768
+US,2028,,federal,US President,,,*,"JAGER, PHYLLIS",REP,,,statutory_candidate,fec,P80009285
+US,2028,,federal,US President,,,*,"JAMES, BRYAN",REP,,,not_yet_statutory_candidate,fec,P40011801
+US,2028,,federal,US President,,,*,"JAMES, JACOB",REP,,,not_yet_statutory_candidate,fec,P80008402
+US,2028,,federal,US President,,,*,"JAOUEN, DANIEL CHARLES MR.",IND,,,not_yet_statutory_candidate,fec,P80008162
+US,2028,,federal,US President,,,*,"JESPERSEN, LAUREN",DEM,,,not_yet_statutory_candidate,fec,P80009327
+US,2028,,federal,US President,,,*,"JESPERSEN, LAUREN MICHAEL",UN,,,not_yet_statutory_candidate,fec,P80009335
+US,2028,,federal,US President,,,*,"JEWELL SR, EDWARD CARLTON",IND,,,not_yet_statutory_candidate,fec,P40012585
+US,2028,,federal,US President,,,*,"JOHNSON II, CRAIG MR II",DEM,,,not_yet_statutory_candidate,fec,P80007230
+US,2028,,federal,US President,,,*,"JOHNSON, AUSTIN LOREN",DEM,,,not_yet_statutory_candidate,fec,P80010390
+US,2028,,federal,US President,,,*,"JOHNSON, BARBARA ANN",IND,,,not_yet_statutory_candidate,fec,P80008949
+US,2028,,federal,US President,,,*,"JOHNSON, CHAD ROBERTS",DEM,,,not_yet_statutory_candidate,fec,P80009772
+US,2028,,federal,US President,,,*,"JOHNSON, CONSTANCE CONNIE",UNK,,,not_yet_statutory_candidate,fec,P80010838
+US,2028,,federal,US President,,,*,"JOHNSON, CRAIG H II",IND,,,not_yet_statutory_candidate,fec,P80007032
+US,2028,,federal,US President,,,*,"JOHNSON, CRAIG H II",IND,,,not_yet_statutory_candidate,fec,P80007040
+US,2028,,federal,US President,,,*,"JOHNSON, CRAIG MR",IND,,,not_yet_statutory_candidate,fec,P80007057
+US,2028,,federal,US President,,,*,"JOHNSON, DWAYNE",REP,,,not_yet_statutory_candidate,fec,P40016560
+US,2028,,federal,US President,,,*,"JOHNSON, JJ",DEM,,,not_yet_statutory_candidate,fec,P80009814
+US,2028,,federal,US President,,,*,"JOHNSON, PETER ANDREW",UNI,,,not_yet_statutory_candidate,fec,P80010317
+US,2028,,federal,US President,,,*,"JOHNSON, RHONDA",NPA,,,not_yet_statutory_candidate,fec,P80007784
+US,2028,,federal,US President,,,*,"JOHNSSON, MARGARET A.",IND,,,not_yet_statutory_candidate,fec,P80009806
+US,2028,,federal,US President,,,*,"JONES, AUSTIN ONEAL",DEM,,,not_yet_statutory_candidate,fec,P80008543
+US,2028,,federal,US President,,,*,"JONES, DANIEL LEE",IND,,,not_yet_statutory_candidate,fec,P80008485
+US,2028,,federal,US President,,,*,"JONES, DESHAWN RAYMOND",REP,,,not_yet_statutory_candidate,fec,P80011042
+US,2028,,federal,US President,,,*,"JONES, JAMARRION D MR",REP,,,not_yet_statutory_candidate,fec,P80006216
+US,2028,,federal,US President,,,*,"JONES, JAMES WINFIELD MR JR",IND,,,not_yet_statutory_candidate,fec,P80008014
+US,2028,,federal,US President,,,*,"JONES, JULIANNE",DEM,,,not_yet_statutory_candidate,fec,P80008832
+US,2028,,federal,US President,,,*,"JORGENSEN, JO DR.",LIB,,,statutory_candidate,fec,P00013524
+US,2028,,federal,US President,,,*,"KALEMKARIAN, TIMOTHY CHARLES",REP,,,not_yet_statutory_candidate,fec,P60003175
+US,2028,,federal,US President,,,*,"KAPURANI, DIMITRI",DEM,,,not_yet_statutory_candidate,fec,P80011877
+US,2028,,federal,US President,,,*,"KEEHNER, JOHN WAYNE JR",IND,,,not_yet_statutory_candidate,fec,P80011430
+US,2028,,federal,US President,,,*,"KELLY, MR NATHANAEL DOUGLAS",REP,,,not_yet_statutory_candidate,fec,P00015370
+US,2028,,federal,US President,,,*,"KENNEDY, A",DEM,,,not_yet_statutory_candidate,fec,P80008634
+US,2028,,federal,US President,,,*,"KENNEDY, ANTHONY D MR. SR",LIB,,,not_yet_statutory_candidate,fec,P80008568
+US,2028,,federal,US President,,,*,"KENNEWAY, BRUCE",W,,,not_yet_statutory_candidate,fec,P00007856
+US,2028,,federal,US President,,,*,"KERSHAW, YOLANDA",IND,,,not_yet_statutory_candidate,fec,P80010853
+US,2028,,federal,US President,,,*,"KHOURIE, SCOTT MICHAEL MR.",N/A,,,not_yet_statutory_candidate,fec,P80009079
+US,2028,,federal,US President,,,*,"KITTINGTON, VALMA",DEM,,,not_yet_statutory_candidate,fec,P60016383
+US,2028,,federal,US President,,,*,"KLIK, MONKE",NNE,,,not_yet_statutory_candidate,fec,P80007974
+US,2028,,federal,US President,,,*,"KOKAS, KELLY MS.",DEM,,,not_yet_statutory_candidate,fec,P80007131
+US,2028,,federal,US President,,,*,"KOMAROVSK, ANNE",NON,,,not_yet_statutory_candidate,fec,P80009657
+US,2028,,federal,US President,,,*,"KOTULSKI, MELISSA ANN TERESA MS.",DEM,,,not_yet_statutory_candidate,fec,P80006570
+US,2028,,federal,US President,,,*,"KRISTOS, GABRIEL DR",DEM,,,not_yet_statutory_candidate,fec,P80009400
+US,2028,,federal,US President,,,*,"LACAVERA, DOMINIC JAMES SIR JR",REP,,,not_yet_statutory_candidate,fec,P80011166
+US,2028,,federal,US President,,,*,"LADART, NICHOLAS DR.",IDP,,,not_yet_statutory_candidate,fec,P80011596
+US,2028,,federal,US President,,,*,"LAFORGE, CHRISTOPHER MICHAEL",DEM,,,not_yet_statutory_candidate,fec,P80010788
+US,2028,,federal,US President,,,*,"LAMPKIN, XAVIER",REP,,,not_yet_statutory_candidate,fec,P80009020
+US,2028,,federal,US President,,,*,"LANGELIER, LUC DANIEL MR.",REP,,,not_yet_statutory_candidate,fec,P80007446
+US,2028,,federal,US President,,,*,"LAPORTE, CHASE C",LIB,,,not_yet_statutory_candidate,fec,P80009988
+US,2028,,federal,US President,,,*,"LASTER, JUSTIN",DEM,,,not_yet_statutory_candidate,fec,P80011190
+US,2028,,federal,US President,,,*,"LAVALLEE COLLINS, JONATHAN",IDP,,,not_yet_statutory_candidate,fec,P80008881
+US,2028,,federal,US President,,,*,"LAW, BRENDAN EAMON MR.",REP,,,not_yet_statutory_candidate,fec,P00017749
+US,2028,,federal,US President,,,*,"LEE, CARNELL HERBERT",NPA,,,not_yet_statutory_candidate,fec,P80010564
+US,2028,,federal,US President,,,*,"LEE, HUHNKIE",IND,,,statutory_candidate,fec,P00007823
+US,2028,,federal,US President,,,*,"LEEDS, NEIL G",REP,,,not_yet_statutory_candidate,fec,P80006729
+US,2028,,federal,US President,,,*,"LEGETTE, KIA MARIE MS.",DEM,,,not_yet_statutory_candidate,fec,P80008691
+US,2028,,federal,US President,,,*,"LENNON, JENNIFER ANN",NON,,,not_yet_statutory_candidate,fec,P80006679
+US,2028,,federal,US President,,,*,"LEVAN, JEREMY WADE MR.",IND,,,not_yet_statutory_candidate,fec,P80010739
+US,2028,,federal,US President,,,*,"LEVERETTE, RAY BERNARD MR.",REP,,,not_yet_statutory_candidate,fec,P80007305
+US,2028,,federal,US President,,,*,"LEWIS, KERRY B",REP,,,not_yet_statutory_candidate,fec,P80006281
+US,2028,,federal,US President,,,*,"LEWISON, WESLEY MITCHELL",NPA,,,not_yet_statutory_candidate,fec,P80011794
+US,2028,,federal,US President,,,*,"LEWISON, WESLEY MITCHELL",NPA,,,not_yet_statutory_candidate,fec,P80011802
+US,2028,,federal,US President,,,*,"LILLIE, SEBASTIAN",REP,,,not_yet_statutory_candidate,fec,P80008501
+US,2028,,federal,US President,,,*,"LILLIE, SEBASTIAN",REP,,,not_yet_statutory_candidate,fec,P80008519
+US,2028,,federal,US President,,,*,"LILLIE, SEBASTIAN",REP,,,not_yet_statutory_candidate,fec,P80008527
+US,2028,,federal,US President,,,*,"LILLIE, SEBASTIAN CHRISTOPHER MR.",REP,,,not_yet_statutory_candidate,fec,P80008493
+US,2028,,federal,US President,,,*,"LIVIDSTONE, KATIE AVA DR. ESQ.",W,,,not_yet_statutory_candidate,fec,P80011703
+US,2028,,federal,US President,,,*,"LOBAS, REBECCA VIVIAN",NNE,,,not_yet_statutory_candidate,fec,P80007677
+US,2028,,federal,US President,,,*,"LOPEZ, ANTHONY",DEM,,,not_yet_statutory_candidate,fec,P80006661
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006315
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006323
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006331
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006349
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006356
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006364
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006372
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006380
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006398
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006406
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006414
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006422
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006430
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006448
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006455
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006463
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL J",REP,,,not_yet_statutory_candidate,fec,P80006471
+US,2028,,federal,US President,,,*,"LOPEZ, DANIEL JOSEPH",REP,,,not_yet_statutory_candidate,fec,P80006489
+US,2028,,federal,US President,,,*,"LOTTENVILLE, ASHLEIGH",NNE,,,not_yet_statutory_candidate,fec,P80005879
+US,2028,,federal,US President,,,*,"LOVELACE, RONALD F",REP,,,not_yet_statutory_candidate,fec,P80007636
+US,2028,,federal,US President,,,*,"LOWE, MICHAEL WAYNE JR",IND,,,not_yet_statutory_candidate,fec,P80009194
+US,2028,,federal,US President,,,*,"LOZADA, FRANK",DEM,,,not_yet_statutory_candidate,fec,P40009391
+US,2028,,federal,US President,,,*,"LUN, DAVID",REP,,,not_yet_statutory_candidate,fec,P80011331
+US,2028,,federal,US President,,,*,"LUSSIER, JASON DAVID",IND,,,not_yet_statutory_candidate,fec,P80010085
+US,2028,,federal,US President,,,*,"LYNN, MICHAEL JOSEPH MR.",NNE,,,not_yet_statutory_candidate,fec,P80009111
+US,2028,,federal,US President,,,*,"MABRY, ALPHONZA MR.",AIC,,,not_yet_statutory_candidate,fec,P80007123
+US,2028,,federal,US President,,,*,"MADDOCK, NICHOLAS KEVIN",UN,,,not_yet_statutory_candidate,fec,P80005853
+US,2028,,federal,US President,,,*,"MADSEN, MATTHEW J",REP,,,not_yet_statutory_candidate,fec,P80010358
+US,2028,,federal,US President,,,*,"MALEY, JOHN MR",IND,,,not_yet_statutory_candidate,fec,P80009210
+US,2028,,federal,US President,,,*,"MALIK, FAHAD",REP,,,not_yet_statutory_candidate,fec,P80010135
+US,2028,,federal,US President,,,*,"MANNIX, BRIAN",OTH,,,not_yet_statutory_candidate,fec,P80008188
+US,2028,,federal,US President,,,*,"MANTILLA, EVAN",DEM,,,not_yet_statutory_candidate,fec,P80009038
+US,2028,,federal,US President,,,*,"MARCHAND MINCIELI, PAIGE SUNDANCE",REP,,,not_yet_statutory_candidate,fec,P80011828
+US,2028,,federal,US President,,,*,"MARCINEK, ALOYSIUS R",IND,,,not_yet_statutory_candidate,fec,P00001099
+US,2028,,federal,US President,,,*,"MARCY, CARRIE MAE MISS",REP,,,not_yet_statutory_candidate,fec,P80006935
+US,2028,,federal,US President,,,*,"MARTIN, JARED CHARLES MR.",AMP,,,not_yet_statutory_candidate,fec,P80010945
+US,2028,,federal,US President,,,*,"MARTIN, JARED CHARLES MR.",AMP,,,not_yet_statutory_candidate,fec,P80010952
+US,2028,,federal,US President,,,*,"MARTIN, JARED CHARLES MR.",AMP,,,not_yet_statutory_candidate,fec,P80010960
+US,2028,,federal,US President,,,*,"MARTINO, MICHAEL LUIGI",IND,,,not_yet_statutory_candidate,fec,P80010473
+US,2028,,federal,US President,,,*,"MASADEH, MOHAMMAD",REP,,,not_yet_statutory_candidate,fec,P80007651
+US,2028,,federal,US President,,,*,"MASAEDEH, MOHAMMAD",AMP,,,not_yet_statutory_candidate,fec,P80010671
+US,2028,,federal,US President,,,*,"MAXWELL, STEPHEN CORTNEY MR.",REP,,,not_yet_statutory_candidate,fec,P80007255
+US,2028,,federal,US President,,,*,"MAYON, RAMONA ELIZABETH",W,,,not_yet_statutory_candidate,fec,P80006760
+US,2028,,federal,US President,,,*,"MCATEE, JAQUAIE SERGEANT",DEM,,,not_yet_statutory_candidate,fec,P80008303
+US,2028,,federal,US President,,,*,"MCHENRY, BRUCE",REP,,,not_yet_statutory_candidate,fec,P80011950
+US,2028,,federal,US President,,,*,"MCHENRY, BRUCE",REP,,,not_yet_statutory_candidate,fec,P80011968
+US,2028,,federal,US President,,,*,"MCKAY, DANIEL BRENT",IND,,,not_yet_statutory_candidate,fec,P80009608
+US,2028,,federal,US President,,,*,"MCKOY, ANDRE JAHMERE MR",LIB,,,not_yet_statutory_candidate,fec,P80008048
+US,2028,,federal,US President,,,*,"MCNEIL SR, ANDRE RAMON",UN,,,not_yet_statutory_candidate,fec,P40015265
+US,2028,,federal,US President,,,*,"MCWILLIAMS, JOSEPH COLIN",REP,,,not_yet_statutory_candidate,fec,P80008816
+US,2028,,federal,US President,,,*,"MELANIE LEE O''RHOAN, TAYLOR",,,,not_yet_statutory_candidate,fec,P80011711
+US,2028,,federal,US President,,,*,"MELCHIZEDEK, ALONIA EMERSON",REP,,,not_yet_statutory_candidate,fec,P80008733
+US,2028,,federal,US President,,,*,"MERRELL D.V.M., SCOTT PETERSON",REP,,,not_yet_statutory_candidate,fec,P40014318
+US,2028,,federal,US President,,,*,"MICHAE EL, NOBLE PHOENIX",IAP,,,not_yet_statutory_candidate,fec,P80007818
+US,2028,,federal,US President,,,*,"MITCHELL, ROBERT ANTHONY",REP,,,not_yet_statutory_candidate,fec,P80007933
+US,2028,,federal,US President,,,*,"MOODY, VINCENT SEANANTIONE JR",DEM,,,not_yet_statutory_candidate,fec,P80009996
+US,2028,,federal,US President,,,*,"MOORE, MICHELLE LEE",DEM,,,not_yet_statutory_candidate,fec,P80010721
+US,2028,,federal,US President,,,*,"MORIN, MICHAEL JOSEPH REVEREND",IND,,,not_yet_statutory_candidate,fec,P80006653
+US,2028,,federal,US President,,,*,"MORRIS, LAWRENCE ISAIAH",DEM,,,not_yet_statutory_candidate,fec,P80008956
+US,2028,,federal,US President,,,*,"MOSELEY, MONTELL",DEM,,,not_yet_statutory_candidate,fec,P80010192
+US,2028,,federal,US President,,,*,"MOTTA, ROBERT R",IND,,,not_yet_statutory_candidate,fec,P80012040
+US,2028,,federal,US President,,,*,"MURNANE, TIM 2027630027",IDP,,,not_yet_statutory_candidate,fec,P80008774
+US,2028,,federal,US President,,,*,"NEIL, MICHELLE",UN,,,not_yet_statutory_candidate,fec,P80009541
+US,2028,,federal,US President,,,*,"NEWTON, KENNETH ALEXANDER",IDP,,,not_yet_statutory_candidate,fec,P80007792
+US,2028,,federal,US President,,,*,"NEWTON, KENNETH ALEXANDER",IDP,,,not_yet_statutory_candidate,fec,P80010333
+US,2028,,federal,US President,,,*,"NICHOLS, CORBET DALE MR.",REP,,,not_yet_statutory_candidate,fec,P80011737
+US,2028,,federal,US President,,,*,"NORMAN, JWYANDA",IND,,,not_yet_statutory_candidate,fec,P80011554
+US,2028,,federal,US President,,,*,"NORRIS, WAYNE D",REP,,,not_yet_statutory_candidate,fec,P80006778
+US,2028,,federal,US President,,,*,"O'CALLAGHAN, MAEGAN",NNE,,,not_yet_statutory_candidate,fec,P80005887
+US,2028,,federal,US President,,,*,"OBAMA SHAW, BARACK D.",DEM,,,not_yet_statutory_candidate,fec,P80011133
+US,2028,,federal,US President,,,*,"ODI, GI",AIP,,,not_yet_statutory_candidate,fec,P80010432
+US,2028,,federal,US President,,,*,"ODOM, JAMES",REP,,,not_yet_statutory_candidate,fec,P80008337
+US,2028,,federal,US President,,,*,"ODOM, KEVIN",DEM,,,not_yet_statutory_candidate,fec,P80009301
+US,2028,,federal,US President,,,*,"OERTEL, JOHN JOSEPH",DEM,,,not_yet_statutory_candidate,fec,P80001076
+US,2028,,federal,US President,,,*,"ORTLIP, BENJAMIN",UNK,,,not_yet_statutory_candidate,fec,P80009756
+US,2028,,federal,US President,,,*,"OSIFESO, ADERINOLA HIEN",REP,,,not_yet_statutory_candidate,fec,P40021495
+US,2028,,federal,US President,,,*,"PACE, JOSEPH BRANDON MR JR",IND,,,not_yet_statutory_candidate,fec,P80012032
+US,2028,,federal,US President,,,*,"PACIFICO, JASON EDMUND",DEM,,,not_yet_statutory_candidate,fec,P80008030
+US,2028,,federal,US President,,,*,"PALMER, SCOTT CONROY MR.",IND,,,not_yet_statutory_candidate,fec,P80010937
+US,2028,,federal,US President,,,*,"PARKINSON, ANN",DEM,,,not_yet_statutory_candidate,fec,P40014144
+US,2028,,federal,US President,,,*,"PASCARELLA, ANTHONY",REP,,,not_yet_statutory_candidate,fec,P80006125
+US,2028,,federal,US President,,,*,"PATTERSON, STEPHEN MICHAEL MR",DEM,,,not_yet_statutory_candidate,fec,P80007115
+US,2028,,federal,US President,,,*,"PAUL, 'VAL' VALMA KG",REP,,,not_yet_statutory_candidate,fec,P80009632
+US,2028,,federal,US President,,,*,"PAWLOSKI, JOHN CHARLES UNCLE SKY",AIP,,,not_yet_statutory_candidate,fec,P80008477
+US,2028,,federal,US President,,,*,"PEACOCK, SETH",IND,,,not_yet_statutory_candidate,fec,P80010754
+US,2028,,federal,US President,,,*,"PEBLER, STEFANIE LYNNE MS.",REP,,,not_yet_statutory_candidate,fec,P80009228
+US,2028,,federal,US President,,,*,"PEREZ, ANGELA RAE",IND,,,not_yet_statutory_candidate,fec,P80007719
+US,2028,,federal,US President,,,*,"PEREZ, FRANCISCO",NPA,,,not_yet_statutory_candidate,fec,P80008626
+US,2028,,federal,US President,,,*,"PERKINS, MIESHA DANELLE DR.",OTH,,,not_yet_statutory_candidate,fec,P80007610
+US,2028,,federal,US President,,,*,"PHAM, NAM LUU",DEM,,,not_yet_statutory_candidate,fec,P80011901
+US,2028,,federal,US President,,,*,"PHILLIPS, CHRISTOPHER MICHAEL",IND,,,not_yet_statutory_candidate,fec,P80007214
+US,2028,,federal,US President,,,*,"PIERCE, TITUS RA'MEIR MR",REP,,,not_yet_statutory_candidate,fec,P80007016
+US,2028,,federal,US President,,,*,"PINKNEY, PAMELA M REV",OTH,,,not_yet_statutory_candidate,fec,P20005203
+US,2028,,federal,US President,,,*,"PINNAVAIA, MATTHEW DAVID",NNE,,,not_yet_statutory_candidate,fec,P40006157
+US,2028,,federal,US President,,,*,"PITTS, CASUEL MR",IND,,,not_yet_statutory_candidate,fec,P80011356
+US,2028,,federal,US President,,,*,"PIXLEY, JARED ALAN",IND,,,not_yet_statutory_candidate,fec,P80008659
+US,2028,,federal,US President,,,*,"POGGIO, ANDREW",DEM,,,not_yet_statutory_candidate,fec,P80009723
+US,2028,,federal,US President,,,*,"POPE SR, WAYNE ANTHONY",DEM,,,not_yet_statutory_candidate,fec,P00013045
+US,2028,,federal,US President,,,*,"POWELL, ASHLEY MS.",DEM,,,not_yet_statutory_candidate,fec,P80006869
+US,2028,,federal,US President,,,*,"PRINCE, JOHN ALLEN",IND,,,not_yet_statutory_candidate,fec,P40014755
+US,2028,,federal,US President,,,*,"PURRONE, ROBERTO",IND,,,not_yet_statutory_candidate,fec,P80010572
+US,2028,,federal,US President,,,*,"PURRONE, ROBERTO",IND,,,not_yet_statutory_candidate,fec,P80010580
+US,2028,,federal,US President,,,*,"PURRONE, ROBERTO",IND,,,not_yet_statutory_candidate,fec,P80010598
+US,2028,,federal,US President,,,*,"PURRONE, ROBERTO",IND,,,not_yet_statutory_candidate,fec,P80010606
+US,2028,,federal,US President,,,*,"PURRONE, ROBERTO",IND,,,not_yet_statutory_candidate,fec,P80010614
+US,2028,,federal,US President,,,*,"PURRONE, ROBERTO",IND,,,not_yet_statutory_candidate,fec,P80010622
+US,2028,,federal,US President,,,*,"QUALLS, JOSHUA WAYNE",DEM,,,not_yet_statutory_candidate,fec,P60024346
+US,2028,,federal,US President,,,*,"QUARLES-WESTINGHOUSE, MARKESHA",DEM,,,not_yet_statutory_candidate,fec,P80010655
+US,2028,,federal,US President,,,*,"RAMIREZ, SAMPSON ULYSSES",REP,,,not_yet_statutory_candidate,fec,P80007487
+US,2028,,federal,US President,,,*,"RAMOS, ALFONSO ALBERTO",DEM,,,not_yet_statutory_candidate,fec,P40020349
+US,2028,,federal,US President,,,*,"RAMPKE, DANIEL LEWIS",REP,,,not_yet_statutory_candidate,fec,P80006695
+US,2028,,federal,US President,,,*,"RAND, RACHEL LYDIA MS",REP,,,statutory_candidate,fec,P40021107
+US,2028,,federal,US President,,,*,"RASUL, FAHIM DR.",DEM,,,not_yet_statutory_candidate,fec,P80011612
+US,2028,,federal,US President,,,*,"RAYSOR, FTEMA 3474932019",IND,,,not_yet_statutory_candidate,fec,P80010556
+US,2028,,federal,US President,,,*,"REESE, CARLOS LEE SR. SR.",DEM,,,not_yet_statutory_candidate,fec,P80008741
+US,2028,,federal,US President,,,*,"REID, CLUADE CURTIS",REP,,,not_yet_statutory_candidate,fec,P80007453
+US,2028,,federal,US President,,,*,"REID, DERRICK MICHAEL",LIB,,,not_yet_statutory_candidate,fec,P60008281
+US,2028,,federal,US President,,,*,"RESENDEZ, ELIUD",OTH,,,not_yet_statutory_candidate,fec,P60024205
+US,2028,,federal,US President,,,*,"RICCI, ADAM",LIB,,,not_yet_statutory_candidate,fec,P80008790
+US,2028,,federal,US President,,,*,"RICE, JONATHON MARK",REP,,,not_yet_statutory_candidate,fec,P80009921
+US,2028,,federal,US President,,,*,"RICHARDSON, ANTHONY",REP,,,not_yet_statutory_candidate,fec,P80008584
+US,2028,,federal,US President,,,*,"RICHARDSON, DOMINIQUE A",DEM,,,not_yet_statutory_candidate,fec,P80011497
+US,2028,,federal,US President,,,*,"RICKS, NAKIA",DEM,,,not_yet_statutory_candidate,fec,P80010770
+US,2028,,federal,US President,,,*,"RICO, EDWARD",POP,,,not_yet_statutory_candidate,fec,P80009525
+US,2028,,federal,US President,,,*,"RIDEOUT, JAVEN",DEM,,,not_yet_statutory_candidate,fec,P80008139
+US,2028,,federal,US President,,,*,"RIDEOUT, JAVEN",DEM,,,not_yet_statutory_candidate,fec,P80008147
+US,2028,,federal,US President,,,*,"RIOS, FELIPE JESUS DR",IND,,,not_yet_statutory_candidate,fec,P40007122
+US,2028,,federal,US President,,,*,"RISING, NICOLE RENEE",REP,,,not_yet_statutory_candidate,fec,P80011000
+US,2028,,federal,US President,,,*,"RISINGER, ERNEST WILLIAM",REP,,,not_yet_statutory_candidate,fec,P80010523
+US,2028,,federal,US President,,,*,"RIVERA TORRES, MAICOL IVAN",IND,,,not_yet_statutory_candidate,fec,P80009426
+US,2028,,federal,US President,,,*,"ROBERTS, JEWEL",REP,,,not_yet_statutory_candidate,fec,P80010283
+US,2028,,federal,US President,,,*,"ROBERTS, KYLE J",NNE,,,not_yet_statutory_candidate,fec,P80011273
+US,2028,,federal,US President,,,*,"ROBERTS, KYLE J",NNE,,,not_yet_statutory_candidate,fec,P80011281
+US,2028,,federal,US President,,,*,"ROBERTS, SAMUEL L MR",IAP,,,not_yet_statutory_candidate,fec,P80011570
+US,2028,,federal,US President,,,*,"ROBINSON, ANTHONY LLOYD",IND,,,not_yet_statutory_candidate,fec,P80010457
+US,2028,,federal,US President,,,*,"ROCKEFELLER, SKYLES VON",DEM,,,not_yet_statutory_candidate,fec,P80007362
+US,2028,,federal,US President,,,*,"RODRIGUEZ, JESUS",CIT,,,not_yet_statutory_candidate,fec,P80008709
+US,2028,,federal,US President,,,*,"ROREX, DUSTIN VAUGHN",DEM,,,not_yet_statutory_candidate,fec,P80006851
+US,2028,,federal,US President,,,*,"ROSENFELD, TADD",REP,,,not_yet_statutory_candidate,fec,P80010499
+US,2028,,federal,US President,,,*,"ROSS, JAVON TERELL",IND,,,not_yet_statutory_candidate,fec,P80008410
+US,2028,,federal,US President,,,*,"ROSS, JAVON TERELL",IND,,,not_yet_statutory_candidate,fec,P80008428
+US,2028,,federal,US President,,,*,"RUIZ, DEVON FRANCIS MR",NLP,,,not_yet_statutory_candidate,fec,P80010036
+US,2028,,federal,US President,,,*,"RUSSELL, SETH",OTH,,,not_yet_statutory_candidate,fec,P80010978
+US,2028,,federal,US President,,,*,"SAJNA, CYRUS",REP,,,not_yet_statutory_candidate,fec,P80009640
+US,2028,,federal,US President,,,*,"SALIB, DAMIAN PATRICK",DEM,,,not_yet_statutory_candidate,fec,P40020307
+US,2028,,federal,US President,,,*,"SANCHEZ, DANIEL RAY MR.",REP,,,not_yet_statutory_candidate,fec,P80009715
+US,2028,,federal,US President,,,*,"SANDERA, ROBERT WILLIAM",DEM,,,not_yet_statutory_candidate,fec,P20004909
+US,2028,,federal,US President,,,*,"SARE, DIANE",UN,,,statutory_candidate,fec,P80008345
+US,2028,,federal,US President,,,*,"SCARPULLA, PETER SALVATORE JR.",IND,,,not_yet_statutory_candidate,fec,P80010986
+US,2028,,federal,US President,,,*,"SCARPULLA, PETER SALVATORE JR.",IND,,,not_yet_statutory_candidate,fec,P80010994
+US,2028,,federal,US President,,,*,"SCHOEN-RENE, AUGUSTUS",UN,,,not_yet_statutory_candidate,fec,P80008667
+US,2028,,federal,US President,,,*,"SCHRAM, MARY",IND,,,not_yet_statutory_candidate,fec,P80011398
+US,2028,,federal,US President,,,*,"SCHULTZ, FREDERIC CHARLES MR.",DEM,,,not_yet_statutory_candidate,fec,P80011620
+US,2028,,federal,US President,,,*,"SCOTT, DARYL WILTON DR",DEM,,,not_yet_statutory_candidate,fec,P80011075
+US,2028,,federal,US President,,,*,"SCRIGNA, ANGELO YOSHANNAH",IND,,,not_yet_statutory_candidate,fec,P80007164
+US,2028,,federal,US President,,,*,"SCRUGGS, BO GRANT",IND,,,not_yet_statutory_candidate,fec,P40021016
+US,2028,,federal,US President,,,*,"SEARLS, EDWARD WILLIAM JR.",GRE,,,not_yet_statutory_candidate,fec,P80008220
+US,2028,,federal,US President,,,*,"SENTANCE, CHRISTOPHER M MR. S",DEM,,,not_yet_statutory_candidate,fec,P80009087
+US,2028,,federal,US President,,,*,"SERVOSS, LYNDSEY",IND,,,not_yet_statutory_candidate,fec,P80008964
+US,2028,,federal,US President,,,*,"SEWELL, REN MICHAEL",IND,,,not_yet_statutory_candidate,fec,P80011505
+US,2028,,federal,US President,,,*,"SEWELL, REN MICHAEL",IND,,,not_yet_statutory_candidate,fec,P80011513
+US,2028,,federal,US President,,,*,"SHAW, NICK ANTHONY",PPA,,,not_yet_statutory_candidate,fec,P80011992
+US,2028,,federal,US President,,,*,"SHEGRUD, STEPHANIE",W,,,not_yet_statutory_candidate,fec,P80008725
+US,2028,,federal,US President,,,*,"SHEPPERD, SARA",DEM,,,not_yet_statutory_candidate,fec,P80009251
+US,2028,,federal,US President,,,*,"SHEWBERT, DUSTIN RYAN MR SR",DEM,,,not_yet_statutory_candidate,fec,P80008006
+US,2028,,federal,US President,,,*,"SHIMP, FOGEL G",IND,,,not_yet_statutory_candidate,fec,P80008808
+US,2028,,federal,US President,,,*,"SIES, TIMOTHY LANG",W,,,not_yet_statutory_candidate,fec,P80011034
+US,2028,,federal,US President,,,*,"SIGMON, MICHAEL RAY",PRO,,,not_yet_statutory_candidate,fec,P80007644
+US,2028,,federal,US President,,,*,"SIMMONS, WALTER",IND,,,not_yet_statutory_candidate,fec,P80012024
+US,2028,,federal,US President,,,*,"SMITH, CHRISTOPHER LEE",REP,,,not_yet_statutory_candidate,fec,P80007263
+US,2028,,federal,US President,,,*,"SMITH, DONOVAN MR.",NPA,,,not_yet_statutory_candidate,fec,P80009061
+US,2028,,federal,US President,,,*,"SMITH, DWIGHT STANFORD",NNE,,,not_yet_statutory_candidate,fec,P00012187
+US,2028,,federal,US President,,,*,"SMITH, KELAN JOHN FARRELL",DEM,,,not_yet_statutory_candidate,fec,P80008360
+US,2028,,federal,US President,,,*,"SMITH, KEVIN PALMER",,,,not_yet_statutory_candidate,fec,P40008559
+US,2028,,federal,US President,,,*,"SMITH, SHELBY PATRICIA MS",AIP,,,not_yet_statutory_candidate,fec,P80008840
+US,2028,,federal,US President,,,*,"SNIDER, MESSIAH MARTY ERRIN",IND,,,not_yet_statutory_candidate,fec,P40012239
+US,2028,,federal,US President,,,*,"SNYDER, GERALD MATTHEW",IND,,,not_yet_statutory_candidate,fec,P80011869
+US,2028,,federal,US President,,,*,"SOETAERT, MICHAEL",DEM,,,not_yet_statutory_candidate,fec,P40010498
+US,2028,,federal,US President,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,P80010119
+US,2028,,federal,US President,,,*,"SON OF DAVID, DAWSON",REP,,,not_yet_statutory_candidate,fec,P80008196
+US,2028,,federal,US President,,,*,"SOPKOVICH, NICHOLAS ALEXANDER",REP,,,not_yet_statutory_candidate,fec,P80008592
+US,2028,,federal,US President,,,*,"SOPKOVICH, NICHOLAS ALEXANDER",REP,,,not_yet_statutory_candidate,fec,P80008600
+US,2028,,federal,US President,,,*,"SPALDING, MONIQUE LAURETTE",REP,,,not_yet_statutory_candidate,fec,P40008682
+US,2028,,federal,US President,,,*,"SPREWELL DE BOURBON MEDICI, QUEEN MARIA III",DEM,,,not_yet_statutory_candidate,fec,P80011083
+US,2028,,federal,US President,,,*,"STACK, BRIAN",DEM,,,not_yet_statutory_candidate,fec,P40011520
+US,2028,,federal,US President,,,*,"STEFFES, COLLEEN",PRO,,,not_yet_statutory_candidate,fec,P80009954
+US,2028,,federal,US President,,,*,"STEVENS, CALVIN THOMAS",W,,,not_yet_statutory_candidate,fec,P80007081
+US,2028,,federal,US President,,,*,"STONER, RYAN JAMES",IND,,,not_yet_statutory_candidate,fec,P80010184
+US,2028,,federal,US President,,,*,"STREET, ANDREW",REP,,,not_yet_statutory_candidate,fec,P80008824
+US,2028,,federal,US President,,,*,"STRIED, CHRISTOPHER",NON,,,not_yet_statutory_candidate,fec,P80012008
+US,2028,,federal,US President,,,*,"STRITZEL, MEGAN INDIA",REP,,,not_yet_statutory_candidate,fec,P80009509
+US,2028,,federal,US President,,,*,"SUMMERS, JEREMY",AIP,,,not_yet_statutory_candidate,fec,P80006745
+US,2028,,federal,US President,,,*,"SUTZ, NEAL DAVID",IND,,,not_yet_statutory_candidate,fec,P80009673
+US,2028,,federal,US President,,,*,"SWEARENGIN, BRADLEY RAY MR",REP,,,not_yet_statutory_candidate,fec,P80007727
+US,2028,,federal,US President,,,*,"TALASKA, ERIC",DEM,,,not_yet_statutory_candidate,fec,P80011182
+US,2028,,federal,US President,,,*,"TANNER, SUZZANNA V",IND,,,not_yet_statutory_candidate,fec,P40011777
+US,2028,,federal,US President,,,*,"TAYLOR, KENNY",DEM,,,not_yet_statutory_candidate,fec,P40015349
+US,2028,,federal,US President,,,*,"THEIS, DANIEL TYLER",DEM,,,not_yet_statutory_candidate,fec,P80010200
+US,2028,,federal,US President,,,*,"THOMAS GOOCH, ANDREW",,,,not_yet_statutory_candidate,fec,P80009244
+US,2028,,federal,US President,,,*,"THOMAS JR, LEE OLIVER",IND,,,not_yet_statutory_candidate,fec,P80007479
+US,2028,,federal,US President,,,*,"THOMAS, ALAN",AIP,,,not_yet_statutory_candidate,fec,P80008444
+US,2028,,federal,US President,,,*,"THOMAS, ALAN",AIP,,,not_yet_statutory_candidate,fec,P80008451
+US,2028,,federal,US President,,,*,"THOMPSON, AMANDA",AIP,,,not_yet_statutory_candidate,fec,P40014870
+US,2028,,federal,US President,,,*,"THORESON, BRADLEY STARR",DEM,,,not_yet_statutory_candidate,fec,P80011158
+US,2028,,federal,US President,,,*,"TOLER, RANDY",GRE,,,not_yet_statutory_candidate,fec,P40006371
+US,2028,,federal,US President,,,*,"TORII, DENNIS ROGER MR. JR.",IND,,,not_yet_statutory_candidate,fec,P40006488
+US,2028,,federal,US President,,,*,"TOULME, ALIX CHRISTOPHER MR. JR.",OE,,,not_yet_statutory_candidate,fec,P80007586
+US,2028,,federal,US President,,,*,"TOULME, ALIX CHRISTOPHER MR. JR.",REP,,,not_yet_statutory_candidate,fec,P80007354
+US,2028,,federal,US President,,,*,"TOWNSEND, SHAWN JEROME MR JR",DEM,,,not_yet_statutory_candidate,fec,P80009095
+US,2028,,federal,US President,,,*,"TRAINOR, JAMES",DEM,,,statutory_candidate,fec,P80008386
+US,2028,,federal,US President,,,*,"TRAMPOSCH DI GENOVA, TRISTA",DEM,,,not_yet_statutory_candidate,fec,P40016594
+US,2028,,federal,US President,,,*,"TREACE, ERIC LEWIS",REP,,,not_yet_statutory_candidate,fec,P60024866
+US,2028,,federal,US President,,,*,"TREIBERT, JAMES",OTH,,,not_yet_statutory_candidate,fec,P80006224
+US,2028,,federal,US President,,,*,"TRUELSON, HANS AND BRI",NNE,,,not_yet_statutory_candidate,fec,P80011745
+US,2028,,federal,US President,,,*,"TSCHIDA, SANDRA JEAN",IDP,,,not_yet_statutory_candidate,fec,P80010820
+US,2028,,federal,US President,,,*,"TURK, ELIAS",DEM,,,not_yet_statutory_candidate,fec,P80011299
+US,2028,,federal,US President,,,*,"TURKI, RACHEL AZADEH MRS",OTH,,,not_yet_statutory_candidate,fec,P80011810
+US,2028,,federal,US President,,,*,"UGGEN, RICHARD L",NPA,,,not_yet_statutory_candidate,fec,P80009129
+US,2028,,federal,US President,,,*,"UNDERWOOD, DOUGLAS JAY MR JR",W,,,not_yet_statutory_candidate,fec,P80007172
+US,2028,,federal,US President,,,*,"VALDEZ-GARCIA, HUGO E",LIB,,,not_yet_statutory_candidate,fec,P80007602
+US,2028,,federal,US President,,,*,"VANAUSDAL, DENNIS EDWIN MR II",UNK,,,not_yet_statutory_candidate,fec,P80008873
+US,2028,,federal,US President,,,*,"VANHOUTEN, ARTHUR LINWOOD MR. III",REP,,,not_yet_statutory_candidate,fec,P80010903
+US,2028,,federal,US President,,,*,"VARGO, MICHAEL IAN",W,,,not_yet_statutory_candidate,fec,P40015174
+US,2028,,federal,US President,,,*,"VAVAO, TALALUPE FONZIE MR",REP,,,not_yet_statutory_candidate,fec,P80006810
+US,2028,,federal,US President,,,*,"VEGAN, SEXY",W,,,not_yet_statutory_candidate,fec,P00007286
+US,2028,,federal,US President,,,*,"VILLARI, TIMOTHY",REP,,,statutory_candidate,fec,P00010033
+US,2028,,federal,US President,,,*,"VLANDAMIR, PRINCESS",UNK,,,not_yet_statutory_candidate,fec,P80006588
+US,2028,,federal,US President,,,*,"VOGELER, MATTHEW",IND,,,not_yet_statutory_candidate,fec,P80011778
+US,2028,,federal,US President,,,*,"WACASTER, JEFFERY NEIL MR",DEM,,,not_yet_statutory_candidate,fec,P80006299
+US,2028,,federal,US President,,,*,"WACHA, ALEXANDER ETHAN",,,,not_yet_statutory_candidate,fec,P80007537
+US,2028,,federal,US President,,,*,"WALKER, TRENITA HILLARY MS",DEM,,,not_yet_statutory_candidate,fec,P40006504
+US,2028,,federal,US President,,,*,"WALKER, TRENITA HILLARY MS POTUS",DEM,,,not_yet_statutory_candidate,fec,P80009343
+US,2028,,federal,US President,,,*,"WALLECK, ERIC",REP,,,not_yet_statutory_candidate,fec,P80006927
+US,2028,,federal,US President,,,*,"WALLS-WINDHAUSER, ANGELA MARIE",IND,,,not_yet_statutory_candidate,fec,P80011695
+US,2028,,federal,US President,,,*,"WARD, DOMINIQUE L",DEM,,,not_yet_statutory_candidate,fec,P80009681
+US,2028,,federal,US President,,,*,"WARD, PAUL WAYNE",CRV,,,not_yet_statutory_candidate,fec,P80010929
+US,2028,,federal,US President,,,*,"WASHINGTON, GEORGE LEE III",REP,,,not_yet_statutory_candidate,fec,P80011323
+US,2028,,federal,US President,,,*,"WASHINGTON, GEORGE MR.",IND,,,not_yet_statutory_candidate,fec,P80010481
+US,2028,,federal,US President,,,*,"WASHINGTON, JOHN III",DEM,,,not_yet_statutory_candidate,fec,P80006620
+US,2028,,federal,US President,,,*,"WEBB, WILLIAM BROOKE JR",REP,,,not_yet_statutory_candidate,fec,P80010747
+US,2028,,federal,US President,,,*,"WESLEY, EMIEL THEODORE",UN,,,not_yet_statutory_candidate,fec,P80009863
+US,2028,,federal,US President,,,*,"WEST, KEVIN",IND,,,not_yet_statutory_candidate,fec,P80008980
+US,2028,,federal,US President,,,*,"WHITE, DANIEL",IND,,,not_yet_statutory_candidate,fec,P60006491
+US,2028,,federal,US President,,,*,"WHITE, EMMETT LEE MR",DEM,,,not_yet_statutory_candidate,fec,P80007685
+US,2028,,federal,US President,,,*,"WHITE, ROYCE",REP,,,not_yet_statutory_candidate,fec,P80010549
+US,2028,,federal,US President,,,*,"WHORLEY, BRANDON LORON",DEM,,,not_yet_statutory_candidate,fec,P80006893
+US,2028,,federal,US President,,,*,"WHORLEY, BRANDON LORON",DEM,,,not_yet_statutory_candidate,fec,P80006901
+US,2028,,federal,US President,,,*,"WIGGLESWORTH, RUNE SARVOS",NNE,,,not_yet_statutory_candidate,fec,P80008295
+US,2028,,federal,US President,,,*,"WILDER, JEFFREY",REP,,,not_yet_statutory_candidate,fec,P80010689
+US,2028,,federal,US President,,,*,"WILKERSON, ISAAC JUSTICE",REP,,,not_yet_statutory_candidate,fec,P80011141
+US,2028,,federal,US President,,,*,"WILKERSON, KENDRA ELIZABETH",DEM,,,not_yet_statutory_candidate,fec,P80010002
+US,2028,,federal,US President,,,*,"WILLIAMS, BRADY",REP,,,not_yet_statutory_candidate,fec,P80008642
+US,2028,,federal,US President,,,*,"WILLIAMS, LANCE A. DR.",IND,,,statutory_candidate,fec,P80008121
+US,2028,,federal,US President,,,*,"WILLIAMS, MICHAEL LUCIFER LUCIFER JR",HRP,,,not_yet_statutory_candidate,fec,P80007099
+US,2028,,federal,US President,,,*,"WILLIAMS, NAJAH",CIT,,,not_yet_statutory_candidate,fec,P80009004
+US,2028,,federal,US President,,,*,"WILSON, JUDAH BENJAMIN",UN,,,not_yet_statutory_candidate,fec,P80006703
+US,2028,,federal,US President,,,*,"WINTERBOTTOM, THOMAS FRANCIS",DEM,,,not_yet_statutory_candidate,fec,P00003244
+US,2028,,federal,US President,,,*,"WIZARD, HARVEY",IND,,,not_yet_statutory_candidate,fec,P40016354
+US,2028,,federal,US President,,,*,"WOOLCOTT, CRAIG ALAN",REP,,,not_yet_statutory_candidate,fec,P80006752
+US,2028,,federal,US President,,,*,"WOOTEN, LAQUITA YVONNE",REP,,,not_yet_statutory_candidate,fec,P80010242
+US,2028,,federal,US President,,,*,"YOON, JOHN PETER",IND,,,not_yet_statutory_candidate,fec,P80009749
+US,2028,,federal,US President,,,*,"YOUNG, KENNETH MATTHEW DR",DEM,,,not_yet_statutory_candidate,fec,P80010424
+US,2028,,federal,US President,,,*,"YOUNG, PRINCE-ARMANII DE'VAUGHN",IND,,,not_yet_statutory_candidate,fec,P80010648
+UT,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8UT00358
+UT,2028,,federal,US House,01,,,"MCADAMS, BEN",DEM,,,not_yet_statutory_candidate,fec,H8UT04053
+UT,2028,,federal,US House,02,,,"CROSBY, PETER",DEM,,,not_yet_statutory_candidate,fec,H6UT01160
+UT,2028,,federal,US House,02,,,"MOORE, BLAKE",REP,,,not_yet_statutory_candidate,fec,H0UT01205
+UT,2028,,federal,US House,04,,,"KENNEDY, MIKE",REP,,,not_yet_statutory_candidate,fec,H4UT03260
+UT,2028,,federal,US House,04,,,"LARSEN, JONNY",DEM,,,not_yet_statutory_candidate,fec,H6UT02424
+UT,2028,,federal,US Senate,,,*,"LEE, MIKE",REP,,incumbent,statutory_candidate,fec,S0UT00165
+UT,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8UT00366
+UT,2028,,federal,US Senate,,,*,"YAHNE, RUSSELL JAY",DEM,,,not_yet_statutory_candidate,fec,S8UT00341
+VA,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8VA00362
+VA,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8VA00370
+VA,2028,,federal,US House,01,,,"ALEXANDER, ARSENIO",IDP,,,not_yet_statutory_candidate,fec,H8VA01311
+VA,2028,,federal,US House,01,,,"ANDERSON, JESSICA",DEM,,,not_yet_statutory_candidate,fec,H2VA01108
+VA,2028,,federal,US House,01,,,"TAYLOR, SHANNON LEIGH",DEM,,,not_yet_statutory_candidate,fec,H6VA01299
+VA,2028,,federal,US House,02,,,"EUCEDA-MENDOZA, ASHLEY MARIA",W,,,not_yet_statutory_candidate,fec,H8VA02137
+VA,2028,,federal,US House,02,,,"LURIA, ELAINE",DEM,,,not_yet_statutory_candidate,fec,H6VA02198
+VA,2028,,federal,US House,04,,,"MCCLELLAN, JENNIFER",DEM,,,not_yet_statutory_candidate,fec,H4VA04066
+VA,2028,,federal,US House,05,,,"MCGUIRE, JOHN J. MR. III",REP,,,not_yet_statutory_candidate,fec,H0VA07133
+VA,2028,,federal,US House,06,,,"CLINE, BENJAMIN LEE",REP,,,not_yet_statutory_candidate,fec,H8VA06104
+VA,2028,,federal,US House,07,,,"VINDMAN, YEVGENY 'EUGENE'",DEM,,,not_yet_statutory_candidate,fec,H4VA07234
+VA,2028,,federal,US House,08,,,"BEYER, DONALD STERNOFF JR.",DEM,,,not_yet_statutory_candidate,fec,H4VA08224
+VA,2028,,federal,US House,08,,,"DUNIGAN, ADAM",DEM,,,not_yet_statutory_candidate,fec,H8VA08175
+VA,2028,,federal,US House,08,,,"SABIO, TONY",REP,,,not_yet_statutory_candidate,fec,H6VA08252
+VA,2028,,federal,US House,10,,,"GOFORTH, STEVEN ANTHONY",UN,,,not_yet_statutory_candidate,fec,H6VA10241
+VA,2028,,federal,US House,10,,,"SUBRAMANYAM, SUHAS",DEM,,,not_yet_statutory_candidate,fec,H4VA10279
+VT,2028,,federal,US House,00,,*,"BALINT, REBECCA 'BECCA'",DEM,,,not_yet_statutory_candidate,fec,H2VT01076
+VT,2028,,federal,US Senate,,,*,"WELCH, PETER",DEM,,incumbent,statutory_candidate,fec,S2VT00235
+WA,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8WA00392
+WA,2028,,federal,US House,01,,,"DELBENE, SUZAN K",DEM,,,not_yet_statutory_candidate,fec,H0WA08046
+WA,2028,,federal,US House,02,,,"LARSEN, RICK",DEM,,,not_yet_statutory_candidate,fec,H0WA02080
+WA,2028,,federal,US House,03,,,"GLUESENKAMP PEREZ, MARIE",DEM,,,not_yet_statutory_candidate,fec,H2WA03217
+WA,2028,,federal,US House,04,,,"MCKINNEY, AMANDA",REP,,,not_yet_statutory_candidate,fec,H6WA04216
+WA,2028,,federal,US House,05,,,"BAUMGARTNER, MICHAEL JAMES",REP,,,not_yet_statutory_candidate,fec,H4WA05234
+WA,2028,,federal,US House,06,,,"FOX, TERESA",REP,,,not_yet_statutory_candidate,fec,H6WA06286
+WA,2028,,federal,US House,06,,,"RANDALL, EMILY",DEM,,,not_yet_statutory_candidate,fec,H4WA06117
+WA,2028,,federal,US House,07,,,"JAYAPAL, PRAMILA",DEM,,,not_yet_statutory_candidate,fec,H6WA07458
+WA,2028,,federal,US House,08,,,"AL SOODANI, EADA TALAL",DEM,,,not_yet_statutory_candidate,fec,H8WA08304
+WA,2028,,federal,US House,08,,,"SCHRIER, KIM DR.",DEM,,,not_yet_statutory_candidate,fec,H8WA08189
+WA,2028,,federal,US House,09,,,"KINCAID, BENJAMIN",DEM,,,not_yet_statutory_candidate,fec,H6WA01238
+WA,2028,,federal,US House,09,,,"SMITH, D. ADAM",DEM,,,not_yet_statutory_candidate,fec,H6WA09025
+WA,2028,,federal,US House,10,,,"STRICKLAND, MARILYN",DEM,,,not_yet_statutory_candidate,fec,H0WA10034
+WA,2028,,federal,US Senate,,,*,"HOLYK, ISAAC A",REP,,,not_yet_statutory_candidate,fec,S2WA00460
+WA,2028,,federal,US Senate,,,*,"MURRAY, PATTY",DEM,,incumbent,statutory_candidate,fec,S2WA00189
+WA,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",REP,,,not_yet_statutory_candidate,fec,S8WA00400
+WI,2028,,federal,US House,01,,,"BERMAN, MITCHELL",DEM,,,not_yet_statutory_candidate,fec,H6WI01283
+WI,2028,,federal,US House,02,,,"POCAN, MARK",DEM,,,not_yet_statutory_candidate,fec,H2WI02124
+WI,2028,,federal,US House,03,,,"COOKE, REBECCA",DEM,,,not_yet_statutory_candidate,fec,H4WI03169
+WI,2028,,federal,US House,03,,,"VAN ORDEN, DERRICK F. MR.",REP,,,not_yet_statutory_candidate,fec,H0WI03175
+WI,2028,,federal,US House,04,,,"MOORE, GWEN S",DEM,,,not_yet_statutory_candidate,fec,H4WI04183
+WI,2028,,federal,US House,06,,,"GROTHMAN, GLENN S.",REP,,,not_yet_statutory_candidate,fec,H4WI06048
+WI,2028,,federal,US House,07,,,"ALFONSO, MICHAEL",REP,,,not_yet_statutory_candidate,fec,H6WI07223
+WI,2028,,federal,US House,08,,,"CROSSON, RICK",DEM,,,not_yet_statutory_candidate,fec,H6WI08205
+WI,2028,,federal,US House,08,,,"WIED, TONY",REP,,,not_yet_statutory_candidate,fec,H4WI08119
+WI,2028,,federal,US Senate,,,*,"DEVILLE, KATRINA",DEM,,,not_yet_statutory_candidate,fec,S8WI00257
+WI,2028,,federal,US Senate,,,*,"JOHNSON, RON HAROLD MR.",REP,,incumbent,statutory_candidate,fec,S0WI00197
+WV,2027,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8WV00200
+WV,2028,,federal,US House,01,,,"MILLER, CAROL DEVINE",REP,,,not_yet_statutory_candidate,fec,H8WV03097
+WV,2028,,federal,US Senate,,,*,"SOLOMON, GAVIN",W,,,not_yet_statutory_candidate,fec,S8WV00218
+WY,2028,,federal,US House,00,,*,"GRAY, CHUCK",REP,,,not_yet_statutory_candidate,fec,H6WY00217
